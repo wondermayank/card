@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Good Luck Card Maker — Free Best of Luck Cards for Exams, Interviews &amp; More | Wondermayank</title>
+<meta name="description" content="Make a free good luck card in seconds: pick the occasion (exam, interview, new job, match, journey), a lucky charm and a message. Share it as a scratch-to-reveal link on WhatsApp or download it as a PNG. No sign-up.">
+<meta name="keywords" content="good luck card maker, best of luck card, all the best card, exam good luck wishes, interview good luck card, free e-card, scratch card, wondermayank cards">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","@id":"https://project.wondermayank.in/love/card/cheer#app","name":"Good Luck Card Maker","url":"https://project.wondermayank.in/love/card/cheer","description":"A free good luck card maker with lucky charms, a luck meter, funny, sweet and Hinglish messages, a scratch-to-reveal share link, countdown and PNG download.","applicationCategory":"LifestyleApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"author":{"@type":"Person","name":"Wondermayank","url":"https://about.wondermayank.in"},"isPartOf":{"@type":"WebSite","name":"Project Wondermayank","url":"https://project.wondermayank.in/"}},
+{"@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Project Wondermayank","item":"https://project.wondermayank.in/"},
+{"@type":"ListItem","position":2,"name":"Love & Greeting Cards Studio","item":"https://project.wondermayank.in/love"},
+{"@type":"ListItem","position":3,"name":"Card Studio","item":"https://project.wondermayank.in/love/card"},
+{"@type":"ListItem","position":4,"name":"Good Luck Card Maker","item":"https://project.wondermayank.in/love/card/cheer"}]}]}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@700;800&family=Caveat:wght@700&display=swap" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<style>
+:root{--ink:#1a1a1a;--grn:#7ee08a;--yel:#ffdd33;--cream:#fffdf0}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:hidden}
+body{font-family:'Nunito',system-ui,sans-serif;font-weight:700;font-size:15px;color:var(--ink);background:#eaffea radial-gradient(#b4e6b4 1.5px,transparent 2px) 0 0/20px 20px;min-height:100vh;overflow-x:hidden}
+button,summary{font-family:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #ff6b6b;outline-offset:2px}
+[hidden]{display:none!important}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;background:var(--grn);border-bottom:3px solid var(--ink)}
+.brand{font-family:'Lilita One',sans-serif;font-size:1.5rem;letter-spacing:.02em}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:10px 16px;background:var(--yel);border:3px solid var(--ink);border-radius:14px;box-shadow:4px 4px 0 var(--ink);font-family:'Lilita One',sans-serif;font-size:.95rem;letter-spacing:.02em;text-decoration:none;color:var(--ink)}
+.bt:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+.bt.w{background:#fff}.bt.g{background:var(--grn)}
+.hero{text-align:center;padding:30px 18px 6px}
+.hero h1{font-family:'Lilita One',sans-serif;font-weight:400;font-size:clamp(2.2rem,8vw,4rem);line-height:1.05;text-shadow:4px 4px 0 var(--yel)}
+.hero p{max-width:520px;margin:12px auto 0;line-height:1.5}
+.tag{display:inline-block;margin-top:14px;padding:4px 14px;background:#fff;border:3px solid var(--ink);border-radius:50px;transform:rotate(-3deg);font-family:'Lilita One',sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:22px 14px 90px;display:grid;grid-template-columns:minmax(0,1fr);gap:22px}
+.wrap>*{min-width:0}
+@media(min-width:900px){.wrap{grid-template-columns:minmax(0,1fr) 480px}.pv{position:sticky;top:14px;align-self:start;order:0!important}#fb{display:none!important}}
+details.ac{background:#fff;border:3px solid var(--ink);border-radius:18px;box-shadow:5px 5px 0 var(--ink);margin-bottom:18px}
+summary{padding:14px 16px;font-family:'Lilita One',sans-serif;font-size:1.15rem;list-style:none;display:flex;align-items:center;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary .n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:.95rem}
+summary::after{content:'+';margin-left:auto;font-size:1.6rem;line-height:1}
+details[open] summary::after{content:'–'}
+.bd{padding:4px 16px 18px}
+.fi{margin-bottom:14px}.fi>label{display:block;font-size:.8rem;margin-bottom:5px;text-transform:uppercase;letter-spacing:.07em}
+input[type=text],input[type=date],input[type=time],input[type=tel],textarea{width:100%;padding:10px 12px;border:3px solid var(--ink);border-radius:12px;font:inherit;background:var(--cream);color:var(--ink)}
+textarea{resize:vertical;min-height:70px}
+input:focus,textarea:focus{outline:none;box-shadow:3px 3px 0 var(--ink)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.row{display:flex;gap:9px;flex-wrap:wrap}
+.opt{padding:8px 12px;border:3px solid var(--ink);border-radius:12px;background:#fff;font-weight:800;font-size:.88rem;text-align:left}
+.opt.on{background:var(--yel);box-shadow:3px 3px 0 var(--ink)}
+.cm{width:68px;padding:6px 4px;text-align:center;line-height:1.1}.cm b{display:block;font-size:1.9rem;font-weight:400}.cm span{font-size:.68rem}
+.sw{width:46px;height:46px;border:3px solid var(--ink);border-radius:12px}
+.sw.on{box-shadow:3px 3px 0 var(--ink);transform:translate(-1px,-1px)}
+.hint{font-size:.82rem;opacity:.75;margin-top:7px;line-height:1.4}
+.lbl{text-align:center;font-family:'Lilita One',sans-serif;font-size:1rem;margin-bottom:12px}
+.pv{order:-1}
+.stage{margin:0 auto;overflow:hidden;border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.pv .row{justify-content:center;margin-top:18px}
+#fb{position:fixed;right:14px;bottom:14px;z-index:50}
+/* CARD */
+.card{position:relative;overflow:hidden;transform-origin:0 0;font-family:'Nunito',sans-serif;font-weight:800;color:var(--tx)}
+.pn{position:absolute;top:12px;left:12px;right:18px;bottom:18px;background:var(--bg);border:4px solid var(--bd);border-radius:22px;box-shadow:6px 6px 0 var(--bd);overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px 18px}
+.sp{position:absolute;opacity:.3;z-index:0;line-height:1}
+.ct{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:7px;width:100%}
+.ce{line-height:1;transform:rotate(-6deg);filter:drop-shadow(3px 3px 0 rgba(0,0,0,.18))}
+.to{position:absolute;z-index:2;left:14px;top:12px;background:var(--tx);color:var(--bg);font-family:'Lilita One',sans-serif;font-weight:400;font-size:12px;letter-spacing:.06em;padding:3px 12px;border-radius:50px}
+.nb{position:absolute;z-index:2;right:12px;top:10px;width:54px;height:54px;border-radius:50%;background:var(--ac);border:3px solid var(--bd);color:#1a1a1a;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Lilita One',sans-serif;font-weight:400;transform:rotate(8deg)}
+.nb small{font-size:8px;letter-spacing:.1em;line-height:1}.nb b{font-size:22px;font-weight:400;line-height:1}
+.hl{line-height:1.05;text-shadow:3px 3px 0 var(--ac);font-weight:400}
+.ms{line-height:1.35}
+.mt{width:84%;font-size:11px}
+.mt .r{display:flex;justify-content:space-between;margin-bottom:2px}
+.bar{height:14px;border:3px solid var(--bd);border-radius:10px;background:#fff;overflow:hidden}.bar i{display:block;height:100%;background:var(--ac);background-image:repeating-linear-gradient(45deg,rgba(0,0,0,.18) 0 6px,transparent 6px 12px)}
+.fm{font-family:'Caveat',cursive;font-weight:700;line-height:1}
+.l1 .pn{padding:12px 16px}
+.stub{position:relative;z-index:1;flex:none;width:148px;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;border-right:3px dashed var(--bd);margin-right:16px;padding-right:12px}
+.nb.st{position:static;transform:rotate(-6deg)}
+.main{position:relative;z-index:1;flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:6px}
+.nt{position:absolute;z-index:3;width:26px;height:26px;border-radius:50%;background:var(--pp);border:4px solid var(--bd);left:134px}
+.bt2{font-family:'Lilita One',sans-serif;font-weight:400;font-size:13px;letter-spacing:.14em;opacity:.85}
+.stk{position:absolute;z-index:5;line-height:1;pointer-events:none;user-select:none;filter:drop-shadow(2px 2px 0 rgba(0,0,0,.22))}
+.stk.ed{pointer-events:auto;cursor:grab;touch-action:none}.stk.ed:active{cursor:grabbing}
+.stk.sel{outline:3px dashed #ff3b6b;outline-offset:4px;border-radius:8px}
+.tray .opt{width:46px;padding:4px 0;text-align:center;font-size:1.45rem;font-weight:400;line-height:1.3}
+/* SHARE */
+#ps{display:none;min-height:100vh;flex-direction:column;align-items:center;text-align:center;padding-bottom:30px}
+#ps.show{display:flex}
+.s1{font-family:'Lilita One',sans-serif;font-weight:400;font-size:clamp(1.7rem,6vw,2.6rem);line-height:1.15;max-width:640px;margin:26px 16px 6px;text-shadow:3px 3px 0 var(--yel)}
+.sh{margin:0 16px 14px;font-size:.95rem}
+.rv{position:relative;width:min(560px,94vw)}
+#sc{position:absolute;border-radius:6px;touch-action:none;cursor:crosshair;transition:opacity .6s}
+#sc.gone{opacity:0;pointer-events:none}
+.cd{display:flex;gap:10px;justify-content:center;margin:22px 0 4px}
+.cd div{min-width:64px;padding:8px 6px;background:#fff;border:3px solid var(--ink);border-radius:14px;box-shadow:3px 3px 0 var(--ink)}
+.cd b{display:block;font-family:'Lilita One',sans-serif;font-weight:400;font-size:1.5rem}.cd span{font-size:.78rem}
+#cv{position:fixed;inset:0;pointer-events:none;z-index:99;display:none}
+footer{background:var(--grn);border-top:3px solid var(--ink);text-align:center;padding:20px 14px;font-size:.9rem;margin-top:auto;width:100%}
+footer a{color:var(--ink)}
+@media(prefers-reduced-motion:reduce){#sc{transition:none}}
+</style>
+<!-- SEO / AEO / GEO / AIO / SXO Meta Tags -->
+<link rel="canonical" href="https://project.wondermayank.in/love/card/cheer">
+<link rel="alternate" hreflang="en-IN" href="https://project.wondermayank.in/love/card/cheer">
+<link rel="alternate" hreflang="x-default" href="https://project.wondermayank.in/love/card/cheer">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow">
+<meta name="author" content="Mayank (Wondermayank)">
+<meta name="publisher" content="Project Wondermayank">
+<meta name="geo.region" content="IN-MP">
+<meta name="geo.placename" content="Sironj, Madhya Pradesh, India">
+<meta name="geo.position" content="24.1016;77.6908">
+<meta name="ICBM" content="24.1016, 77.6908">
+<meta name="language" content="English">
+<meta http-equiv="content-language" content="en-IN">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Project Wondermayank">
+<meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://project.wondermayank.in/love/card/cheer">
+<meta property="og:title" content="Good Luck Card Maker — Free Best of Luck Cards for Exams, Interviews &amp; More | Wondermayank">
+<meta property="og:description" content="Make a free good luck card in seconds: pick the occasion (exam, interview, new job, match, journey), a lucky charm and a message. Share it as a scratch-to-reveal link on WhatsApp or download it as a PNG. No sign-up.">
+<meta property="og:image" content="https://project.wondermayank.in/img/og-love-card-cheer.png">
+<meta property="og:image:secure_url" content="https://project.wondermayank.in/img/og-love-card-cheer.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Good Luck Card Maker — Free Best of Luck Cards for Exams, Interviews &amp; More | Wondermayank">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@wondermayankx">
+<meta name="twitter:creator" content="@wondermayankx">
+<meta name="twitter:title" content="Good Luck Card Maker — Free Best of Luck Cards for Exams, Interviews &amp; More | Wondermayank">
+<meta name="twitter:description" content="Make a free good luck card in seconds: pick the occasion (exam, interview, new job, match, journey), a lucky charm and a message. Share it as a scratch-to-reveal link on WhatsApp or download it as a PNG. No sign-up.">
+<meta name="twitter:image" content="https://project.wondermayank.in/img/og-love-card-cheer.png">
+<meta name="twitter:image:alt" content="Good Luck Card Maker — Free Best of Luck Cards for Exams, Interviews &amp; More | Wondermayank">
+<link rel="alternate" type="text/plain" title="LLMs Index" href="https://project.wondermayank.in/llms.txt">
+<link rel="alternate" type="text/plain" title="LLMs Full Context" href="https://project.wondermayank.in/llms-full.txt">
+<link rel="alternate" type="text/plain" title="AI Crawler Policy" href="https://project.wondermayank.in/ai.txt">
+<script type="application/ld+json" data-schema="heavy">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://project.wondermayank.in/#website", "url": "https://project.wondermayank.in/", "name": "Project Wondermayank", "inLanguage": "en-IN", "publisher": {"@id": "https://project.wondermayank.in/#org"}}, {"@type": "Organization", "@id": "https://project.wondermayank.in/#org", "name": "Project Wondermayank", "url": "https://project.wondermayank.in/", "logo": {"@type": "ImageObject", "url": "https://project.wondermayank.in/favicon.svg"}, "founder": {"@id": "https://wondermayank.in/#person"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "Person", "@id": "https://wondermayank.in/#person", "name": "Mayank", "alternateName": "Wondermayank", "url": "https://wondermayank.in/", "jobTitle": "Founder & Developer", "address": {"@type": "PostalAddress", "addressLocality": "Sironj", "addressRegion": "Madhya Pradesh", "addressCountry": "IN"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "ImageObject", "@id": "https://project.wondermayank.in/love/card/cheer#primaryimage", "url": "https://project.wondermayank.in/img/og-love-card-cheer.png", "contentUrl": "https://project.wondermayank.in/img/og-love-card-cheer.png", "width": 1200, "height": 630, "caption": "Good Luck Card Maker"}, {"@type": "WebPage", "@id": "https://project.wondermayank.in/love/card/cheer#webpage", "url": "https://project.wondermayank.in/love/card/cheer", "name": "Good Luck Card Maker — Free Best of Luck Cards for Exams, Interviews & More | Wondermayank", "description": "Make a free good luck card in seconds: pick the occasion (exam, interview, new job, match, journey), a lucky charm and a message. Share it as a scratch-to-reveal link on WhatsApp or download it as a PNG. No sign-up.", "keywords": "good luck card maker, best of luck card, all the best card, exam good luck wishes, interview good luck card, free e-card, scratch card, wondermayank cards", "inLanguage": "en-IN", "dateModified": "2026-12-02", "isPartOf": {"@id": "https://project.wondermayank.in/#website"}, "primaryImageOfPage": {"@id": "https://project.wondermayank.in/love/card/cheer#primaryimage"}, "breadcrumb": {"@id": "https://project.wondermayank.in/love/card/cheer#breadcrumb"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", "h2", ".hero-sub", ".aeo-geo-guide p"]}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}, "mainEntity": {"@id": "https://project.wondermayank.in/love/card/cheer#app"}}, {"@type": "BreadcrumbList", "@id": "https://project.wondermayank.in/love/card/cheer#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://project.wondermayank.in/"}, {"@type": "ListItem", "position": 2, "name": "Love", "item": "https://project.wondermayank.in/love"}, {"@type": "ListItem", "position": 3, "name": "Card", "item": "https://project.wondermayank.in/love/card"}, {"@type": "ListItem", "position": 4, "name": "Cheer", "item": "https://project.wondermayank.in/love/card/cheer"}]}, {"@type": "WebApplication", "@id": "https://project.wondermayank.in/love/card/cheer#app", "name": "Good Luck Card Maker", "url": "https://project.wondermayank.in/love/card/cheer", "description": "Make a free good luck card in seconds: pick the occasion (exam, interview, new job, match, journey), a lucky charm and a message. Share it as a scratch-to-reveal link on WhatsApp or download it as a PNG. No sign-up.", "applicationCategory": "LifestyleApplication", "applicationSubCategory": "Love Web Application", "operatingSystem": "Any (Web Browser)", "browserRequirements": "Requires JavaScript. Requires HTML5.", "inLanguage": "en-IN", "isAccessibleForFree": true, "featureList": ["Wondermayank tool — 100% free and ad-free", "No ads, no popups, and no sign-up required", "Runs client-side in your browser for privacy", "Works on desktop and mobile browsers"], "image": {"@id": "https://project.wondermayank.in/love/card/cheer#primaryimage"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock"}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}}]}</script>
+</head>
+<body>
+<canvas id="cv"></canvas>
+
+<div id="pm">
+<nav class="top"><div class="brand">🍀 Good Luck Cards</div><a class="bt w" href="https://project.wondermayank.in/love/card/gellwellsoon">🌻 Other Cards</a></nav>
+<header class="hero">
+<h1>Send a little luck!</h1>
+<p>Pick the big moment, choose a lucky charm and write a message. Your friend scratches the card to reveal it.</p>
+<span class="tag">✊ no sign-up, free</span>
+</header>
+<main class="wrap">
+<div>
+<details class="ac" name="g" open><summary><span class="n">1</span>What are they facing?</summary><div class="bd">
+<div class="fi"><div class="row" id="ocg"></div></div>
+<div class="fi"><label>Card shape</label><div class="row" id="lyg"></div><p class="hint">Story is the tall one made for WhatsApp status.</p></div></div></details>
+
+<details class="ac" name="g"><summary><span class="n">2</span>Pick a lucky charm</summary><div class="bd">
+<div class="fi"><div class="row" id="chg"></div></div>
+<div class="fi"><label>Charms in the background</label><div class="row" id="spg"></div></div>
+<div class="g2"><div class="fi"><label for="fnum">Lucky number</label><input type="text" id="fnum" maxlength="3" placeholder="7" oninput="S.num=this.value;draw()"></div>
+<div class="fi"><label>Luck meter</label><div class="row" id="mtg"></div></div></div></div></details>
+
+<details class="ac" name="g"><summary><span class="n">3</span>Add stickers</summary><div class="bd">
+<p class="hint" style="margin:0 0 10px">Tap an emoji to add it, then drag it anywhere on the card, even over the border. Add as many as you like (up to 30).</p>
+<div class="row tray" id="trg"></div>
+<div class="fi" style="margin-top:14px"><label for="fem">Any other emoji</label><div class="row" style="flex-wrap:nowrap"><input type="text" id="fem" maxlength="12" placeholder="Paste or type an emoji" onkeydown="if(event.key==='Enter')addCustom()"><button class="bt g" onclick="addCustom()">Add</button></div></div>
+<div class="fi"><label>Selected sticker</label>
+<div class="row"><button class="opt" onclick="stAct('sm')">➖ Smaller</button><button class="opt" onclick="stAct('bg')">➕ Bigger</button><button class="opt" onclick="stAct('rl')">↺ Tilt left</button><button class="opt" onclick="stAct('rr')">↻ Tilt right</button><button class="opt" onclick="stAct('del')">🗑 Delete</button><button class="opt" onclick="stAct('clr')">Clear all</button></div>
+<p class="hint" id="sth">None selected. Tap a sticker on the card.</p></div></div></details>
+
+<details class="ac" name="g"><summary><span class="n">4</span>Say it your way</summary><div class="bd">
+<div class="g2"><div class="fi"><label for="fto">To</label><input type="text" id="fto" maxlength="24" placeholder="Riya" oninput="S.to=this.value;draw()"></div>
+<div class="fi"><label for="ffr">From</label><input type="text" id="ffr" maxlength="24" placeholder="Mayank" oninput="S.fr=this.value;draw()"></div></div>
+<div class="fi"><label for="fhl">Headline</label><input type="text" id="fhl" maxlength="48" oninput="S.hl=this.value;draw()"></div>
+<div class="fi"><label>Tone</label><div class="row" id="tng"></div></div>
+<div class="fi"><label for="fx">Message</label><textarea id="fx" maxlength="140" oninput="S.x=this.value;draw()"></textarea><p class="hint">Picking a tone fills the message. Edit it any way you like.</p></div>
+<div class="fi"><label>Headline font</label><div class="row" id="nfg"></div></div></div></details>
+
+<details class="ac" name="g"><summary><span class="n">5</span>Colours</summary><div class="bd"><div class="row" id="cpg"></div></div></details>
+
+<details class="ac" name="g"><summary><span class="n">6</span>Send it</summary><div class="bd">
+<div class="g2"><div class="fi"><label for="fd">Big day <small>(optional)</small></label><input type="date" id="fd" oninput="S.d=this.value"></div>
+<div class="fi"><label for="ft">Time</label><input type="time" id="ft" oninput="S.t=this.value"></div></div>
+<div class="fi"><label for="frs">Your WhatsApp <small>(so they can say thanks)</small></label><input type="tel" id="frs" maxlength="15" placeholder="With country code, e.g. 919876543210" oninput="S.rs=this.value"></div>
+<p class="hint">With a date, your friend also sees a countdown and an add-to-calendar button.</p>
+<div class="fi" style="margin-top:14px"><input type="text" id="lk" readonly aria-label="Share link" value="Tap “Get link” to create it"></div>
+<div class="row"><button class="bt g" onclick="getLink()">Get link</button><button class="bt w" onclick="copyLink()">Copy</button><a class="bt" id="wa" href="#" target="_blank" rel="noopener" onclick="getLink()">WhatsApp</a></div></div></details>
+</div>
+
+<aside class="pv">
+<div class="lbl">👀 Live preview</div>
+<div class="stage" id="stg"><div class="card" id="card"></div></div>
+<div class="row"><button class="bt g" onclick="dl($('card'))">⬇ Download PNG</button></div>
+</aside>
+</main>
+<button class="bt g" id="fb" onclick="scrollTo({top:document.querySelector('.pv').offsetTop-10,behavior:'smooth'})">👀 Preview</button>
+<footer>Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a> | <a href="https://project.wondermayank.in/thundertechnology/" target="_blank" rel="noopener">THunderTechnology</a><br>© 2026 THunderTechnology</footer>
+</div>
+
+<div id="ps">
+<div class="s1" id="s1">Someone sent you some luck 🍀</div>
+<div class="sh" id="sh">Scratch the silver to reveal it</div>
+<div class="rv" id="rv"><div class="stage" id="stg2"><div class="card" id="card2"></div></div><canvas id="sc" aria-label="Scratch area"></canvas></div>
+<button class="bt w" id="skip" style="margin-top:16px" onclick="reveal()">Reveal now</button>
+<div id="after" hidden>
+<div class="cd" id="cd" hidden><div><b id="c1">0</b><span>days</span></div><div><b id="c2">0</b><span>hours</span></div><div><b id="c3">0</b><span>mins</span></div><div><b id="c4">0</b><span>secs</span></div></div>
+<div class="row" style="justify-content:center;margin:20px 14px 0">
+<a class="bt g" id="rv2" target="_blank" rel="noopener" href="#" hidden>💬 Say thanks</a><button class="bt" id="icb" onclick="ics()" hidden>📅 Remind me</button><button class="bt w" onclick="dl($('card2'))">⬇ PNG</button><a class="bt" href="?">🍀 Send luck back</a></div></div>
+<footer style="margin-top:30px">Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a></footer>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const OC=[
+{n:'Exam',e:'📚',hl:'All the best for your exam!',ch:0},
+{n:'Interview',e:'💼',hl:'Go ace that interview!',ch:1},
+{n:'New Job',e:'🚀',hl:'Best of luck on your new job!',ch:3},
+{n:'Match',e:'🏆',hl:'Go out there and win it!',ch:7},
+{n:'Journey',e:'✈️',hl:'Safe travels and good luck!',ch:5},
+{n:'Result Day',e:'📜',hl:'Fingers crossed for your result!',ch:4},
+{n:'On Stage',e:'🎤',hl:'Break a leg on stage!',ch:3},
+{n:'Fresh Start',e:'🌱',hl:'Good luck with your new start!',ch:6}];
+const CH=[{e:'🍀',n:'Clover'},{e:'🧿',n:'Nazar'},{e:'🐞',n:'Ladybug'},{e:'🌟',n:'Star'},{e:'🤞',n:'Crossed'},{e:'🌈',n:'Rainbow'},{e:'🐘',n:'Elephant'},{e:'🎲',n:'Dice'}];
+const TN=[
+{n:'💛 Sweet',m:'You’ve worked so hard for this. Go shine — I’m cheering for you every step of the way!'},
+{n:'😄 Funny',m:'Don’t panic, don’t overthink — and if all else fails, blame the Wi-Fi. You’ve got this!'},
+{n:'🎬 Filmy',m:'Picture abhi baaki hai, mere dost — bas hero ki tarah entry maar do!'},
+{n:'🗣️ Hinglish',m:'Bahut bahut shubhkamnayein! Tum zaroor kamyab hoge. Dil se best of luck!'},
+{n:'🔥 Motivating',m:'Prepare, breathe and walk in like you own the place. The hard work is done — now enjoy it!'}];
+const CP=[
+{n:'Lucky Green',bg:'#7ee08a',pp:'#fff8e1',ac:'#ffdd33',tx:'#1a1a1a',bd:'#1a1a1a'},
+{n:'Sunny',bg:'#ffd84d',pp:'#fff4e0',ac:'#ff8a8a',tx:'#1a1a1a',bd:'#1a1a1a'},
+{n:'Sky',bg:'#8fd3ff',pp:'#f4fbff',ac:'#ffd84d',tx:'#1a1a1a',bd:'#1a1a1a'},
+{n:'Bubblegum',bg:'#ff9ecb',pp:'#fff0f7',ac:'#9be8a6',tx:'#1a1a1a',bd:'#1a1a1a'},
+{n:'Orange',bg:'#ffa552',pp:'#fff3e3',ac:'#ffffff',tx:'#1a1a1a',bd:'#1a1a1a'},
+{n:'Midnight',bg:'#2b2d6e',pp:'#14153a',ac:'#ffd84d',tx:'#ffffff',bd:'#ffd84d'}];
+const NF=[["'Lilita One',sans-serif",1],["'Caveat',cursive",1.3],["'Nunito',sans-serif",.88]];
+const ML=['Off','100%','99.9%','110%','∞'];
+const DIM=[[400,400],[540,260],[360,640]];
+let SEL=-1,drag=null;
+const EM=['🍀','🧿','🐞','🌟','🤞','🌈','🐘','🎲','⭐','✨','💫','🔥','💪','🎉','🥳','🎯','🏆','🥇','🎓','📚','✏️','💼','🚀','✈️','🙏','❤️','💛','😎','😄','🤩','🪔','🌸'];
+const g1=v=>{v=String(v||'').trim();try{const it=new Intl.Segmenter().segment(v)[Symbol.iterator]().next();return it.done?'':it.value.segment}catch(e){return Array.from(v)[0]||''}};
+let S={st:[],oc:0,ch:0,tn:0,ly:0,to:'',fr:'',hl:OC[0].hl,x:TN[0].m,num:'7',mt:1,sp:0,cp:0,nf:0,d:'',t:'',rs:''};
+
+function sprinkles(D,W,H){
+ if(D.sp)return'';let s='';const e=CH[D.ch].e;
+ for(let i=0;i<16;i++){const x=(i*97+23)%92,y=(i*53+11)%88,z=16+(i*7)%14,r=(i*47)%60-30;
+  s+=`<span class="sp" style="left:${x}%;top:${y}%;font-size:${z}px;transform:rotate(${r}deg)">${i%3===2?'✨':e}</span>`}
+ return s}
+function drawCard(c,D){
+ const P=CP[D.cp],[W,H]=DIM[D.ly],[nf,k]=NF[D.nf],oc=OC[D.oc],e=CH[D.ch].e,L=D.hl.length;
+ c.dataset.ly=D.ly;c.style.width=W+'px';c.style.height=H+'px';
+ c.style.setProperty('--bg',P.bg);c.style.setProperty('--pp',P.pp);c.style.setProperty('--ac',P.ac);c.style.setProperty('--tx',P.tx);c.style.setProperty('--bd',P.bd);
+ c.style.background=`${P.pp} radial-gradient(circle,rgba(0,0,0,.09) 1.5px,transparent 2px) 0 0/16px 16px`;
+ c.className='card l'+D.ly;
+ const hs=[[36,30,26],[29,25,22],[44,37,32]][D.ly],hz=Math.round((L>34?hs[2]:L>24?hs[1]:hs[0])*k);
+ const msz=[14.5,13,17][D.ly],cz=[104,80,150][D.ly];
+ const to=D.to?`<div class="to">To: ${esc(D.to)}</div>`:'';
+ const nb=D.num?`<div class="nb${D.ly===1?' st':''}"><small>LUCKY</small><b>${esc(D.num)}</b></div>`:'';
+ const mt=D.mt?`<div class="mt"><div class="r"><span>Luck level</span><span>${ML[D.mt]}</span></div><div class="bar"><i style="width:100%"></i></div></div>`:'';
+ const hl=`<div class="hl" style="font-family:${nf};font-size:${hz}px">${esc(D.hl||oc.hl)}</div>`;
+ const ms=D.x?`<div class="ms" style="font-size:${msz}px">${esc(D.x)}</div>`:'';
+ const fm=D.fr?`<div class="fm" style="font-size:${D.ly===2?32:D.ly===1?24:26}px">— ${esc(D.fr)}</div>`:'';
+ let body;
+ if(D.ly===1){
+  body=`<div class="pn">${sprinkles(D,W,H)}<span class="nt" style="top:-17px"></span><span class="nt" style="bottom:-17px"></span>`
+   +`<div class="stub"><div class="ce" style="font-size:${cz}px">${e}</div>${nb}</div><div class="main">${to?to.replace('class="to"','class="to" style="position:static;align-self:flex-start"'):''}${hl}${ms}${mt}${fm}</div></div>`;
+ }else{
+  body=`<div class="pn">${sprinkles(D,W,H)}${to}${nb}<div class="ct" style="gap:${D.ly===2?14:7}px;padding-top:${D.ly===2?10:18}px"><div class="ce" style="font-size:${cz}px">${e}</div>${hl}${ms}${mt}${fm}`
+   +(D.ly===2?`<div class="bt2">GOOD LUCK ✦ ✦ ✦</div>`:'')+`</div></div>`;
+ }
+ const ed=c.id==='card';
+ const stk=(D.st||[]).map((o,i)=>`<span class="stk${ed?' ed':''}${ed&&i===SEL?' sel':''}" data-i="${i}"${ed?' tabindex="0"':''} style="left:${o.x}%;top:${o.y}%;font-size:${o.s}px;transform:translate(-50%,-50%) rotate(${o.r}deg)">${esc(o.e)}</span>`).join('');
+ c.innerHTML=body+stk;
+}
+function fit(c,s){const[w,h]=DIM[+c.dataset.ly||0];
+ s=s||Math.min(1.1,c.parentElement.parentElement.clientWidth/w,(c.id==='card'&&innerWidth>=900)?(innerHeight-140)/h:9);
+ c.style.transform=`scale(${s})`;const p=c.parentElement;p.style.width=w*s+'px';p.style.height=h*s+'px'}
+
+/* ── maker ── */
+function draw(){drawCard($('card'),S);mark();fit($('card'))}
+function mark(){[['ocg',S.oc],['lyg',S.ly],['chg',S.ch],['spg',S.sp],['mtg',S.mt],['tng',S.tn],['nfg',S.nf],['cpg',S.cp]].forEach(([id,v])=>[...$(id).children].forEach((n,i)=>n.classList.toggle('on',i===v)))}
+function setOC(i){S.oc=i;S.hl=OC[i].hl;S.ch=OC[i].ch;$('fhl').value=S.hl;draw()}
+function setTN(i){S.tn=i;S.x=TN[i].m;$('fx').value=S.x;draw()}
+function stInfo(){$('sth').textContent=SEL<0?'None selected. Tap a sticker on the card.':'Selected: '+S.st[SEL].e+' · size '+S.st[SEL].s}
+function addSt(e){if(!e)return;if(S.st.length>=30){alert('That is plenty of stickers. Delete one to add another.');return}const n=S.st.length;S.st.push({e,x:18+(n*19)%64,y:16+(n*27)%68,s:46,r:(n%5-2)*8});SEL=S.st.length-1;draw();stInfo()}
+function addCustom(){const e=g1($('fem').value);if(!e)return;addSt(e);$('fem').value=''}
+function stAct(a){
+ if(a==='clr'){S.st=[];SEL=-1;draw();stInfo();return}
+ if(SEL<0){$('sth').textContent='Tap a sticker on the card first.';return}
+ const o=S.st[SEL];
+ if(a==='sm')o.s=Math.max(14,o.s-8);if(a==='bg')o.s=Math.min(140,o.s+8);if(a==='rl')o.r-=15;if(a==='rr')o.r+=15;
+ if(a==='del'){S.st.splice(SEL,1);SEL=-1}
+ draw();stInfo()}
+function setupStickers(){
+ const card=$('card'),sel=i=>{SEL=i;card.querySelectorAll('.stk').forEach(n=>n.classList.toggle('sel',+n.dataset.i===i));stInfo()};
+ card.addEventListener('pointerdown',e=>{const t=e.target.closest('.stk.ed');
+  if(!t){if(SEL!==-1){SEL=-1;draw();stInfo()}return}
+  sel(+t.dataset.i);drag={i:+t.dataset.i,el:t};t.setPointerCapture(e.pointerId);e.preventDefault()});
+ card.addEventListener('pointermove',e=>{if(!drag)return;const r=card.getBoundingClientRect(),o=S.st[drag.i];
+  o.x=Math.round(Math.min(100,Math.max(0,(e.clientX-r.left)/r.width*100))*10)/10;o.y=Math.round(Math.min(100,Math.max(0,(e.clientY-r.top)/r.height*100))*10)/10;
+  drag.el.style.left=o.x+'%';drag.el.style.top=o.y+'%'});
+ const end=()=>{drag=null};card.addEventListener('pointerup',end);card.addEventListener('pointercancel',end);
+ card.addEventListener('keydown',e=>{const t=e.target.closest('.stk.ed');if(!t)return;const i=+t.dataset.i,o=S.st[i];
+  const mv={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];
+  if(mv){e.preventDefault();o.x=Math.min(100,Math.max(0,o.x+mv[0]));o.y=Math.min(100,Math.max(0,o.y+mv[1]));SEL=i;draw();stInfo();card.querySelector(`[data-i="${i}"]`)?.focus()}
+  else if(e.key==='Delete'||e.key==='Backspace'){e.preventDefault();S.st.splice(i,1);SEL=-1;draw();stInfo()}})}
+function build(){
+ $('ocg').innerHTML=OC.map((o,i)=>`<button class="opt" onclick="setOC(${i})">${o.e} ${o.n}</button>`).join('');
+ $('lyg').innerHTML=['⬜ Square','🎟️ Ticket','📱 Story'].map((n,i)=>`<button class="opt" onclick="S.ly=${i};draw()">${n}</button>`).join('');
+ $('chg').innerHTML=CH.map((o,i)=>`<button class="opt cm" aria-label="${o.n}" onclick="S.ch=${i};draw()"><b>${o.e}</b><span>${o.n}</span></button>`).join('');
+ $('spg').innerHTML=['Sprinkle on','Off'].map((n,i)=>`<button class="opt" onclick="S.sp=${i};draw()">${n}</button>`).join('');
+ $('mtg').innerHTML=ML.map((n,i)=>`<button class="opt" onclick="S.mt=${i};draw()">${n}</button>`).join('');
+ $('tng').innerHTML=TN.map((o,i)=>`<button class="opt" onclick="setTN(${i})">${o.n}</button>`).join('');
+ $('nfg').innerHTML=NF.map(([f],i)=>`<button class="opt" style="font-family:${f};font-size:1.1rem" onclick="S.nf=${i};draw()">Good luck</button>`).join('');
+ $('cpg').innerHTML=CP.map((p,i)=>`<button class="sw" style="background:${p.bg}" title="${p.n}" aria-label="${p.n}" onclick="S.cp=${i};draw()"></button>`).join('');
+ $('trg').innerHTML=EM.map(e=>`<button class="opt" aria-label="Add ${e}" onclick="addSt('${e}')">${e}</button>`).join('');
+ $('fhl').value=S.hl;$('fx').value=S.x;$('fnum').value=S.num;setupStickers();draw()}
+
+/* ── share link ── */
+const enc=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const dec=s=>JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g,'+').replace(/_/g,'/')))));
+function getLink(){
+ const u=location.origin+location.pathname+'?view=1&d='+enc(S);
+ $('lk').value=u;$('wa').href='https://wa.me/?text='+encodeURIComponent('🍀 I sent you some luck! Scratch to reveal it: '+u)}
+function copyLink(){getLink();navigator.clipboard?.writeText($('lk').value).then(()=>alert('Link copied!'),()=>{$('lk').select();document.execCommand('copy')})}
+
+/* ── download ── */
+async function dl(c){
+ if(c.id==='card'&&SEL!==-1){SEL=-1;draw();stInfo()}
+ await document.fonts.ready;fit(c,1);
+ try{const cv=await html2canvas(c,{scale:3,useCORS:true,backgroundColor:null,logging:false});
+  const a=document.createElement('a');a.download='good-luck-card.png';a.href=cv.toDataURL('image/png');a.click()}
+ catch(e){alert('Could not create the PNG. Please try again.')}
+ fit(c)}
+
+/* ── luck rain ── */
+function rain(){
+ const cv=$('cv'),x=cv.getContext('2d'),W=cv.width=innerWidth,H=cv.height=innerHeight,E=['🍀','✨',CH[SD.ch].e,'⭐'];cv.style.display='block';
+ const P=Array.from({length:44},(_,i)=>({x:Math.random()*W,y:-20-Math.random()*H*.6,s:18+Math.random()*16,v:1.8+Math.random()*2.6,w:Math.random()*6,e:E[i%4]}));
+ let f=0;(function d(){x.clearRect(0,0,W,H);P.forEach(p=>{p.y+=p.v;p.w+=.04;p.x+=Math.sin(p.w)*1;x.globalAlpha=Math.max(0,1-f/330);x.font=p.s+'px serif';x.fillText(p.e,p.x,p.y)});
+ if(++f<330)requestAnimationFrame(d);else cv.style.display='none'})()}
+
+/* ── scratch to reveal ── */
+let SD=null,done=false,cx=null;
+function cover(){
+ if(done)return;const st=$('stg2'),cv=$('sc');cv.width=st.clientWidth;cv.height=st.clientHeight;cv.style.left=st.offsetLeft+'px';cv.style.top=st.offsetTop+'px';
+ cx=cv.getContext('2d');const w=cv.width,h=cv.height,g=cx.createLinearGradient(0,0,w,h);
+ g.addColorStop(0,'#b9bfc9');g.addColorStop(.35,'#eef0f4');g.addColorStop(.6,'#aab2bf');g.addColorStop(1,'#dfe3ea');
+ cx.globalCompositeOperation='source-over';cx.fillStyle=g;cx.fillRect(0,0,w,h);
+ cx.fillStyle='rgba(255,255,255,.35)';for(let i=-h;i<w;i+=26)cx.fillRect(i,0,8,h);
+ cx.textAlign='center';cx.fillStyle='#6b7380';cx.font=`${Math.max(18,Math.min(w,h)/9)}px 'Lilita One',sans-serif`;cx.fillText('SCRATCH HERE',w/2,h/2);
+ cx.font=`${Math.max(30,Math.min(w,h)/4)}px serif`;cx.fillText('🍀',w/2,h/2-Math.min(w,h)/7.5);
+}
+function pct(){const cv=$('sc'),w=cv.width,h=cv.height,d=cx.getImageData(0,0,w,h).data;let c=0,n=0;for(let y=0;y<h;y+=10)for(let x=0;x<w;x+=10){n++;if(d[(y*w+x)*4+3]<40)c++}return c/n}
+function reveal(){
+ if(done)return;done=true;$('sc').classList.add('gone');$('skip').hidden=true;$('sh').hidden=true;$('after').hidden=false;rain()}
+function setupScratch(){
+ const cv=$('sc');let down=false,lx=0,ly=0,n=0;
+ const pos=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left)*cv.width/r.width,(e.clientY-r.top)*cv.height/r.height]};
+ cv.addEventListener('pointerdown',e=>{down=true;cv.setPointerCapture(e.pointerId);[lx,ly]=pos(e)});
+ cv.addEventListener('pointermove',e=>{if(!down||done)return;const[x,y]=pos(e);cx.globalCompositeOperation='destination-out';cx.lineWidth=40;cx.lineCap='round';cx.beginPath();cx.moveTo(lx,ly);cx.lineTo(x,y);cx.stroke();lx=x;ly=y;if(++n%6===0&&pct()>.5)reveal()});
+ const up=()=>{down=false;if(!done&&pct()>.5)reveal()};
+ cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',()=>{down=false})}
+
+/* ── share page ── */
+function tick(){
+ const ms=new Date(SD.d+'T'+(SD.t||'00:00'))-Date.now();
+ if(isNaN(ms)){$('cd').hidden=true;return}
+ $('cd').hidden=false;const m=Math.max(0,ms);
+ $('c1').textContent=Math.floor(m/864e5);$('c2').textContent=Math.floor(m/36e5)%24;$('c3').textContent=Math.floor(m/6e4)%60;$('c4').textContent=Math.floor(m/1e3)%60}
+function ics(){
+ const D=SD,p=n=>String(n).padStart(2,'0'),s=new Date(D.d+'T'+(D.t||'09:00')),e=new Date(+s+2*36e5);
+ if(isNaN(s)){alert('No date was added to this card.');return}
+ const f=x=>x.getFullYear()+p(x.getMonth()+1)+p(x.getDate())+'T'+p(x.getHours())+p(x.getMinutes())+'00';
+ const txt=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Wondermayank//GoodLuck//EN','BEGIN:VEVENT','UID:'+Date.now()+'@wondermayank.in','DTSTAMP:'+new Date().toISOString().replace(/[-:]|\.\d+/g,''),'DTSTART:'+f(s),'DTEND:'+f(e),'SUMMARY:Good luck: '+OC[D.oc].n+' 🍀','END:VEVENT','END:VCALENDAR'].join('\r\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/calendar'}));a.download='good-luck.ics';a.click()}
+function init(){
+ const q=new URLSearchParams(location.search);
+ if(q.get('view')){
+  let d={};try{d=dec(q.get('d')||'')}catch(e){}
+  const s=(v,n)=>String(v||'').slice(0,n),ix=(v,a)=>Number.isInteger(v)&&v>=0&&v<a.length?v:0;
+  const D=SD={oc:ix(d.oc,OC),ch:ix(d.ch,CH),tn:0,ly:ix(d.ly,DIM),to:s(d.to,24),fr:s(d.fr,24),hl:s(d.hl,48)||OC[ix(d.oc,OC)].hl,x:s(d.x,140),num:s(d.num,3),mt:ix(d.mt,ML),sp:d.sp===1?1:0,cp:ix(d.cp,CP),nf:ix(d.nf,NF),d:/^\d{4}-\d{2}-\d{2}$/.test(d.d)?d.d:'',t:/^\d{2}:\d{2}$/.test(d.t)?d.t:'',rs:String(d.rs||'').replace(/\D/g,'').slice(0,15),st:(Array.isArray(d.st)?d.st.slice(0,30):[]).map(o=>{const cl=(v,a,b,df)=>isFinite(+v)&&v!==null&&v!==''?Math.min(b,Math.max(a,+v)):df;o=o||{};return{e:g1(o.e),x:cl(o.x,0,100,50),y:cl(o.y,0,100,50),s:cl(o.s,14,140,46),r:cl(o.r,-360,360,0)}}).filter(o=>o.e)};
+  $('s1').textContent=D.fr?D.fr+' sent you some luck 🍀':'Someone sent you some luck 🍀';
+  $('s1').style.textShadow='3px 3px 0 '+CP[D.cp].bg;
+  if(D.rs.length>7){const r=$('rv2');r.hidden=false;r.href='https://wa.me/'+D.rs+'?text='+encodeURIComponent('Thank you for the luck'+(D.fr?', '+D.fr:'')+'! 🍀')}
+  if(D.d)$('icb').hidden=false;
+  $('pm').style.display='none';$('ps').classList.add('show');
+  drawCard($('card2'),D);fit($('card2'));cover();setupScratch();tick();setInterval(tick,1000);document.title='Someone sent you luck 🍀';
+  document.fonts.ready.then(()=>{fit($('card2'));cover()});
+ }else build()}
+addEventListener('resize',()=>{fit($('card'));if(SD){fit($('card2'));cover()}});
+init();
+</script>
+</body>
+</html>

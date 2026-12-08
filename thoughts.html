@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Thinking of You Card Maker — Free Cards to Say You Care | Wondermayank</title>
+<meta name="description" content="Make a free “thinking of you” card: write a note, pick the moments that remind you of them, choose a thought-cloud, starry-night or note style, and share it as a floating bubble they pop open. No sign-up.">
+<meta name="keywords" content="thinking of you card maker, thinking of you message, thoughts card, free e-card, you are in my thoughts, care card, wondermayank cards">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","@id":"https://project.wondermayank.in/love/card/thoughts#app","name":"Thinking of You Card Maker","url":"https://project.wondermayank.in/love/card/thoughts","description":"A free thinking-of-you card maker with thought-cloud, starry-night and note styles, moments that remind you of them, care items, days since you last spoke, a share link that opens as a floating bubble, and PNG download.","applicationCategory":"LifestyleApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"author":{"@type":"Person","name":"Wondermayank","url":"https://about.wondermayank.in"},"isPartOf":{"@type":"WebSite","name":"Project Wondermayank","url":"https://project.wondermayank.in/"}},
+{"@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Project Wondermayank","item":"https://project.wondermayank.in/"},
+{"@type":"ListItem","position":2,"name":"Love & Greeting Cards Studio","item":"https://project.wondermayank.in/love"},
+{"@type":"ListItem","position":3,"name":"Card Studio","item":"https://project.wondermayank.in/love/card"},
+{"@type":"ListItem","position":4,"name":"Thinking of You Card Maker","item":"https://project.wondermayank.in/love/card/thoughts"}]}]}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Nunito:wght@600;700;800&family=Caveat:wght@600;700&family=Kalam:wght@400;700&display=swap" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<style>
+:root{--ink:#2c2748;--vi:#8f7bff;--pk:#f08fb0;--cr:#fffaf3}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:hidden}
+body{font-family:'Nunito',system-ui,sans-serif;font-weight:700;font-size:15px;color:#fff;background:linear-gradient(180deg,#25255f 0,#5d4fc4 48%,#f1a2c0 100%) fixed;min-height:100vh;overflow-x:hidden;position:relative}
+body::before{content:'';position:fixed;inset:0;pointer-events:none;opacity:.75;background-image:radial-gradient(1.5px 1.5px at 22px 34px,#fff,transparent),radial-gradient(1px 1px at 96px 84px,#fff,transparent),radial-gradient(1.5px 1.5px at 168px 22px,#ffe9a8,transparent),radial-gradient(1px 1px at 140px 104px,#fff,transparent);background-size:200px 120px}
+body>*{position:relative}
+button{font-family:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #ffe9a8;outline-offset:2px}
+[hidden]{display:none!important}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 22px}
+.brand{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:700;font-size:1.7rem}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:11px 22px;border:0;border-radius:50px;background:linear-gradient(135deg,var(--vi),var(--pk));color:#fff;font-weight:800;font-size:.92rem;text-decoration:none;box-shadow:0 8px 22px rgba(60,40,140,.35)}
+.bt:active{transform:scale(.96)}
+.bt.o{background:transparent;border:2px solid currentColor;box-shadow:none;color:var(--ink)}
+.top .bt.o,.pv .bt.o,#ps .bt.o{color:#fff}
+.hero{text-align:center;padding:30px 18px 8px}
+.hero h1{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:clamp(2.3rem,7.5vw,4rem);line-height:1.05}
+.hero p{max-width:500px;margin:12px auto 0;line-height:1.55;opacity:.9;font-weight:600}
+.wrap{max-width:1100px;margin:0 auto;padding:22px 14px 90px;display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+.wrap>*{min-width:0}
+@media(min-width:900px){.wrap{grid-template-columns:440px minmax(0,1fr)}.pv{position:sticky;top:14px;align-self:start}#fb{display:none!important}}
+.fm{display:flex;flex-direction:column;gap:16px}
+.pn{background:var(--cr);color:var(--ink);border-radius:30px 30px 30px 8px;padding:20px 20px 8px;box-shadow:0 14px 34px rgba(30,20,90,.28)}
+.pn h2{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:1.45rem;margin-bottom:12px}
+.fi{margin-bottom:14px}.fi>label{display:block;font-size:.8rem;margin-bottom:5px;opacity:.75}
+input[type=text],input[type=date],input[type=tel],textarea,select{width:100%;padding:10px 14px;border:2px solid #e2dcf8;border-radius:16px;font:inherit;background:#fff;color:var(--ink)}
+textarea{resize:vertical;min-height:84px;line-height:1.45}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--vi);box-shadow:0 0 0 4px rgba(143,123,255,.2)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.cp{padding:8px 15px;border:2px solid #e2dcf8;border-radius:50px;background:#fff;font-weight:800;font-size:.86rem}
+.cp.on{background:linear-gradient(135deg,var(--vi),var(--pk));color:#fff;border-color:transparent}
+.sw{width:44px;height:44px;border-radius:50%;border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.sw.on{box-shadow:0 0 0 3px var(--vi)}
+.hint{font-size:.82rem;opacity:.7;margin:-4px 0 14px;line-height:1.4}
+.mem{display:grid;grid-template-columns:70px 1fr;gap:8px;margin-bottom:10px}
+.mem select{padding:10px 4px;text-align:center;font-size:1.1rem}
+.lbl{text-align:center;font-family:'Cormorant Garamond',serif;font-weight:700;font-size:1.25rem;margin-bottom:12px}
+.stage{margin:0 auto;overflow:hidden;border-radius:14px;box-shadow:0 18px 44px rgba(20,10,70,.45)}
+.pv .row{justify-content:center;margin-top:18px}
+#fb{position:fixed;right:14px;bottom:14px;z-index:50}
+/* card */
+.card{position:relative;overflow:hidden;transform-origin:0 0;font-weight:700;color:var(--ink)}
+.in{position:absolute;inset:0;padding:26px 26px 22px;display:flex;flex-direction:column;gap:10px;text-align:left}
+.lb{font-family:'Nunito',sans-serif;font-weight:800;font-size:12px;color:var(--ac)}
+.rm{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:15px}
+.hd{line-height:1.05}.msg{line-height:1.2}.sig{line-height:1.1}
+.ft{margin-top:auto}
+.sm{font-family:'Nunito',sans-serif;font-weight:700;font-size:11px;line-height:1.4;opacity:.85}
+.bub{position:relative;background:var(--bb);border-radius:34px;padding:18px 22px;margin-bottom:12px}
+.bub i{position:absolute;background:var(--bb);border-radius:50%}.d1{width:18px;height:18px;left:34px;bottom:-14px}.d2{width:10px;height:10px;left:20px;bottom:-27px}
+.tps{display:flex;flex-wrap:wrap;gap:7px}
+.tp{background:var(--bb);border-radius:50px;padding:3px 13px;line-height:1.25}
+.cr{font-size:.6em;vertical-align:middle}
+.sky{position:absolute;inset:0;opacity:.8;background-image:radial-gradient(1.5px 1.5px at 20px 30px,var(--ac),transparent),radial-gradient(1px 1px at 70px 90px,var(--ink),transparent),radial-gradient(1.5px 1.5px at 120px 50px,var(--ac),transparent);background-size:140px 110px}
+.sl{position:absolute;width:134px;text-align:center;line-height:1.1}
+.nt{position:absolute;inset:22px;background:var(--bb);border-radius:22px;display:flex;gap:18px;padding:26px 22px 18px}
+.nl{flex:1.35;display:flex;flex-direction:column;gap:8px;min-width:0}
+.nr{flex:1;border-left:2px dashed var(--ac);padding-left:16px;display:flex;flex-direction:column;gap:7px;min-width:0}
+.tape{position:absolute;top:-12px;left:50%;width:90px;height:22px;margin-left:-45px;background:var(--ac);opacity:.6;transform:rotate(-2deg)}
+.mi{display:flex;gap:6px;line-height:1.2}
+/* share */
+#ps{display:none;min-height:100vh;flex-direction:column;align-items:center;text-align:center;padding-bottom:30px}
+#ps.show{display:flex}
+.s1{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:clamp(1.9rem,6vw,2.8rem);line-height:1.15;max-width:620px;margin:28px 16px 16px}
+.rv{width:min(560px,94vw)}
+.ov{position:fixed;inset:0;z-index:90;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;background:linear-gradient(180deg,#25255f,#5d4fc4 55%,#f1a2c0);text-align:center;padding:20px}
+.ov h2{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:clamp(1.8rem,6vw,2.6rem)}
+.ov p{font-size:.95rem;opacity:.85}
+.ov.go{opacity:0;pointer-events:none;transition:opacity .8s 1.2s}
+.bb{width:min(220px,60vw);aspect-ratio:1;border-radius:50%;border:0;background:radial-gradient(circle at 32% 28%,#fff,#dcd3ff 45%,#9d8cf5);font-size:72px;box-shadow:0 0 60px rgba(255,255,255,.5);animation:fl 3s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-14px)}}
+.ov.go .bb{transform:scale(2.4);opacity:0;transition:transform .7s,opacity .6s;animation:none}
+#cv{position:fixed;inset:0;pointer-events:none;z-index:99;display:none}
+footer{text-align:center;padding:22px 14px;font-size:.9rem;margin-top:auto;width:100%;background:rgba(255,255,255,.12);border-top:1px solid rgba(255,255,255,.3)}
+footer a{color:#ffe9a8}
+@media(prefers-reduced-motion:reduce){.bb{animation:none}.ov.go,.ov.go .bb{transition:none}}
+</style>
+<!-- SEO / AEO / GEO / AIO / SXO Meta Tags -->
+<link rel="canonical" href="https://project.wondermayank.in/love/card/thoughts">
+<link rel="alternate" hreflang="en-IN" href="https://project.wondermayank.in/love/card/thoughts">
+<link rel="alternate" hreflang="x-default" href="https://project.wondermayank.in/love/card/thoughts">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow">
+<meta name="author" content="Mayank (Wondermayank)">
+<meta name="publisher" content="Project Wondermayank">
+<meta name="geo.region" content="IN-MP">
+<meta name="geo.placename" content="Sironj, Madhya Pradesh, India">
+<meta name="geo.position" content="24.1016;77.6908">
+<meta name="ICBM" content="24.1016, 77.6908">
+<meta name="language" content="English">
+<meta http-equiv="content-language" content="en-IN">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Project Wondermayank">
+<meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://project.wondermayank.in/love/card/thoughts">
+<meta property="og:title" content="Thinking of You Card Maker — Free Cards to Say You Care | Wondermayank">
+<meta property="og:description" content="Make a free “thinking of you” card: write a note, pick the moments that remind you of them, choose a thought-cloud, starry-night or note style, and share it as a floating bubble they pop open. No sign-up.">
+<meta property="og:image" content="https://project.wondermayank.in/img/og-love-card-thoughts.png">
+<meta property="og:image:secure_url" content="https://project.wondermayank.in/img/og-love-card-thoughts.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Thinking of You Card Maker — Free Cards to Say You Care | Wondermayank">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@wondermayankx">
+<meta name="twitter:creator" content="@wondermayankx">
+<meta name="twitter:title" content="Thinking of You Card Maker — Free Cards to Say You Care | Wondermayank">
+<meta name="twitter:description" content="Make a free “thinking of you” card: write a note, pick the moments that remind you of them, choose a thought-cloud, starry-night or note style, and share it as a floating bubble they pop open. No sign-up.">
+<meta name="twitter:image" content="https://project.wondermayank.in/img/og-love-card-thoughts.png">
+<meta name="twitter:image:alt" content="Thinking of You Card Maker — Free Cards to Say You Care | Wondermayank">
+<link rel="alternate" type="text/plain" title="LLMs Index" href="https://project.wondermayank.in/llms.txt">
+<link rel="alternate" type="text/plain" title="LLMs Full Context" href="https://project.wondermayank.in/llms-full.txt">
+<link rel="alternate" type="text/plain" title="AI Crawler Policy" href="https://project.wondermayank.in/ai.txt">
+<script type="application/ld+json" data-schema="heavy">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://project.wondermayank.in/#website", "url": "https://project.wondermayank.in/", "name": "Project Wondermayank", "inLanguage": "en-IN", "publisher": {"@id": "https://project.wondermayank.in/#org"}}, {"@type": "Organization", "@id": "https://project.wondermayank.in/#org", "name": "Project Wondermayank", "url": "https://project.wondermayank.in/", "logo": {"@type": "ImageObject", "url": "https://project.wondermayank.in/favicon.svg"}, "founder": {"@id": "https://wondermayank.in/#person"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "Person", "@id": "https://wondermayank.in/#person", "name": "Mayank", "alternateName": "Wondermayank", "url": "https://wondermayank.in/", "jobTitle": "Founder & Developer", "address": {"@type": "PostalAddress", "addressLocality": "Sironj", "addressRegion": "Madhya Pradesh", "addressCountry": "IN"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "ImageObject", "@id": "https://project.wondermayank.in/love/card/thoughts#primaryimage", "url": "https://project.wondermayank.in/img/og-love-card-thoughts.png", "contentUrl": "https://project.wondermayank.in/img/og-love-card-thoughts.png", "width": 1200, "height": 630, "caption": "Thinking of You Card Maker"}, {"@type": "WebPage", "@id": "https://project.wondermayank.in/love/card/thoughts#webpage", "url": "https://project.wondermayank.in/love/card/thoughts", "name": "Thinking of You Card Maker — Free Cards to Say You Care | Wondermayank", "description": "Make a free “thinking of you” card: write a note, pick the moments that remind you of them, choose a thought-cloud, starry-night or note style, and share it as a floating bubble they pop open. No sign-up.", "keywords": "thinking of you card maker, thinking of you message, thoughts card, free e-card, you are in my thoughts, care card, wondermayank cards", "inLanguage": "en-IN", "dateModified": "2026-12-02", "isPartOf": {"@id": "https://project.wondermayank.in/#website"}, "primaryImageOfPage": {"@id": "https://project.wondermayank.in/love/card/thoughts#primaryimage"}, "breadcrumb": {"@id": "https://project.wondermayank.in/love/card/thoughts#breadcrumb"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", "h2", ".hero-sub", ".aeo-geo-guide p"]}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}, "mainEntity": {"@id": "https://project.wondermayank.in/love/card/thoughts#app"}}, {"@type": "BreadcrumbList", "@id": "https://project.wondermayank.in/love/card/thoughts#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://project.wondermayank.in/"}, {"@type": "ListItem", "position": 2, "name": "Love", "item": "https://project.wondermayank.in/love"}, {"@type": "ListItem", "position": 3, "name": "Card", "item": "https://project.wondermayank.in/love/card"}, {"@type": "ListItem", "position": 4, "name": "Thoughts", "item": "https://project.wondermayank.in/love/card/thoughts"}]}, {"@type": "WebApplication", "@id": "https://project.wondermayank.in/love/card/thoughts#app", "name": "Thinking of You Card Maker", "url": "https://project.wondermayank.in/love/card/thoughts", "description": "Make a free “thinking of you” card: write a note, pick the moments that remind you of them, choose a thought-cloud, starry-night or note style, and share it as a floating bubble they pop open. No sign-up.", "applicationCategory": "LifestyleApplication", "applicationSubCategory": "Love Web Application", "operatingSystem": "Any (Web Browser)", "browserRequirements": "Requires JavaScript. Requires HTML5.", "inLanguage": "en-IN", "isAccessibleForFree": true, "featureList": ["Wondermayank tool — 100% free and ad-free", "No ads, no popups, and no sign-up required", "Runs client-side in your browser for privacy", "Works on desktop and mobile browsers"], "image": {"@id": "https://project.wondermayank.in/love/card/thoughts#primaryimage"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock"}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}}]}</script>
+</head>
+<body>
+<canvas id="cv"></canvas>
+
+<div id="pm">
+<nav class="top"><div class="brand">💭 Thinking of You</div><a class="bt o" href="https://project.wondermayank.in/love/card">Other Cards</a></nav>
+<header class="hero">
+<h1>You crossed my mind today</h1>
+<p>Write a short note, pick the moments that remind you of them, and send it as a floating thought bubble. Let them know they’re always in your thoughts.</p>
+</header>
+<main class="wrap">
+<aside class="pv">
+<div class="lbl">Your card</div>
+<div class="stage" id="stg"><div class="card" id="card"></div></div>
+<div class="row"><button class="bt" onclick="dl($('card'))">⬇ Download PNG</button></div>
+</aside>
+
+<div class="fm">
+<section class="pn"><h2>Who are you thinking of?</h2>
+<div class="fi"><div class="row" id="whg"></div></div>
+<div class="g2"><div class="fi"><label for="fto">Their name</label><input type="text" id="fto" maxlength="24" placeholder="Riya" oninput="S.to=this.value;draw()"></div>
+<div class="fi"><label for="ffr">Your name</label><input type="text" id="ffr" maxlength="24" placeholder="Mayank" oninput="S.fr=this.value;draw()"></div></div></section>
+
+<section class="pn"><h2>What’s on your mind?</h2>
+<div class="fi"><label>Tone</label><div class="row" id="tng"></div></div>
+<div class="fi"><label for="fx">Your message</label><textarea id="fx" maxlength="150" oninput="S.x=this.value;draw()"></textarea></div>
+<p class="hint">Picking who and a tone fills this in. Make it yours.</p>
+<div class="fi"><label>Handwriting</label><div class="row" id="nfg"></div></div></section>
+
+<section class="pn"><h2>When do you think of them?</h2>
+<div class="fi"><label>Tap an idea to add it</label><div class="row" id="mpg"></div></div>
+<div id="mems"></div>
+<p class="hint">Up to four moments. Each one shows on the card as a thought.</p></section>
+
+<section class="pn"><h2>Little extras</h2>
+<div class="fi"><label>Sending you (pick up to 4)</label><div class="row" id="cig"></div></div>
+<div class="g2"><div class="fi"><label for="fsg">Our song (optional)</label><input type="text" id="fsg" maxlength="40" placeholder="e.g. Tum Hi Ho" oninput="S.sg=this.value;draw()"></div>
+<div class="fi"><label for="fls">Last time we spoke</label><input type="date" id="fls" oninput="S.ls=this.value;draw()"></div></div></section>
+
+<section class="pn"><h2>Card style</h2>
+<div class="fi"><label>Format</label><div class="row" id="fmg"></div></div>
+<div class="fi"><label>Colours</label><div class="row" id="thg"></div></div></section>
+
+<section class="pn"><h2>Send it</h2>
+<div class="fi"><label for="frs">Your WhatsApp (so they can reply)</label><input type="tel" id="frs" maxlength="15" placeholder="With country code, e.g. 919876543210" oninput="S.rs=this.value"></div>
+<div class="fi"><input type="text" id="lk" readonly aria-label="Share link" value="Tap “Get link” to create it"></div>
+<div class="row" style="margin-bottom:14px"><button class="bt" onclick="getLink()">Get link</button><button class="bt o" onclick="copyLink()">Copy</button><a class="bt o" id="wa" href="#" target="_blank" rel="noopener" onclick="getLink()">WhatsApp</a></div></section>
+</div>
+</main>
+<button class="bt" id="fb" onclick="scrollTo({top:0,behavior:'smooth'})">💭 Preview</button>
+<footer>Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a> | <a href="https://project.wondermayank.in/thundertechnology/" target="_blank" rel="noopener">THunderTechnology</a><br>© 2026 THunderTechnology</footer>
+</div>
+
+<div id="ps">
+<div class="ov" id="ov"><h2 id="oh">A thought is floating your way</h2>
+<button class="bb" id="bbtn" aria-label="Pop the bubble to open your card" onclick="openB()">💭</button>
+<p>Tap the bubble to pop it</p></div>
+<div class="s1" id="s1">Someone is thinking of you</div>
+<div class="rv"><div class="stage" id="stg2"><div class="card" id="card2"></div></div></div>
+<div class="row" style="justify-content:center;margin:22px 14px 0">
+<a class="bt" id="rv2" target="_blank" rel="noopener" href="#" hidden>💭 Say you’re thinking of them too</a><button class="bt o" onclick="dl($('card2'))">⬇ PNG</button><a class="bt o" href="?">Write one back</a></div>
+<footer style="margin-top:30px">Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a></footer>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const g1=v=>{v=String(v||'').trim();try{const it=new Intl.Segmenter().segment(v)[Symbol.iterator]().next();return it.done?'':it.value.segment}catch(e){return Array.from(v)[0]||''}};
+const WH=['Best friend','Partner','Mom','Dad','Sibling','Old friend'];
+const TN=['💛 Heartfelt','😄 Playful','🌙 Poetic','🗣️ Hinglish'];
+const MS=[
+['You crossed my mind today, like you do every day. I hope you know how much you matter to me.','Random thought alert: you! Just checking in because my brain keeps playing your greatest hits.','Like stars that stay behind the daylight, you are always in my thoughts, quietly shining.','Yaar, bas yeh batana tha ki tu aaj bhi mere dimaag mein hai. Tu hai toh sab theek lagta hai.'],
+['No matter how busy the day gets, my thoughts find their way back to you. You are my favourite thought.','Thinking of you again. Sorry, not sorry. You live in my head rent-free and I love it.','Every thought I have is a small bird that flies home to you.','Din bhar tumhare hi khayal aate rehte hain. Tum meri har soch mein ho.'],
+['Mom, you are in my thoughts every single day. Thank you for everything. I love you.','Mom, just thinking of you and your food. And you too, obviously. Okay, equally!','Your love is the gentle light I carry in my thoughts, wherever I am.','Maa, aaj phir aapki yaad aayi. Aap hamesha meri dua aur meri duniya ho.'],
+['Dad, you are in my thoughts more than you know. Thank you for always being my strength.','Dad, thinking of you. Yes, I know you will reply with a thumbs up. I’ll take it!','You are the quiet mountain in my thoughts, steady and always there.','Papa, aap mere khayalon mein hamesha rehte ho. Aap hi meri himmat ho.'],
+['You may annoy me, but you are always in my thoughts. I am so glad you are mine.','Thinking of you, my favourite troublemaker. Please don’t let it go to your head!','Same roots, same stars. Wherever we go, you are in my thoughts.','Oye, tu mere dimaag mein aa gaya aaj. Tere bina masti adhoori hai, jaldi baat kar!'],
+['Time passes, but you stay in my thoughts. I hope life is treating you gently.','Hey stranger! Your name popped into my head so here I am. How are you, really?','Some friends stay in your thoughts like old songs that never fade.','Purane din yaad aaye toh tu yaad aaya. Kaisa hai? Kabhi toh baat kar le yaar!']];
+const MP=[{t:'I hear our song',e:'🎵'},{t:'I make my morning chai',e:'☕'},{t:'it rains',e:'🌧️'},{t:'I see your favourite food',e:'🍜'},{t:'the sun sets',e:'🌅'},{t:'I see old photos',e:'📸'},{t:'something makes me laugh',e:'😂'},{t:'I look at the moon',e:'🌙'}];
+const ME=['🎵','☕','🌧️','🍜','🌅','📸','😂','🌙','🚗','🎬','🌸','✨'];
+const CI=[{e:'🤗',n:'Hugs'},{e:'💪',n:'Strength'},{e:'🙏',n:'Prayers'},{e:'😊',n:'Smiles'},{e:'🌻',n:'Sunshine'},{e:'☕',n:'Chai'},{e:'🌙',n:'Good dreams'},{e:'💌',n:'Love'}];
+const FM=['☁️ Thought cloud','🌌 Starry night','📝 Note'];
+const DIM=[[400,520],[400,520],[540,380]];
+const L1='rgba(255,255,255,.74)',D1='rgba(255,255,255,.14)';
+const TH=[
+{n:'Daydream',a:'#dff0ff',b:'#fbe3f1',ink:'#2c3a63',ac:'#6c8fe0',bb:L1},
+{n:'Twilight',a:'#3b3a85',b:'#a879c9',ink:'#ffffff',ac:'#ffd6a5',bb:D1},
+{n:'Dawn',a:'#ffe6c7',b:'#ffc2d1',ink:'#5a2f3f',ac:'#e8708f',bb:L1},
+{n:'Lavender',a:'#efe6ff',b:'#d6c8ff',ink:'#3d2f6b',ac:'#7b5cf0',bb:L1},
+{n:'Midnight',a:'#0f1230',b:'#2b2f6b',ink:'#f1f0ff',ac:'#ffe08a',bb:D1},
+{n:'Sage',a:'#e8f5e3',b:'#cfe8cf',ink:'#2f4a35',ac:'#4f9a63',bb:L1}];
+const NF=[["'Caveat',cursive",1],["'Kalam',cursive",.8],["'Cormorant Garamond',serif",1.05]];
+let S={who:0,tn:0,fm:0,th:0,nf:0,to:'',fr:'',x:MS[0][0],mem:[{t:'I hear our song',e:'🎵'},{t:'I make my morning chai',e:'☕'},{t:'',e:'🌅'},{t:'',e:'🌙'}],ci:[0,3],sg:'',ls:'',rs:''};
+
+const daysSince=d=>{if(!d)return null;const n=Math.floor((Date.now()-new Date(d+'T00:00'))/864e5);return isNaN(n)||n<0?null:n};
+
+function drawCard(c,D){
+ const T=TH[D.th],[W,H]=DIM[D.fm],[hf,k]=NF[D.nf],L=D.x.length;
+ c.dataset.fm=D.fm;c.style.width=W+'px';c.style.height=H+'px';
+ ['ink','ac','a','b','bb'].forEach(n=>c.style.setProperty('--'+n,T[n]));
+ c.style.background=`linear-gradient(165deg,${T.a},${T.b})`;c.style.color=T.ink;c.style.fontFamily=hf;
+ const mem=D.mem.filter(m=>m.t).slice(0,4),n=mem.length,to=D.to||'',fr=D.fr||'';
+ const care=D.ci.map(i=>CI[i].e).join(' '),ds=daysSince(D.ls);
+ const stat=ds!==null?ds+' day'+(ds===1?'':'s')+' since we last spoke':'';
+ const extra=(D.sg?`<div class="sm">🎵 Our song: ${esc(D.sg)}</div>`:'')+(stat?`<div class="sm">${esc(stat)}</div>`:'');
+ let h='';
+ if(D.fm===0){
+  const fs=Math.round((L>110?25:L>80?28:31)*k);
+  h=`<div class="in"><div class="lb">Thinking of you</div><div class="hd" style="font-size:${Math.round(36*k)}px">Hi ${esc(to||'you')},</div>`
+   +`<div class="bub msg" style="font-size:${fs}px">${esc(D.x)}<i class="d1"></i><i class="d2"></i></div>`
+   +(n?`<div class="rm">I think of you when…</div><div class="tps">`+mem.map(m=>`<span class="tp" style="font-size:${Math.round(19*k)}px">${esc(m.e)} ${esc(m.t)}</span>`).join('')+`</div>`:'')
+   +`<div class="ft"><div class="sig" style="font-size:${Math.round(34*k)}px">${fr?'— '+esc(fr):''}${care?` <span class="cr">${care}</span>`:''}</div>${extra}</div></div>`;
+ }else if(D.fm===1){
+  const PS={1:[[200,90]],2:[[100,55],[290,130]],3:[[80,45],[250,95],[130,170]],4:[[80,40],[260,55],[140,120],[280,180]]};
+  const fs=Math.round((L>110?20:L>80?22:25)*k);
+  h=`<div class="sky"></div><div style="position:absolute;left:0;right:0;top:24px;text-align:center"><div class="lb">Thinking of you</div><div class="hd" style="font-size:${Math.round(38*k)}px;margin-top:4px">${to?'for '+esc(to):'a little note'}</div></div>`;
+  if(n){const P=PS[n];
+   h+=`<svg width="400" height="260" viewBox="0 0 400 260" style="position:absolute;left:0;top:100px"><polyline points="${P.map(p=>p.join(',')).join(' ')}" fill="none" stroke="var(--ac)" stroke-width="1.5" stroke-dasharray="4 5" opacity=".7"/>${P.map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="10" fill="var(--ac)" opacity=".25"/><circle cx="${p[0]}" cy="${p[1]}" r="4.5" fill="var(--ac)"/>`).join('')}</svg>`
+    +P.map(([x,y],i)=>`<div class="sl" style="left:${Math.max(6,Math.min(260,x-67))}px;top:${y+114}px;font-size:${Math.round(18*k)}px">${esc(mem[i].e)} ${esc(mem[i].t)}</div>`).join('');
+  }else h+=`<div style="position:absolute;left:0;right:0;top:130px;text-align:center;font-size:90px">🌙</div>`;
+  h+=`<div style="position:absolute;left:28px;right:28px;bottom:20px;text-align:center"><div class="msg" style="font-size:${fs}px">${esc(D.x)}</div>`
+   +`<div class="sig" style="font-size:${Math.round(30*k)}px;margin-top:6px">${fr?'— '+esc(fr):''}${care?` <span class="cr">${care}</span>`:''}</div>${extra}</div>`;
+ }else{
+  h=`<div class="nt"><div class="tape"></div><div class="nl"><div class="hd" style="font-size:${Math.round(34*k)}px">Hi ${esc(to||'you')},</div>`
+   +`<div class="msg" style="font-size:${Math.round((L>110?21:L>80?23:26)*k)}px">${esc(D.x)}</div>`
+   +`<div class="sig" style="font-size:${Math.round(32*k)}px;margin-top:auto">${fr?'— '+esc(fr):''}</div></div>`
+   +`<div class="nr"><div class="lb">Thinking of you</div>`
+   +(n?`<div class="rm">I think of you when…</div>`+mem.map(m=>`<div class="mi" style="font-size:${Math.round(20*k)}px"><span>${esc(m.e)}</span><span>${esc(m.t)}</span></div>`).join(''):`<div style="font-size:60px;text-align:center">💭</div>`)
+   +`<div class="ft">${care?`<div class="sm">Sending you ${care}</div>`:''}${extra}</div></div></div>`;
+ }
+ c.innerHTML=h;
+}
+function fit(c,s){const[w,h]=DIM[+c.dataset.fm||0];
+ s=s||Math.min(1.1,c.parentElement.parentElement.clientWidth/w,(c.id==='card'&&innerWidth>=900)?(innerHeight-130)/h:9);
+ c.style.transform=`scale(${s})`;const p=c.parentElement;p.style.width=w*s+'px';p.style.height=h*s+'px'}
+
+/* maker */
+function draw(){drawCard($('card'),S);mark();fit($('card'))}
+function mark(){
+ [['whg',S.who],['tng',S.tn],['nfg',S.nf],['fmg',S.fm],['thg',S.th]].forEach(([id,v])=>[...$(id).children].forEach((n,i)=>n.classList.toggle('on',i===v)));
+ [...$('cig').children].forEach((n,i)=>n.classList.toggle('on',S.ci.includes(i)))}
+function setMsg(){S.x=MS[S.who][S.tn];$('fx').value=S.x}
+function setWho(i){S.who=i;setMsg();draw()}
+function setTn(i){S.tn=i;setMsg();draw()}
+function togCI(i){const j=S.ci.indexOf(i);if(j>=0)S.ci.splice(j,1);else{if(S.ci.length>=4){alert('Pick up to 4.');return}S.ci.push(i)}draw()}
+function addPrompt(i){let k=S.mem.findIndex(m=>!m.t);if(k<0)k=3;S.mem[k].t=MP[i].t;S.mem[k].e=MP[i].e;$('mt'+k).value=MP[i].t;$('me'+k).value=MP[i].e;draw()}
+function build(){
+ $('whg').innerHTML=WH.map((n,i)=>`<button class="cp" onclick="setWho(${i})">${n}</button>`).join('');
+ $('tng').innerHTML=TN.map((n,i)=>`<button class="cp" onclick="setTn(${i})">${n}</button>`).join('');
+ $('nfg').innerHTML=NF.map(([f],i)=>`<button class="cp" style="font-family:${f};font-size:1.1rem" onclick="S.nf=${i};draw()">Thinking of you</button>`).join('');
+ $('mpg').innerHTML=MP.map((m,i)=>`<button class="cp" onclick="addPrompt(${i})">${m.e} ${m.t}</button>`).join('');
+ $('mems').innerHTML=S.mem.map((m,i)=>`<div class="mem"><select id="me${i}" aria-label="Moment ${i+1} emoji" onchange="S.mem[${i}].e=this.value;draw()">${ME.map(e=>`<option${e===m.e?' selected':''}>${e}</option>`).join('')}</select>`
+  +`<input type="text" id="mt${i}" maxlength="30" placeholder="I think of you when… (moment ${i+1})" value="${esc(m.t)}" oninput="S.mem[${i}].t=this.value;draw()"></div>`).join('');
+ $('cig').innerHTML=CI.map((o,i)=>`<button class="cp" onclick="togCI(${i})">${o.e} ${o.n}</button>`).join('');
+ $('fmg').innerHTML=FM.map((n,i)=>`<button class="cp" onclick="S.fm=${i};draw()">${n}</button>`).join('');
+ $('thg').innerHTML=TH.map((t,i)=>`<button class="sw" style="background:linear-gradient(135deg,${t.a},${t.b})" title="${t.n}" aria-label="${t.n}" onclick="S.th=${i};draw()"></button>`).join('');
+ $('fx').value=S.x;draw()}
+
+/* share link */
+const enc=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const dec=s=>JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g,'+').replace(/_/g,'/')))));
+function getLink(){
+ const{who,fm,th,nf,to,fr,x,ci,sg,ls,rs}=S,mem=S.mem.filter(m=>m.t).map(({t,e})=>({t,e}));
+ const u=location.origin+location.pathname+'?view=1&d='+enc({who,fm,th,nf,to,fr,x,mem,ci,sg,ls,rs});
+ $('lk').value=u;$('wa').href='https://wa.me/?text='+encodeURIComponent('💭 I was thinking of you, so I made you a little card. Tap the bubble to open it: '+u)}
+function copyLink(){getLink();navigator.clipboard?.writeText($('lk').value).then(()=>alert('Link copied!'),()=>{$('lk').select();document.execCommand('copy')})}
+
+/* download */
+async function dl(c){
+ await document.fonts.ready;fit(c,1);
+ try{const cv=await html2canvas(c,{scale:3,useCORS:true,backgroundColor:null,logging:false});
+  const a=document.createElement('a');a.download='thinking-of-you-card.png';a.href=cv.toDataURL('image/png');a.click()}
+ catch(e){alert('Could not create the PNG. Please try again.')}
+ fit(c)}
+
+/* rising bubbles */
+function rise(){
+ const cv=$('cv'),x=cv.getContext('2d'),W=cv.width=innerWidth,H=cv.height=innerHeight,E=['💭','✨','🫧','☁️','💗'];cv.style.display='block';
+ const P=Array.from({length:34},(_,i)=>({x:Math.random()*W,y:H+20+Math.random()*H*.5,s:16+Math.random()*18,v:1.2+Math.random()*2,w:Math.random()*6,e:E[i%5]}));
+ let f=0;(function d(){x.clearRect(0,0,W,H);P.forEach(p=>{p.y-=p.v;p.w+=.04;p.x+=Math.sin(p.w)*.9;x.globalAlpha=Math.max(0,1-f/340);x.font=p.s+'px serif';x.fillText(p.e,p.x,p.y)});
+ if(++f<340)requestAnimationFrame(d);else cv.style.display='none'})()}
+
+/* share page */
+function openB(){
+ const o=$('ov');if(o.classList.contains('go'))return;o.classList.add('go');
+ setTimeout(rise,300);setTimeout(()=>{o.style.display='none';fit($('card2'))},2100)}
+function init(){
+ const q=new URLSearchParams(location.search);
+ if(q.get('view')){
+  let d={};try{d=dec(q.get('d')||'')}catch(e){}
+  const s=(v,n)=>String(v||'').slice(0,n),ix=(v,a)=>Number.isInteger(v)&&v>=0&&v<a.length?v:0,dt=v=>/^\d{4}-\d{2}-\d{2}$/.test(v)?v:'';
+  const D={who:ix(d.who,WH),fm:ix(d.fm,DIM),th:ix(d.th,TH),nf:ix(d.nf,NF),to:s(d.to,24),fr:s(d.fr,24),x:s(d.x,150),
+   mem:(Array.isArray(d.mem)?d.mem.slice(0,4):[]).map(m=>({t:s(m&&m.t,30),e:g1(m&&m.e)||'💭'})),
+   ci:[...new Set((Array.isArray(d.ci)?d.ci:[]).filter(i=>Number.isInteger(i)&&i>=0&&i<CI.length))].slice(0,4),
+   sg:s(d.sg,40),ls:dt(d.ls),rs:String(d.rs||'').replace(/\D/g,'').slice(0,15)};
+  $('oh').textContent=D.fr?D.fr+' is thinking of you':'A thought is floating your way';
+  $('s1').textContent=D.fr?D.fr+' is thinking of you 💭':'Someone is thinking of you 💭';
+  if(D.rs.length>7){const r=$('rv2');r.hidden=false;r.href='https://wa.me/'+D.rs+'?text='+encodeURIComponent('💭 I got your card'+(D.fr?', '+D.fr:'')+'. Thank you, I am thinking of you too!')}
+  $('pm').style.display='none';$('ps').classList.add('show');
+  drawCard($('card2'),D);fit($('card2'));document.title='A thought for you 💭';
+  document.fonts.ready.then(()=>fit($('card2')));
+ }else build()}
+addEventListener('resize',()=>{fit($('card'));fit($('card2'))});
+init();
+</script>
+</body>
+</html>

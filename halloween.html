@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Halloween Card Maker — Send Spooky, Fun Halloween Wishes | Wondermayank</title>
+<meta name="description" content="Make a free Halloween card: write a spooky or funny wish, add trick-or-treat plans and treats, and share a link that opens when the pumpkin is lit. No sign-up.">
+<meta name="keywords" content="halloween card maker, halloween wishes, spooky halloween message, happy halloween card, free halloween e-card, wondermayank cards">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","@id":"https://project.wondermayank.in/love/card/halloween#app","name":"Halloween Card Maker","url":"https://project.wondermayank.in/love/card/halloween","description":"A free Halloween card maker with letter, pumpkin and tag styles, spooky, sweet, funny and Hinglish wishes, trick-or-treat plans, treats, a share link that opens when the pumpkin is lit, three reply options and PNG download.","applicationCategory":"LifestyleApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"author":{"@type":"Person","name":"Wondermayank","url":"https://about.wondermayank.in"},"isPartOf":{"@type":"WebSite","name":"Project Wondermayank","url":"https://project.wondermayank.in/"}},
+{"@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Project Wondermayank","item":"https://project.wondermayank.in/"},
+{"@type":"ListItem","position":2,"name":"Love & Greeting Cards Studio","item":"https://project.wondermayank.in/love"},
+{"@type":"ListItem","position":3,"name":"Card Studio","item":"https://project.wondermayank.in/love/card"},
+{"@type":"ListItem","position":4,"name":"Halloween Card Maker","item":"https://project.wondermayank.in/love/card/halloween"}]}]}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Creepster&family=Special+Elite&family=Hanken+Grotesk:wght@500;700&family=Covered+By+Your+Grace&family=Nanum+Pen+Script&display=swap" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<style>
+:root{--ink:#ffe9cf;--or:#ff7a1a;--pp:#231233;--bd:#4b2a63;--fd:#160b22}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:hidden}
+body{font-family:'Hanken Grotesk',system-ui,sans-serif;font-weight:500;font-size:15px;color:var(--ink);background:radial-gradient(ellipse at 50% -10%,#3b1a5c,#120820 62%) fixed;min-height:100vh;overflow-x:hidden}
+button{font-family:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+[hidden]{display:none!important}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 22px}
+.brand{font-family:'Creepster',cursive;font-size:1.7rem;letter-spacing:.03em;color:var(--or)}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:11px 22px;border:1px solid var(--or);border-radius:999px;background:var(--or);color:#1b0f2a;font-weight:700;font-size:.92rem;text-decoration:none}
+.bt:active{transform:translateY(1px)}
+.bt.o{background:transparent;color:#ffb066}
+.hero{text-align:center;padding:34px 18px 8px}
+.hero h1{font-family:'Creepster',cursive;font-weight:400;letter-spacing:.03em;color:var(--or);font-size:clamp(2.6rem,9vw,4.6rem);line-height:1.05;text-shadow:0 0 28px rgba(255,122,26,.55)}
+.hero p{max-width:520px;margin:14px auto 0;line-height:1.6;opacity:.9}
+.wrap{max-width:1100px;margin:0 auto;padding:22px 14px 90px;display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+.wrap>*{min-width:0}
+@media(min-width:900px){.wrap{grid-template-columns:440px minmax(0,1fr)}.pv{position:sticky;top:14px;align-self:start}#fb{display:none!important}}
+.fm{display:flex;flex-direction:column;gap:16px}
+.pn{background:var(--pp);border:1px solid var(--bd);border-radius:14px;padding:20px 20px 8px;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.pn h2{font-family:'Creepster',cursive;font-weight:400;letter-spacing:.03em;font-size:1.55rem;color:#ffb066}
+.pn h2::after{content:'';display:block;height:3px;width:70px;margin:4px 0 14px;border-radius:3px;background:var(--or);box-shadow:0 0 10px var(--or)}
+.fi{margin-bottom:14px}.fi>label{display:block;font-size:.82rem;margin-bottom:5px;opacity:.8}
+input[type=text],input[type=tel],textarea{width:100%;padding:10px 14px;border:1px solid #5a3578;border-radius:8px;font:inherit;background:var(--fd);color:var(--ink)}
+textarea{resize:vertical;min-height:90px;line-height:1.5}
+input:focus,textarea:focus{outline:none;border-color:var(--or);box-shadow:0 0 0 3px rgba(255,122,26,.3)}
+::placeholder{color:#a58bbd}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.cp{padding:8px 14px;border:1px solid #5a3578;border-radius:999px;background:var(--fd);font-weight:700;font-size:.86rem}
+.cp.on{background:var(--or);color:#1b0f2a;border-color:var(--or)}
+.sw{width:42px;height:42px;border-radius:50%;border:3px solid #fff;box-shadow:0 1px 6px rgba(0,0,0,.5)}
+.sw.on{box-shadow:0 0 0 3px var(--or)}
+.hint{font-size:.82rem;opacity:.75;margin:-4px 0 14px;line-height:1.45}
+.pr{margin-bottom:10px}
+.lbl{text-align:center;font-family:'Creepster',cursive;letter-spacing:.04em;font-size:1.4rem;color:#ffb066;margin-bottom:12px}
+.stage{margin:0 auto;overflow:hidden;border-radius:6px;box-shadow:0 14px 40px rgba(0,0,0,.6),0 0 40px rgba(255,122,26,.18)}
+.pv .row{justify-content:center;margin-top:20px}
+#fb{position:fixed;right:14px;bottom:14px;z-index:50}
+/* card */
+.card{position:relative;overflow:hidden;transform-origin:0 0}
+.in{position:absolute;inset:0;padding:24px;display:flex;flex-direction:column;gap:7px;text-align:left}
+.in.c{align-items:center;text-align:center;padding:28px 34px 24px}
+.frm{position:absolute;inset:12px;border:1.5px dashed var(--ac);opacity:.7;border-radius:6px}
+.rm{font-family:'Special Elite',monospace;font-size:14px;line-height:1.3;opacity:.9}
+.hd{font-family:'Creepster',cursive;font-weight:400;font-style:normal;letter-spacing:.03em;line-height:1.1;color:var(--ac)}
+.msg{line-height:1.25}.sig{line-height:1.1;margin-top:auto}
+.mi{display:flex;gap:8px;align-items:center;line-height:1.2;text-align:left}
+.dm{flex:0 0 auto;font-style:normal;font-size:.85em}
+.tps{display:flex;flex-wrap:wrap;gap:6px}.c .tps{justify-content:center}
+.pp{font-family:'Hanken Grotesk',sans-serif;font-weight:700;font-size:11.5px;padding:3px 11px;border:1px solid var(--ac);border-radius:999px;background:var(--bb)}
+/* share */
+#ps{display:none;min-height:100vh;flex-direction:column;align-items:center;text-align:center;padding-bottom:30px}
+#ps.show{display:flex}
+.s1{font-family:'Creepster',cursive;font-weight:400;letter-spacing:.03em;color:var(--or);font-size:clamp(2rem,7vw,3.2rem);line-height:1.1;max-width:620px;margin:28px 16px 16px;text-shadow:0 0 24px rgba(255,122,26,.5)}
+.rv{width:min(560px,94vw)}
+.rp{max-width:560px;margin:24px 14px 0}
+.rp p{margin-bottom:12px;line-height:1.5}
+.ov{position:fixed;inset:0;z-index:90;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;background:radial-gradient(circle at 50% 45%,#2a1245,#0c0614 70%);color:#ffe9cf;text-align:center;padding:20px;overflow:hidden}
+.ov h2{font-family:'Creepster',cursive;font-weight:400;letter-spacing:.03em;font-size:clamp(2rem,7vw,3rem);color:var(--or)}
+.ov p{font-size:.95rem;opacity:.85}
+.ov.go{opacity:0;pointer-events:none;transition:opacity .9s}
+.hb{background:none;border:0;padding:16px;position:relative}
+.hb svg{display:block;overflow:visible;max-width:62vw;height:auto;transition:filter 1s}
+.fc{fill:#2b1405;transition:fill .8s}
+.on .fc{fill:#ffd34d}
+.on .hb svg{filter:drop-shadow(0 0 26px rgba(255,150,30,.95));animation:fl 1.2s ease-in-out 1s infinite alternate}
+@keyframes fl{to{filter:drop-shadow(0 0 40px rgba(255,190,60,1))}}
+.bat{position:absolute;left:-60px;font-size:30px;opacity:0}
+.on .bat{animation:fly 2.4s linear forwards}
+@keyframes fly{0%{opacity:1;transform:translate(0,0)}100%{opacity:1;transform:translate(calc(100vw + 120px),-50px)}}
+footer{text-align:center;padding:22px 14px;font-size:.9rem;margin-top:auto;width:100%;background:rgba(0,0,0,.3);border-top:1px solid var(--bd)}
+footer a{color:#ffb066}
+@media(prefers-reduced-motion:reduce){.fc,.ov.go,.hb svg{transition:none}.on .hb svg,.on .bat{animation:none}}
+</style>
+<!-- SEO / AEO / GEO / AIO / SXO Meta Tags -->
+<link rel="canonical" href="https://project.wondermayank.in/love/card/halloween">
+<link rel="alternate" hreflang="en-IN" href="https://project.wondermayank.in/love/card/halloween">
+<link rel="alternate" hreflang="x-default" href="https://project.wondermayank.in/love/card/halloween">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow">
+<meta name="author" content="Mayank (Wondermayank)">
+<meta name="publisher" content="Project Wondermayank">
+<meta name="geo.region" content="IN-MP">
+<meta name="geo.placename" content="Sironj, Madhya Pradesh, India">
+<meta name="geo.position" content="24.1016;77.6908">
+<meta name="ICBM" content="24.1016, 77.6908">
+<meta name="language" content="English">
+<meta http-equiv="content-language" content="en-IN">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Project Wondermayank">
+<meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://project.wondermayank.in/love/card/halloween">
+<meta property="og:title" content="Halloween Card Maker — Send Spooky, Fun Halloween Wishes | Wondermayank">
+<meta property="og:description" content="Make a free Halloween card: write a spooky or funny wish, add trick-or-treat plans and treats, and share a link that opens when the pumpkin is lit. No sign-up.">
+<meta property="og:image" content="https://project.wondermayank.in/img/og-love-card-halloween.png">
+<meta property="og:image:secure_url" content="https://project.wondermayank.in/img/og-love-card-halloween.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Halloween Card Maker — Send Spooky, Fun Halloween Wishes | Wondermayank">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@wondermayankx">
+<meta name="twitter:creator" content="@wondermayankx">
+<meta name="twitter:title" content="Halloween Card Maker — Send Spooky, Fun Halloween Wishes | Wondermayank">
+<meta name="twitter:description" content="Make a free Halloween card: write a spooky or funny wish, add trick-or-treat plans and treats, and share a link that opens when the pumpkin is lit. No sign-up.">
+<meta name="twitter:image" content="https://project.wondermayank.in/img/og-love-card-halloween.png">
+<meta name="twitter:image:alt" content="Halloween Card Maker — Send Spooky, Fun Halloween Wishes | Wondermayank">
+<link rel="alternate" type="text/plain" title="LLMs Index" href="https://project.wondermayank.in/llms.txt">
+<link rel="alternate" type="text/plain" title="LLMs Full Context" href="https://project.wondermayank.in/llms-full.txt">
+<link rel="alternate" type="text/plain" title="AI Crawler Policy" href="https://project.wondermayank.in/ai.txt">
+<script type="application/ld+json" data-schema="heavy">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://project.wondermayank.in/#website", "url": "https://project.wondermayank.in/", "name": "Project Wondermayank", "inLanguage": "en-IN", "publisher": {"@id": "https://project.wondermayank.in/#org"}}, {"@type": "Organization", "@id": "https://project.wondermayank.in/#org", "name": "Project Wondermayank", "url": "https://project.wondermayank.in/", "logo": {"@type": "ImageObject", "url": "https://project.wondermayank.in/favicon.svg"}, "founder": {"@id": "https://wondermayank.in/#person"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "Person", "@id": "https://wondermayank.in/#person", "name": "Mayank", "alternateName": "Wondermayank", "url": "https://wondermayank.in/", "jobTitle": "Founder & Developer", "address": {"@type": "PostalAddress", "addressLocality": "Sironj", "addressRegion": "Madhya Pradesh", "addressCountry": "IN"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "ImageObject", "@id": "https://project.wondermayank.in/love/card/halloween#primaryimage", "url": "https://project.wondermayank.in/img/og-love-card-halloween.png", "contentUrl": "https://project.wondermayank.in/img/og-love-card-halloween.png", "width": 1200, "height": 630, "caption": "Halloween Card Maker"}, {"@type": "WebPage", "@id": "https://project.wondermayank.in/love/card/halloween#webpage", "url": "https://project.wondermayank.in/love/card/halloween", "name": "Halloween Card Maker — Send Spooky, Fun Halloween Wishes | Wondermayank", "description": "Make a free Halloween card: write a spooky or funny wish, add trick-or-treat plans and treats, and share a link that opens when the pumpkin is lit. No sign-up.", "keywords": "halloween card maker, halloween wishes, spooky halloween message, happy halloween card, free halloween e-card, wondermayank cards", "inLanguage": "en-IN", "dateModified": "2026-12-02", "isPartOf": {"@id": "https://project.wondermayank.in/#website"}, "primaryImageOfPage": {"@id": "https://project.wondermayank.in/love/card/halloween#primaryimage"}, "breadcrumb": {"@id": "https://project.wondermayank.in/love/card/halloween#breadcrumb"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", "h2", ".hero-sub", ".aeo-geo-guide p"]}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}, "mainEntity": {"@id": "https://project.wondermayank.in/love/card/halloween#app"}}, {"@type": "BreadcrumbList", "@id": "https://project.wondermayank.in/love/card/halloween#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://project.wondermayank.in/"}, {"@type": "ListItem", "position": 2, "name": "Love", "item": "https://project.wondermayank.in/love"}, {"@type": "ListItem", "position": 3, "name": "Card", "item": "https://project.wondermayank.in/love/card"}, {"@type": "ListItem", "position": 4, "name": "Halloween", "item": "https://project.wondermayank.in/love/card/halloween"}]}, {"@type": "WebApplication", "@id": "https://project.wondermayank.in/love/card/halloween#app", "name": "Halloween Card Maker", "url": "https://project.wondermayank.in/love/card/halloween", "description": "Make a free Halloween card: write a spooky or funny wish, add trick-or-treat plans and treats, and share a link that opens when the pumpkin is lit. No sign-up.", "applicationCategory": "LifestyleApplication", "applicationSubCategory": "Love Web Application", "operatingSystem": "Any (Web Browser)", "browserRequirements": "Requires JavaScript. Requires HTML5.", "inLanguage": "en-IN", "isAccessibleForFree": true, "featureList": ["Wondermayank tool — 100% free and ad-free", "No ads, no popups, and no sign-up required", "Runs client-side in your browser for privacy", "Works on desktop and mobile browsers"], "image": {"@id": "https://project.wondermayank.in/love/card/halloween#primaryimage"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock"}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}}]}</script>
+</head>
+<body>
+
+<div id="pm">
+<nav class="top"><div class="brand">🎃 Halloween</div><a class="bt o" href="https://project.wondermayank.in/love/card">Other Cards</a></nav>
+<header class="hero">
+<h1>Send a spooky wish</h1>
+<p>Write a Halloween wish, add your plans and treats, and share a card that only opens when the pumpkin is lit.</p>
+</header>
+<main class="wrap">
+<aside class="pv">
+<div class="lbl">Your card</div>
+<div class="stage" id="stg"><div class="card" id="card"></div></div>
+<div class="row"><button class="bt" onclick="dl($('card'))">⬇ Download PNG</button></div>
+</aside>
+
+<div class="fm">
+<section class="pn"><h2>Who is it for?</h2>
+<div class="fi"><div class="row" id="whg"></div></div>
+<div class="g2"><div class="fi"><label for="fto">Their name</label><input type="text" id="fto" maxlength="24" placeholder="Riya" oninput="S.to=this.value;draw()"></div>
+<div class="fi"><label for="ffr">Your name</label><input type="text" id="ffr" maxlength="24" placeholder="Mayank" oninput="S.fr=this.value;draw()"></div></div>
+<div class="fi"><label for="fsr">Card headline</label><input type="text" id="fsr" maxlength="28" placeholder="Happy Halloween" oninput="S.sr=this.value;draw()"></div>
+<div class="fi"><div class="row" id="spg"></div></div></section>
+
+<section class="pn"><h2>Your words</h2>
+<div class="fi"><label>Tone</label><div class="row" id="tng"></div></div>
+<div class="fi"><label for="fx">Your message</label><textarea id="fx" maxlength="150" oninput="S.x=this.value;draw()"></textarea></div>
+<p class="hint">Choosing who and a tone fills this in. Edit it in your own words.</p>
+<div class="fi"><label>Handwriting</label><div class="row" id="nfg"></div></div></section>
+
+<section class="pn"><h2>Our spooky plans</h2>
+<div class="fi"><label>Tap an idea to add it</label><div class="row" id="mpg"></div></div>
+<div id="prs"></div>
+<p class="hint">Up to three. Leave them empty for a wish only.</p></section>
+
+<section class="pn"><h2>Treats I’ll bring</h2>
+<div class="fi"><label>Pick up to 3</label><div class="row" id="peg"></div></div></section>
+
+<section class="pn"><h2>Card style</h2>
+<div class="fi"><label>Format</label><div class="row" id="fmg"></div></div>
+<div class="fi"><label>Colours</label><div class="row" id="thg"></div></div></section>
+
+<section class="pn"><h2>Send it</h2>
+<div class="fi"><label for="frs">Your WhatsApp (so they can reply)</label><input type="tel" id="frs" maxlength="15" placeholder="With country code, e.g. 919876543210" oninput="S.rs=this.value"></div>
+<p class="hint">Optional. They get three quick replies to send back.</p>
+<div class="fi"><input type="text" id="lk" readonly aria-label="Share link" value="Tap “Get link” to create it"></div>
+<div class="row" style="margin-bottom:14px"><button class="bt" onclick="getLink()">Get link</button><button class="bt o" onclick="copyLink()">Copy</button><a class="bt o" id="wa" href="#" target="_blank" rel="noopener" onclick="getLink()">WhatsApp</a></div></section>
+</div>
+</main>
+<button class="bt" id="fb" onclick="scrollTo({top:0,behavior:'smooth'})">🎃 Preview</button>
+<footer>Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a> | <a href="https://project.wondermayank.in/thundertechnology/" target="_blank" rel="noopener">THunderTechnology</a><br>© 2026 THunderTechnology</footer>
+</div>
+
+<div id="ps">
+<div class="ov" id="ov"><span class="bat" style="top:14%">🦇</span><span class="bat" style="top:30%;animation-delay:.3s">🦇</span><span class="bat" style="top:62%;animation-delay:.6s">🦇</span>
+<h2 id="oh">Something spooky for you</h2>
+<button class="hb" id="hbb" aria-label="Tap the pumpkin to light it and open the card" onclick="light()"></button>
+<p>Tap the pumpkin to light it</p></div>
+<div class="s1" id="s1">A spooky wish for you</div>
+<div class="rv"><div class="stage" id="stg2"><div class="card" id="card2"></div></div></div>
+<div class="rp" id="rp" hidden><p>Send a reply back, if you like.</p>
+<div class="row" style="justify-content:center"><a class="bt" id="r1" target="_blank" rel="noopener" href="#">🎃 Happy Halloween!</a><a class="bt" id="r2" target="_blank" rel="noopener" href="#">👻 Boo! Let’s celebrate</a><a class="bt" id="r3" target="_blank" rel="noopener" href="#">🍬 Candy back to you</a></div></div>
+<div class="row" style="justify-content:center;margin:20px 14px 0"><button class="bt o" onclick="dl($('card2'))">⬇ PNG</button><a class="bt o" href="?">Make one too</a></div>
+<footer style="margin-top:30px">Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a></footer>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const WH=['Partner','Best friend','Family','Colleague','Everyone'];
+const TN=['🎃 Spooky','🍬 Sweet','😂 Funny','🗣️ Hinglish'];
+const MS=[
+['Happy Halloween! Stay close tonight. Every ghost story is better with your hand in mine, and every dark night is brighter with you.','You are the sweetest treat in my whole year. Happy Halloween to my favourite person. I am so lucky I found you.','Happy Halloween! Warning: I may steal your candy, your hoodie and your heart. The last one is permanent.','Happy Halloween meri jaan! Aaj raat darawni movie dekhenge, aur jab darr lage toh bas mera haath pakad lena.'],
+['Happy Halloween! May your night be full of creaky doors, glowing pumpkins and zero real ghosts. See you in the dark!','Happy Halloween to my best friend. Thanks for making every year less scary and a lot more fun. Treats are on me.','Happy Halloween! I am bringing the costume, you bring the candy, and we will blame the ghost for anything that goes missing.','Happy Halloween yaar! Costume ready rakh, candy kam mat padne dena, aur bhoot aaye toh pehle tu bhaagna!'],
+['Happy Halloween to my family! May our home glow with pumpkin light, warm stories and just the right amount of spooky.','Wishing you a Halloween full of sweet treats, warm hugs and a safe, happy night. Love you all.','Happy Halloween! Hide your sweets, because the little goblins of this house already know where they are.','Aap sabko Halloween ki dher saari shubhkamnayein! Ghar mein roshni, mithai aur thodi si masti bani rahe.'],
+['Happy Halloween! May your inbox stay free of ghosts, your deadlines stay friendly, and your desk glow like a pumpkin.','Wishing you and your team a safe, happy and slightly spooky Halloween. Thank you for being great to work with.','Happy Halloween! The only scary thing today should be the candy bowl on the desk. Please do not check it.','Aapko aur team ko Halloween ki shubhkamnayein! Aaj deadline se zyada koi cheez daraavni nahi honi chahiye.'],
+['Happy Halloween! May your night be full of glowing pumpkins, dancing shadows and treats that never run out.','Sending you candy, kindness and a little pumpkin light. Have a safe, sweet and happy Halloween.','Happy Halloween! Be good, be bold, and if you see a ghost, ask it to share the candy.','Aap sabko Halloween mubarak! Roshan pumpkin, meethi candy aur thoda sa darr, bas itna kaafi hai.']];
+const SP=['Happy Halloween','Boo-tiful Halloween','Spooky wishes','Trick or treat!','Haunted night ahead'];
+const PRM=['Trick or treat with me','Horror movie night','Carve a pumpkin together','Costume party','Share my candy','Haunted walk'];
+const OFF=[{e:'🍬',n:'Candy'},{e:'🍫',n:'Chocolate'},{e:'🎃',n:'A pumpkin'},{e:'🕯️',n:'Candles'},{e:'🍿',n:'Popcorn'},{e:'🎧',n:'Spooky playlist'}];
+const FM=['✉️ Letter','🎃 Pumpkin','🏷️ Tag'];
+const DIM=[[400,520],[400,520],[540,380]];
+const L1='rgba(255,255,255,.6)',D1='rgba(255,255,255,.08)';
+const TH=[
+{n:'Pumpkin Night',a:'#1b0f2a',b:'#2e1646',ink:'#ffe9cf',ac:'#ff8a1f',pk:'#f07a12',gl:'#ffd34d',bb:D1},
+{n:'Witch Purple',a:'#2a1245',b:'#4a1f78',ink:'#f3e6ff',ac:'#b4ff4a',pk:'#ff8a1f',gl:'#e8ff7a',bb:D1},
+{n:'Ghost White',a:'#f4f1fb',b:'#dcd6ee',ink:'#2a1a3d',ac:'#d4600a',pk:'#f58220',gl:'#ffe27a',bb:L1},
+{n:'Blood Moon',a:'#2a0808',b:'#4d0f12',ink:'#ffe5df',ac:'#ff5a4a',pk:'#d9541a',gl:'#ffcf5a',bb:D1},
+{n:'Graveyard',a:'#0f1f1a',b:'#1e3a31',ink:'#e3f5e8',ac:'#8bd66a',pk:'#f08a1a',gl:'#ffe066',bb:D1},
+{n:'Candy Corn',a:'#fff3d6',b:'#ffd89a',ink:'#3b1f0a',ac:'#c4540a',pk:'#f07a12',gl:'#fff0a0',bb:L1}];
+const NF=[["'Special Elite',monospace",.85,400,'normal'],["'Nanum Pen Script',cursive",1.2,400,'normal'],["'Covered By Your Grace',cursive",.9,400,'normal']];
+let S={who:0,tn:0,fm:0,th:0,nf:0,to:'',fr:'',x:MS[0][0],sr:SP[0],pr:['','',''],pe:[],rs:''};
+
+const pump=(T,s,o)=>`<svg width="${s}" height="${Math.round(s*.9)}" viewBox="0 0 100 90"><rect x="46" y="3" width="8" height="15" rx="3" fill="#4f8a2c" transform="rotate(10 50 12)"/><ellipse cx="29" cy="52" rx="24" ry="32" fill="${T.pk}" opacity=".8"/><ellipse cx="71" cy="52" rx="24" ry="32" fill="${T.pk}" opacity=".8"/><ellipse cx="50" cy="52" rx="26" ry="34" fill="${T.pk}"/><path ${o?'class="fc"':`fill="${T.gl}"`} d="M31 40L43 40L37 51ZM57 40L69 40L63 51ZM50 54L46 62L54 62ZM31 66L40 66L43 72L50 66L57 72L60 66L69 66L62 78L38 78Z"/></svg>`;
+const web=(T,s)=>{const E=[[0,0],[5,42],[28,82],[66,100],[100,100]];let d=E.map(([x,y])=>`M100 0L${x} ${y}`).join('');
+ [.3,.55,.8,1].forEach(t=>{d+='M'+E.map(([x,y])=>(100+(x-100)*t).toFixed(0)+' '+(y*t).toFixed(0)).join('L')});
+ return `<svg width="${s}" height="${s}" viewBox="0 0 100 100" style="position:absolute;right:0;top:0;opacity:.4"><path d="${d}" fill="none" stroke="${T.ac}" stroke-width="1.1"/></svg>`};
+const bats=T=>`<svg width="70" height="16" viewBox="0 0 70 16" style="position:absolute;right:20px;bottom:14px;opacity:.55">`+[0,26,50].map((x,i)=>`<path transform="translate(${x} ${i%2?4:0})" d="M0 6Q5 0 10 5Q15 0 20 6Q15 5 10 12Q5 5 0 6Z" fill="${T.ac}"/>`).join('')+`</svg>`;
+
+function drawCard(c,D){
+ const T=TH[D.th],[W,H]=DIM[D.fm],[hf,k,fw,fst]=NF[D.nf],L=D.x.length;
+ c.dataset.fm=D.fm;c.style.width=W+'px';c.style.height=H+'px';
+ ['ink','ac','a','b','bb'].forEach(n=>c.style.setProperty('--'+n,T[n]));
+ c.style.background=`linear-gradient(165deg,${T.a},${T.b})`;c.style.color=T.ink;c.style.fontFamily=hf;c.style.fontWeight=fw;c.style.fontStyle=fst;
+ const to=D.to||'',fr=D.fr||'',wish=esc(D.sr||'Happy Halloween'),wl=(D.sr||'Happy Halloween').length,hk=wl>20?.76:1,pr=D.pr.filter(Boolean).slice(0,3),pe=D.pe.map(i=>OFF[i]);
+ const list=z=>pr.map(p=>`<div class="mi" style="font-size:${Math.round(z*k)}px"><i class="dm">🎃</i><span>${esc(p)}</span></div>`).join('');
+ const pills=pe.length?`<div class="tps">`+pe.map(o=>`<span class="pp">${o.e} ${esc(o.n)}</span>`).join('')+`</div>`:'';
+ const sig=fr?'— '+esc(fr):'';
+ let h='';
+ if(D.fm===0){
+  const fs=Math.round((L>110?21:L>80?23:25)*k);
+  h=web(T,120)+bats(T)+`<div class="in" style="padding:26px 28px 22px">${pump(T,54)}${to?`<div class="rm">Dear ${esc(to)},</div>`:''}`
+   +`<div class="hd" style="font-size:${Math.round(40*hk)}px">${wish}</div><div class="msg" style="font-size:${fs}px">${esc(D.x)}</div>`
+   +(pr.length?`<div class="rm">Our spooky plans</div>`+list(19):'')+pills
+   +`<div class="sig" style="font-size:${Math.round(30*k)}px">${sig}</div></div>`;
+ }else if(D.fm===1){
+  const fs=Math.round((L>110?20:L>80?22:24)*k);
+  h=`<div class="frm"></div>${web(T,90)}<div class="in c">${pump(T,92)}<div class="hd" style="font-size:${Math.round(38*hk)}px">${wish}</div>`
+   +`<div class="msg" style="font-size:${fs}px">${esc(D.x)}</div>${pr.length?`<div style="margin-top:2px">`+list(18)+`</div>`:''}${pills}`
+   +`<div class="sig" style="font-size:${Math.round(28*k)}px">${(to?'For '+esc(to)+' · ':'')+sig}</div></div>`;
+ }else{
+  const fs=Math.round((L>110?17:L>80?18:20)*k);
+  h=`<div class="in" style="flex-direction:row;gap:0;padding:22px 22px 18px"><div style="flex:0 0 150px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px">${pump(T,112)}<div class="rm">Trick or treat?</div></div>`
+   +`<div style="flex:1;min-width:0;border-left:2px dashed ${T.ac};padding-left:20px;display:flex;flex-direction:column;gap:6px">${to?`<div class="rm">Dear ${esc(to)},</div>`:''}`
+   +`<div class="hd" style="font-size:${Math.round(32*hk)}px">${wish}</div><div class="msg" style="font-size:${fs}px">${esc(D.x)}</div>`
+   +(pr.length?list(16):'')+pills+`<div class="sig" style="font-size:${Math.round(26*k)}px">${sig}</div></div></div>`;
+ }
+ c.innerHTML=h;
+}
+function fit(c,s){const[w,h]=DIM[+c.dataset.fm||0];
+ s=s||Math.min(1.1,c.parentElement.parentElement.clientWidth/w,(c.id==='card'&&innerWidth>=900)?(innerHeight-130)/h:9);
+ c.style.transform=`scale(${s})`;const p=c.parentElement;p.style.width=w*s+'px';p.style.height=h*s+'px'}
+
+/* maker */
+function draw(){drawCard($('card'),S);mark();fit($('card'))}
+function mark(){
+ [['whg',S.who],['tng',S.tn],['nfg',S.nf],['fmg',S.fm],['thg',S.th]].forEach(([id,v])=>[...$(id).children].forEach((n,i)=>n.classList.toggle('on',i===v)));
+ [...$('peg').children].forEach((n,i)=>n.classList.toggle('on',S.pe.includes(i)))}
+function setMsg(){S.x=MS[S.who][S.tn];$('fx').value=S.x}
+function setWho(i){S.who=i;setMsg();draw()}
+function setTn(i){S.tn=i;setMsg();draw()}
+function setSr(i){S.sr=SP[i];$('fsr').value=SP[i];draw()}
+function addPr(i){let k=S.pr.findIndex(p=>!p);if(k<0)k=2;S.pr[k]=PRM[i];$('pr'+k).value=PRM[i];draw()}
+function togPe(i){const j=S.pe.indexOf(i);if(j>=0)S.pe.splice(j,1);else{if(S.pe.length>=3){alert('Pick up to 3.');return}S.pe.push(i)}draw()}
+function build(){
+ $('whg').innerHTML=WH.map((n,i)=>`<button class="cp" onclick="setWho(${i})">${n}</button>`).join('');
+ $('tng').innerHTML=TN.map((n,i)=>`<button class="cp" onclick="setTn(${i})">${n}</button>`).join('');
+ $('nfg').innerHTML=NF.map(([f,,w,st],i)=>`<button class="cp" style="font-family:${f};font-weight:${w};font-style:${st};font-size:1.1rem" onclick="S.nf=${i};draw()">Happy Halloween</button>`).join('');
+ $('spg').innerHTML=SP.map((n,i)=>`<button class="cp" onclick="setSr(${i})">${n}</button>`).join('');
+ $('mpg').innerHTML=PRM.map((n,i)=>`<button class="cp" onclick="addPr(${i})">${n}</button>`).join('');
+ $('prs').innerHTML=S.pr.map((p,i)=>`<div class="pr"><input type="text" id="pr${i}" maxlength="30" placeholder="Plan ${i+1}, e.g. Horror movie night" aria-label="Plan ${i+1}" value="${esc(p)}" oninput="S.pr[${i}]=this.value;draw()"></div>`).join('');
+ $('peg').innerHTML=OFF.map((o,i)=>`<button class="cp" onclick="togPe(${i})">${o.e} ${o.n}</button>`).join('');
+ $('fmg').innerHTML=FM.map((n,i)=>`<button class="cp" onclick="S.fm=${i};draw()">${n}</button>`).join('');
+ $('thg').innerHTML=TH.map((t,i)=>`<button class="sw" style="background:linear-gradient(135deg,${t.a},${t.b});border-color:${t.ac}" title="${t.n}" aria-label="${t.n}" onclick="S.th=${i};draw()"></button>`).join('');
+ $('fx').value=S.x;$('fsr').value=S.sr;draw()}
+
+/* share link */
+const enc=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const dec=s=>JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g,'+').replace(/_/g,'/')))));
+function getLink(){
+ const{who,fm,th,nf,to,fr,x,sr,pr,pe,rs}=S;
+ const u=location.origin+location.pathname+'?view=1&d='+enc({who,fm,th,nf,to,fr,x,sr,pr,pe,rs});
+ $('lk').value=u;$('wa').href='https://wa.me/?text='+encodeURIComponent('🎃 I sent you a spooky Halloween wish. Tap the pumpkin to open it: '+u)}
+function copyLink(){getLink();navigator.clipboard?.writeText($('lk').value).then(()=>alert('Link copied!'),()=>{$('lk').select();document.execCommand('copy')})}
+
+/* download */
+async function dl(c){
+ await document.fonts.ready;fit(c,1);
+ try{const cv=await html2canvas(c,{scale:3,useCORS:true,backgroundColor:null,logging:false});
+  const a=document.createElement('a');a.download='halloween-card.png';a.href=cv.toDataURL('image/png');a.click()}
+ catch(e){alert('Could not create the PNG. Please try again.')}
+ fit(c)}
+
+/* share page */
+function light(){
+ const o=$('ov');if(o.classList.contains('on'))return;o.classList.add('on');
+ setTimeout(()=>o.classList.add('go'),2700);setTimeout(()=>{o.style.display='none';fit($('card2'))},3700)}
+function init(){
+ const q=new URLSearchParams(location.search);
+ if(q.get('view')){
+  let d={};try{d=dec(q.get('d')||'')}catch(e){}
+  const s=(v,n)=>String(v||'').slice(0,n),ix=(v,a)=>Number.isInteger(v)&&v>=0&&v<a.length?v:0;
+  const D={who:ix(d.who,WH),fm:ix(d.fm,DIM),th:ix(d.th,TH),nf:ix(d.nf,NF),to:s(d.to,24),fr:s(d.fr,24),x:s(d.x,150),sr:s(d.sr,28),
+   pr:(Array.isArray(d.pr)?d.pr.slice(0,3):[]).map(p=>s(p,30)),
+   pe:[...new Set((Array.isArray(d.pe)?d.pe:[]).filter(i=>Number.isInteger(i)&&i>=0&&i<OFF.length))].slice(0,3),
+   rs:String(d.rs||'').replace(/\D/g,'').slice(0,15)};
+  $('hbb').innerHTML=pump(TH[0],220,1);
+  $('oh').textContent=D.fr?D.fr+' sent you something spooky':'Something spooky for you';
+  $('s1').textContent=D.fr?D.fr+' wishes you a spooky night':'A spooky wish for you';
+  if(D.rs.length>7){
+   const hi='Hi'+(D.fr?' '+D.fr:'')+'! I got your Halloween card',u=t=>'https://wa.me/'+D.rs+'?text='+encodeURIComponent(t);
+   $('r1').href=u(hi+'. Happy Halloween to you too! 🎃');
+   $('r2').href=u(hi+'. Boo! Let’s celebrate this Halloween. 👻');
+   $('r3').href=u(hi+'. Sending candy and love right back. 🍬');
+   $('rp').hidden=false}
+  $('pm').style.display='none';$('ps').classList.add('show');
+  drawCard($('card2'),D);fit($('card2'));document.title='A spooky wish for you 🎃';
+  document.fonts.ready.then(()=>fit($('card2')));
+ }else build()}
+addEventListener('resize',()=>{fit($('card'));fit($('card2'))});
+init();
+</script>
+</body>
+</html>

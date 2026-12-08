@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Christmas Card Maker — Spread Holiday Cheer With Festive Wishes | Wondermayank</title>
+<meta name="description" content="Make a free Christmas card: pick a greeting and festive icon, write warm wishes in English or Hinglish, add a gift note and a sleeps-till-Christmas countdown, and share it as a gift they unwrap. No sign-up.">
+<meta name="keywords" content="christmas card maker, free christmas e-card, merry christmas wishes, christmas greeting card, christmas countdown card, gift tag card, snow globe card, holiday card, wondermayank cards">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","@id":"https://project.wondermayank.in/love/card/christmas#app","name":"Christmas Card Maker","url":"https://project.wondermayank.in/love/card/christmas","description":"A free Christmas card maker with greeting card, snow globe and gift tag styles, festive icons, wishes, a gift note, a favourite memory, a sleeps-till-Christmas countdown, a share link that opens as a gift, three warm reply options and PNG download.","applicationCategory":"LifestyleApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"author":{"@type":"Person","name":"Wondermayank","url":"https://about.wondermayank.in"},"isPartOf":{"@type":"WebSite","name":"Project Wondermayank","url":"https://project.wondermayank.in/"}},
+{"@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Project Wondermayank","item":"https://project.wondermayank.in/"},
+{"@type":"ListItem","position":2,"name":"Love & Greeting Cards Studio","item":"https://project.wondermayank.in/love"},
+{"@type":"ListItem","position":3,"name":"Card Studio","item":"https://project.wondermayank.in/love/card"},
+{"@type":"ListItem","position":4,"name":"Christmas Card Maker","item":"https://project.wondermayank.in/love/card/christmas"}]}]}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Quicksand:wght@600;700&family=Caveat:wght@500;700&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<style>
+:root{--ink:#14382a;--rd:#c8102e;--gr:#1f7a4d;--gd:#e0a82e;--ln:#e8d9bb;--cr:#fff6e0}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:hidden}
+body{font-family:'Quicksand',system-ui,sans-serif;font-weight:600;font-size:15px;color:var(--cr);background:radial-gradient(2px 2px at 20px 30px,rgba(255,255,255,.55),transparent),radial-gradient(1.5px 1.5px at 70px 90px,rgba(255,255,255,.4),transparent),radial-gradient(2px 2px at 120px 50px,rgba(255,255,255,.5),transparent),linear-gradient(180deg,#0f3d2e,#0a2a20);background-size:150px 120px,150px 120px,150px 120px,auto;background-attachment:scroll,scroll,scroll,fixed;min-height:100vh;overflow-x:hidden}
+button{font-family:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gd);outline-offset:2px}
+[hidden]{display:none!important}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 22px}
+.brand{font-family:'Mountains of Christmas',cursive;font-weight:700;font-size:1.7rem}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:11px 22px;border:2px solid transparent;border-radius:50px;background:linear-gradient(135deg,#e5384f,var(--rd));color:#fff;font-weight:700;font-size:.92rem;text-decoration:none;box-shadow:0 8px 20px rgba(200,16,46,.4)}
+.bt:active{transform:scale(.96)}
+.bt.o{background:#fffaf0;color:var(--ink);border-color:var(--ln);box-shadow:none}
+.hero{text-align:center;padding:30px 18px 8px}
+.hero h1{font-family:'Mountains of Christmas',cursive;font-weight:700;font-size:clamp(2.4rem,8vw,4.2rem);line-height:1.1}
+.hero p{max-width:540px;margin:14px auto 0;line-height:1.6;opacity:.92}
+.wrap{max-width:1100px;margin:0 auto;padding:26px 14px 90px;display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+.wrap>*{min-width:0}
+@media(min-width:900px){.wrap{grid-template-columns:440px minmax(0,1fr)}.pv{position:sticky;top:14px;align-self:start}#fb{display:none!important}}
+.fm{display:flex;flex-direction:column;gap:20px}
+.pn{position:relative;background:#fffaf0;color:var(--ink);border:2px solid var(--ln);border-radius:18px;padding:28px 20px 8px;box-shadow:0 10px 26px rgba(0,0,0,.35);overflow:hidden}
+.pn::before{content:'';position:absolute;top:0;left:0;right:0;height:9px;background:repeating-linear-gradient(-45deg,var(--rd) 0 10px,#fff 10px 20px)}
+.pn h2{font-family:'Mountains of Christmas',cursive;font-weight:700;font-size:1.55rem;line-height:1.1;margin-bottom:12px}
+.fi{margin-bottom:14px}.fi>label{display:block;font-size:.82rem;margin-bottom:5px;opacity:.8}
+input[type=text],input[type=tel],textarea{width:100%;padding:10px 14px;border:2px solid var(--ln);border-radius:14px;font:inherit;background:#fff;color:var(--ink)}
+textarea{resize:vertical;min-height:90px;line-height:1.45}
+input:focus,textarea:focus{outline:none;border-color:var(--gr);box-shadow:0 0 0 4px rgba(31,122,77,.22)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.cp{padding:8px 15px;border:2px solid var(--ln);border-radius:50px;background:#fff;color:var(--ink);font-weight:700;font-size:.86rem}
+.cp.on{background:linear-gradient(135deg,#2f9e66,var(--gr));color:#fff;border-color:transparent}
+.sw{width:44px;height:44px;border-radius:50%;border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.35)}
+.sw.on{box-shadow:0 0 0 3px var(--gr)}
+.hint{font-size:.82rem;opacity:.75;margin:-4px 0 14px;line-height:1.45}
+.pr{margin-bottom:10px}
+.lbl{text-align:center;font-family:'Mountains of Christmas',cursive;font-weight:700;font-size:1.5rem;margin-bottom:12px}
+.stage{margin:0 auto;overflow:hidden;border-radius:10px;box-shadow:0 16px 40px rgba(0,0,0,.55)}
+.pv .row{justify-content:center;margin-top:20px}
+#fb{position:fixed;right:14px;bottom:14px;z-index:50}
+/* card */
+.card{position:relative;overflow:hidden;transform-origin:0 0}
+.in{position:absolute;inset:0;padding:28px 26px 22px;display:flex;flex-direction:column;gap:6px;text-align:left}
+.in.c{align-items:center;text-align:center}
+.cane{position:absolute;left:0;right:0;height:10px;background:repeating-linear-gradient(-45deg,var(--ac) 0 10px,var(--cw) 10px 20px)}
+.rm{font-family:'Quicksand',sans-serif;font-weight:700;font-size:12.5px;opacity:.85;line-height:1.3}
+.hd{line-height:1.1}.msg{line-height:1.2}.sig{line-height:1.1}
+.tps{display:flex;flex-wrap:wrap;gap:6px}.c .tps{justify-content:center}
+.pl{display:inline-block;background:var(--ac);color:var(--pt);border-radius:50px;padding:3px 12px;font-family:'Quicksand',sans-serif;font-weight:700;font-size:12px}
+.pp{font-family:'Quicksand',sans-serif;font-weight:700;font-size:11.5px;padding:3px 11px;border:1.5px solid var(--ac);border-radius:50px;background:var(--bb)}
+.sm{font-family:'Quicksand',sans-serif;font-weight:600;font-size:12.5px;line-height:1.35}.sm b{color:var(--ac);font-weight:700}
+.gl{position:relative;width:176px;height:192px;flex:none}
+.gb{position:absolute;left:0;top:0;width:176px;height:176px;border-radius:50%;border:3px solid rgba(255,255,255,.85);display:grid;place-items:end center;overflow:hidden;background:radial-gradient(2.5px 2.5px at 22% 28%,#fff,transparent),radial-gradient(2px 2px at 70% 22%,#fff,transparent),radial-gradient(2.5px 2.5px at 82% 52%,#fff,transparent),radial-gradient(2px 2px at 36% 56%,#fff,transparent),radial-gradient(2px 2px at 58% 40%,#fff,transparent),radial-gradient(2.5px 2.5px at 14% 68%,#fff,transparent),radial-gradient(circle at 32% 24%,rgba(255,255,255,.6),rgba(255,255,255,.12) 55%,rgba(0,0,0,.14))}
+.gb span{font-size:84px;line-height:1;margin-bottom:18px}
+.gb::after{content:'';position:absolute;left:0;right:0;bottom:0;height:26px;background:rgba(255,255,255,.9);border-radius:50% 50% 0 0/100% 100% 0 0}
+.gs{position:absolute;left:20px;right:20px;bottom:0;height:24px;background:var(--ac);border-radius:6px 6px 12px 12px}
+.tk{position:absolute;inset:18px;display:flex;background:var(--bb);border-radius:16px;overflow:hidden}
+.tb{flex:1;padding:14px 18px 12px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.rt2{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;border-bottom:2px dashed var(--sk);padding-bottom:6px}
+.rt2>div{min-width:0;max-width:48%}
+.rt2 small{display:block;font-family:'Quicksand',sans-serif;font-weight:700;font-size:11px;opacity:.7}
+.rt2 b{display:block;font-weight:inherit;line-height:1.05;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stub{flex:0 0 104px;background:var(--ac);color:var(--pt);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;border-right:3px dashed rgba(255,255,255,.75);padding:0 8px}
+.stub .rm{opacity:.95}
+/* share */
+#ps{display:none;min-height:100vh;flex-direction:column;align-items:center;text-align:center;padding-bottom:30px}
+#ps.show{display:flex}
+.s1{font-family:'Mountains of Christmas',cursive;font-weight:700;font-size:clamp(2rem,6.5vw,3rem);line-height:1.15;max-width:620px;margin:28px 16px 16px}
+.rv{width:min(560px,94vw)}
+.rp{max-width:560px;margin:24px 14px 0}
+.rp p{margin-bottom:12px;line-height:1.5}
+.ov{position:fixed;inset:0;z-index:90;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:20px;text-align:center;color:var(--cr);background:radial-gradient(2px 2px at 12% 20%,#fff,transparent),radial-gradient(1.5px 1.5px at 30% 74%,#fff,transparent),radial-gradient(2px 2px at 46% 12%,#fff,transparent),radial-gradient(1.5px 1.5px at 66% 84%,#fff,transparent),radial-gradient(2px 2px at 80% 26%,#fff,transparent),radial-gradient(1.5px 1.5px at 92% 62%,#fff,transparent),linear-gradient(180deg,#0f3d2e,#0a2a20)}
+.ov h2{font-family:'Mountains of Christmas',cursive;font-weight:700;font-size:clamp(2rem,7vw,3rem);line-height:1.15}
+.ov p{font-size:.95rem;opacity:.9}
+.ov.go{opacity:0;pointer-events:none;transition:opacity .9s}
+.gx{background:none;border:0;padding:16px;animation:wb 3.5s infinite}
+.gx svg{display:block;overflow:visible;width:min(220px,60vw);height:auto}
+.lid{transform-box:fill-box;transform-origin:left bottom;transition:transform .9s cubic-bezier(.3,1.4,.5,1)}
+.on .lid{transform:translate(10px,-42px) rotate(-14deg)}
+.on .gx{animation:none}
+.spk{opacity:0;transition:opacity .5s .5s}.on .spk{opacity:1}
+.on .gx svg{filter:drop-shadow(0 0 16px rgba(255,209,102,.8));transition:filter .8s .6s}
+@keyframes wb{0%,86%,100%{transform:rotate(0)}89%{transform:rotate(-4deg)}93%{transform:rotate(4deg)}97%{transform:rotate(-2deg)}}
+#cv{position:fixed;inset:0;pointer-events:none;z-index:99;display:none}
+footer{text-align:center;padding:22px 14px;font-size:.9rem;margin-top:auto;width:100%;background:rgba(0,0,0,.28);border-top:2px solid rgba(255,246,224,.2)}
+footer a{color:#ffd166}
+@media(prefers-reduced-motion:reduce){.gx{animation:none}.lid,.spk,.on .gx svg{transition:none}.ov.go{transition:none}}
+</style>
+<!-- SEO / AEO / GEO / AIO / SXO Meta Tags -->
+<link rel="canonical" href="https://project.wondermayank.in/love/card/christmas">
+<link rel="alternate" hreflang="en-IN" href="https://project.wondermayank.in/love/card/christmas">
+<link rel="alternate" hreflang="x-default" href="https://project.wondermayank.in/love/card/christmas">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow">
+<meta name="author" content="Mayank (Wondermayank)">
+<meta name="publisher" content="Project Wondermayank">
+<meta name="geo.region" content="IN-MP">
+<meta name="geo.placename" content="Sironj, Madhya Pradesh, India">
+<meta name="geo.position" content="24.1016;77.6908">
+<meta name="ICBM" content="24.1016, 77.6908">
+<meta name="language" content="English">
+<meta http-equiv="content-language" content="en-IN">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Project Wondermayank">
+<meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://project.wondermayank.in/love/card/christmas">
+<meta property="og:title" content="Christmas Card Maker — Spread Holiday Cheer With Festive Wishes | Wondermayank">
+<meta property="og:description" content="Make a free Christmas card: pick a greeting and festive icon, write warm wishes in English or Hinglish, add a gift note and a sleeps-till-Christmas countdown, and share it as a gift they unwrap. No sign-up.">
+<meta property="og:image" content="https://project.wondermayank.in/img/og-love-card-christmas.png">
+<meta property="og:image:secure_url" content="https://project.wondermayank.in/img/og-love-card-christmas.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Christmas Card Maker — Spread Holiday Cheer With Festive Wishes | Wondermayank">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@wondermayankx">
+<meta name="twitter:creator" content="@wondermayankx">
+<meta name="twitter:title" content="Christmas Card Maker — Spread Holiday Cheer With Festive Wishes | Wondermayank">
+<meta name="twitter:description" content="Make a free Christmas card: pick a greeting and festive icon, write warm wishes in English or Hinglish, add a gift note and a sleeps-till-Christmas countdown, and share it as a gift they unwrap. No sign-up.">
+<meta name="twitter:image" content="https://project.wondermayank.in/img/og-love-card-christmas.png">
+<meta name="twitter:image:alt" content="Christmas Card Maker — Spread Holiday Cheer With Festive Wishes | Wondermayank">
+<link rel="alternate" type="text/plain" title="LLMs Index" href="https://project.wondermayank.in/llms.txt">
+<link rel="alternate" type="text/plain" title="LLMs Full Context" href="https://project.wondermayank.in/llms-full.txt">
+<link rel="alternate" type="text/plain" title="AI Crawler Policy" href="https://project.wondermayank.in/ai.txt">
+<script type="application/ld+json" data-schema="heavy">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://project.wondermayank.in/#website", "url": "https://project.wondermayank.in/", "name": "Project Wondermayank", "inLanguage": "en-IN", "publisher": {"@id": "https://project.wondermayank.in/#org"}}, {"@type": "Organization", "@id": "https://project.wondermayank.in/#org", "name": "Project Wondermayank", "url": "https://project.wondermayank.in/", "logo": {"@type": "ImageObject", "url": "https://project.wondermayank.in/favicon.svg"}, "founder": {"@id": "https://wondermayank.in/#person"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "Person", "@id": "https://wondermayank.in/#person", "name": "Mayank", "alternateName": "Wondermayank", "url": "https://wondermayank.in/", "jobTitle": "Founder & Developer", "address": {"@type": "PostalAddress", "addressLocality": "Sironj", "addressRegion": "Madhya Pradesh", "addressCountry": "IN"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "ImageObject", "@id": "https://project.wondermayank.in/love/card/christmas#primaryimage", "url": "https://project.wondermayank.in/img/og-love-card-christmas.png", "contentUrl": "https://project.wondermayank.in/img/og-love-card-christmas.png", "width": 1200, "height": 630, "caption": "Christmas Card Maker"}, {"@type": "WebPage", "@id": "https://project.wondermayank.in/love/card/christmas#webpage", "url": "https://project.wondermayank.in/love/card/christmas", "name": "Christmas Card Maker — Spread Holiday Cheer With Festive Wishes | Wondermayank", "description": "Make a free Christmas card: pick a greeting and festive icon, write warm wishes in English or Hinglish, add a gift note and a sleeps-till-Christmas countdown, and share it as a gift they unwrap. No sign-up.", "keywords": "christmas card maker, free christmas e-card, merry christmas wishes, christmas greeting card, christmas countdown card, gift tag card, snow globe card, holiday card, wondermayank cards", "inLanguage": "en-IN", "dateModified": "2026-12-02", "isPartOf": {"@id": "https://project.wondermayank.in/#website"}, "primaryImageOfPage": {"@id": "https://project.wondermayank.in/love/card/christmas#primaryimage"}, "breadcrumb": {"@id": "https://project.wondermayank.in/love/card/christmas#breadcrumb"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", "h2", ".hero-sub", ".aeo-geo-guide p"]}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}, "mainEntity": {"@id": "https://project.wondermayank.in/love/card/christmas#app"}}, {"@type": "BreadcrumbList", "@id": "https://project.wondermayank.in/love/card/christmas#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://project.wondermayank.in/"}, {"@type": "ListItem", "position": 2, "name": "Love", "item": "https://project.wondermayank.in/love"}, {"@type": "ListItem", "position": 3, "name": "Card", "item": "https://project.wondermayank.in/love/card"}, {"@type": "ListItem", "position": 4, "name": "Christmas", "item": "https://project.wondermayank.in/love/card/christmas"}]}, {"@type": "WebApplication", "@id": "https://project.wondermayank.in/love/card/christmas#app", "name": "Christmas Card Maker", "url": "https://project.wondermayank.in/love/card/christmas", "description": "Make a free Christmas card: pick a greeting and festive icon, write warm wishes in English or Hinglish, add a gift note and a sleeps-till-Christmas countdown, and share it as a gift they unwrap. No sign-up.", "applicationCategory": "LifestyleApplication", "applicationSubCategory": "Love Web Application", "operatingSystem": "Any (Web Browser)", "browserRequirements": "Requires JavaScript. Requires HTML5.", "inLanguage": "en-IN", "isAccessibleForFree": true, "featureList": ["Wondermayank tool — 100% free and ad-free", "No ads, no popups, and no sign-up required", "Runs client-side in your browser for privacy", "Works on desktop and mobile browsers"], "image": {"@id": "https://project.wondermayank.in/love/card/christmas#primaryimage"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock"}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}}]}</script>
+</head>
+<body>
+<canvas id="cv"></canvas>
+
+<div id="pm">
+<nav class="top"><div class="brand">🎄 Christmas</div><a class="bt o" href="https://project.wondermayank.in/love/card">Other Cards</a></nav>
+<header class="hero">
+<h1>Spread a little holiday cheer</h1>
+<p>Pick a greeting, write something warm, add a gift note and a countdown. Send it as a wrapped gift they unwrap, and they can answer on WhatsApp.</p>
+</header>
+<main class="wrap">
+<aside class="pv">
+<div class="lbl">Your card</div>
+<div class="stage" id="stg"><div class="card" id="card"></div></div>
+<div class="row"><button class="bt" onclick="dl($('card'))">⬇ Download PNG</button></div>
+</aside>
+
+<div class="fm">
+<section class="pn"><h2>Who is it for?</h2>
+<div class="fi"><div class="row" id="whg"></div></div>
+<div class="g2"><div class="fi"><label for="fto">Their name</label><input type="text" id="fto" maxlength="24" placeholder="Riya" oninput="S.to=this.value;draw()"></div>
+<div class="fi"><label for="ffr">Your name</label><input type="text" id="ffr" maxlength="24" placeholder="Mayank" oninput="S.fr=this.value;draw()"></div></div>
+<div class="fi"><label>Greeting</label><div class="row" id="grg"></div></div>
+<div class="fi"><label>Festive icon</label><div class="row" id="mog"></div></div></section>
+
+<section class="pn"><h2>Your words</h2>
+<div class="fi"><label>Tone</label><div class="row" id="tng"></div></div>
+<div class="fi"><label for="fx">Your message</label><textarea id="fx" maxlength="150" oninput="S.x=this.value;draw()"></textarea></div>
+<p class="hint">Choosing who and a tone fills this in. Add one detail only you two would know.</p>
+<div class="fi"><label>Handwriting</label><div class="row" id="nfg"></div></div></section>
+
+<section class="pn"><h2>Little extras</h2>
+<div class="fi"><label for="fgf">A little gift (optional)</label><input type="text" id="fgf" maxlength="28" placeholder="a box of plum cake" oninput="S.gf=this.value;draw()"></div>
+<div class="fi"><label for="fmm">A Christmas memory (optional)</label><input type="text" id="fmm" maxlength="40" placeholder="our midnight cake run" oninput="S.mm=this.value;draw()"></div>
+<div class="fi"><label>Wishing you… (pick up to 3)</label><div class="row" id="mig"></div></div>
+<div class="fi"><label>Sleeps till Christmas</label><div class="row" id="cdg"></div></div>
+<p class="hint">The countdown refreshes each day on the card they open, and disappears after Christmas.</p></section>
+
+<section class="pn"><h2>Card style</h2>
+<div class="fi"><label>Format</label><div class="row" id="fmg"></div></div>
+<div class="fi"><label>Colours</label><div class="row" id="thg"></div></div></section>
+
+<section class="pn"><h2>Send it</h2>
+<div class="fi"><label for="frs">Your WhatsApp (so they can reply)</label><input type="tel" id="frs" maxlength="15" placeholder="With country code, e.g. 919876543210" oninput="S.rs=this.value"></div>
+<p class="hint">They can wish you back, ask for a catch-up call, or say thank you for the gift.</p>
+<div class="fi"><input type="text" id="lk" readonly aria-label="Share link" value="Tap “Get link” to create it"></div>
+<div class="row" style="margin-bottom:14px"><button class="bt" onclick="getLink()">Get link</button><button class="bt o" onclick="copyLink()">Copy</button><a class="bt o" id="wa" href="#" target="_blank" rel="noopener" onclick="getLink()">WhatsApp</a></div></section>
+</div>
+</main>
+<button class="bt" id="fb" onclick="scrollTo({top:0,behavior:'smooth'})">🎄 Preview</button>
+<footer>Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a> | <a href="https://project.wondermayank.in/thundertechnology/" target="_blank" rel="noopener">THunderTechnology</a><br>© 2026 THunderTechnology</footer>
+</div>
+
+<div id="ps">
+<div class="ov" id="ov"><h2 id="oh">You have a gift</h2>
+<button class="gx" id="gxb" aria-label="Tap the gift to unwrap it" onclick="openG()"><svg viewBox="0 0 120 130" aria-hidden="true"><rect x="16" y="64" width="88" height="58" rx="4" fill="#c8102e"/><rect x="52" y="64" width="16" height="58" fill="#ffd166"/><g class="lid"><rect x="8" y="40" width="104" height="24" rx="4" fill="#a50d26"/><rect x="52" y="40" width="16" height="24" fill="#ffd166"/><path d="M60 40C40 12 20 26 38 38Z" fill="#ffd166"/><path d="M60 40C80 12 100 26 82 38Z" fill="#ffd166"/></g><g class="spk" fill="#ffd166"><path d="M60 10l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/><path d="M22 22l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/><path d="M100 18l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></g></svg></button>
+<p>Tap the gift to unwrap it</p></div>
+<div class="s1" id="s1">A Christmas wish for you</div>
+<div class="rv"><div class="stage" id="stg2"><div class="card" id="card2"></div></div></div>
+<div class="rp" id="rp" hidden><p>A quick reply is the nicest gift to send back.</p>
+<div class="row" style="justify-content:center"><a class="bt" id="r1" target="_blank" rel="noopener" href="#">🎄 Merry Christmas to you</a><a class="bt" id="r2" target="_blank" rel="noopener" href="#">📞 Let’s catch up</a><a class="bt" id="r3" target="_blank" rel="noopener" href="#">🎁 Thank you</a></div></div>
+<div class="row" style="justify-content:center;margin:20px 14px 0"><button class="bt o" onclick="dl($('card2'))">⬇ PNG</button><a class="bt o" href="?">Make one too</a></div>
+<footer style="margin-top:30px">Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a></footer>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const WH=['Family','Friends','Partner','Colleague','Everyone'];
+const TN=['🎄 Warm','😄 Funny','✨ Heartfelt','🗣️ Hinglish'];
+const GR=['Merry Christmas','Happy Holidays','Season’s Greetings','Christmas Wishes'];
+const MO=[['🎄','Tree'],['⛄','Snowman'],['🎅','Santa'],['🦌','Reindeer'],['🔔','Bells'],['⭐','Star']];
+const MS=[
+['Wishing you a Christmas full of warmth, good food and laughter. I am so grateful to have you in my life.','May your Christmas be merry, your plate be full and your phone battery outlast every family photo session.','You are the heart of my Christmas. Thank you for every memory. I hope this season wraps you in love.','Aapko aur parivaar ko Christmas ki dher saari shubhkaamnayein. Ye season khushiyon aur pyaar se bhara rahe.'],
+['Merry Christmas! Thank you for being the kind of friend who makes every season brighter. Cheers to you.','Merry Christmas! I got you the best gift ever: my friendship. No refunds, no exchanges, no returns.','Having you in my life is the best gift I could ask for. I hope this Christmas brings you everything you deserve.','Merry Christmas yaar! Teri dosti hi meri sabse badi gift hai. Maze karo, cake khao, aur party karo!'],
+['You make every Christmas feel like magic. I cannot wait to spend this season wrapped up with you.','All I want for Christmas is you. And maybe the last slice of cake. But mostly you.','You are my favourite person in every season. Merry Christmas, my love. I hope this year ends as warmly as you make me feel.','Tum ho toh har din Christmas jaisa lagta hai. Merry Christmas! Is season ka har pal tumhare saath bitana hai.'],
+['Wishing you a joyful Christmas and a restful break. Thank you for a great year of working together.','Merry Christmas! May your inbox be empty, your out-of-office be on, and your leftovers last till the new year.','Thank you for your support this year. I hope this Christmas gives you time to rest and enjoy the people you love.','Aapko aur aapke parivaar ko Merry Christmas! Is saal ke saath ke liye shukriya. Chhuttiyon ka maza lijiye.'],
+['Merry Christmas! May this season fill your home with light, your heart with peace and your days with joy.','Merry Christmas! May your lights stay untangled, your cookies stay unburnt and your relatives stay on mute.','Wherever you are this Christmas, I hope you feel loved. Thank you for being part of my year. Merry Christmas.','Aap sabko Christmas ki hardik shubhkaamnayein! Khushiyan, pyaar aur roshni aapke ghar mein hamesha rahe.']];
+const OFF=[{e:'😊',n:'Joy'},{e:'🕊️',n:'Peace'},{e:'💪',n:'Good health'},{e:'🤗',n:'Warm hugs'},{e:'🍪',n:'Sweet treats'},{e:'😄',n:'Laughter'}];
+const CDO=['⏳ Show countdown','Hide it'];
+const FM=['💌 Greeting card','🔮 Snow globe','🎁 Gift tag'];
+const DIM=[[400,520],[400,520],[540,380]];
+const L1='rgba(255,255,255,.72)',D1='rgba(255,255,255,.1)';
+const TH=[
+{n:'Classic',a:'#fff8ec',b:'#f6e3c8',ink:'#1f4d3a',ac:'#c8102e',sk:'#1f7a4d',cw:'#fff',pt:'#fff',bb:L1},
+{n:'Evergreen',a:'#0f3d2e',b:'#1a5c43',ink:'#fff6e0',ac:'#ffd166',sk:'#ff7a7a',cw:'#0f3d2e',pt:'#0f3d2e',bb:D1},
+{n:'Snow',a:'#eef6ff',b:'#cfe3f7',ink:'#1d3557',ac:'#d62839',sk:'#2a7f62',cw:'#fff',pt:'#fff',bb:L1},
+{n:'Cranberry',a:'#6d0f24',b:'#a3172f',ink:'#fff3e0',ac:'#ffd166',sk:'#ffffff',cw:'#6d0f24',pt:'#6d0f24',bb:D1},
+{n:'Gold',a:'#fff4d6',b:'#f3d98b',ink:'#5a1a1a',ac:'#b3202a',sk:'#1f6f4a',cw:'#fff4d6',pt:'#fff',bb:L1},
+{n:'Midnight',a:'#14213d',b:'#243b6b',ink:'#fff4e0',ac:'#ff9f1c',sk:'#8fd3a8',cw:'#14213d',pt:'#14213d',bb:D1}];
+const NF=[["'Mountains of Christmas',cursive",.85,700,'normal'],["'Caveat',cursive",1.15,500,'normal'],["'Playfair Display',serif",.76,500,'italic']];
+let S={who:0,tn:0,fm:0,th:0,nf:0,gr:0,mo:0,to:'',fr:'',x:MS[0][0],gf:'',mm:'',ms:[],cd:1,rs:''};
+
+function cdn(on){
+ if(!on)return'';
+ const n=new Date();n.setHours(0,0,0,0);
+ const t=new Date(n.getFullYear(),11,25),d=Math.round((t-n)/864e5);
+ if(d<0)return'';
+ return d===0?'It’s Christmas today! 🎄':d===1?'1 sleep till Christmas':d+' sleeps till Christmas'}
+
+function lights(T){
+ let p='M0 14',b='';const col=[T.ac,'#ffd166',T.sk];
+ for(let x=0;x<=400;x+=10)p+=` L${x} ${(14+8*Math.sin(x/32)).toFixed(1)}`;
+ for(let x=25,i=0;x<400;x+=50,i++)b+=`<circle cx="${x}" cy="${(24+8*Math.sin(x/32)).toFixed(1)}" r="6" fill="${col[i%3]}"/>`;
+ return `<svg width="400" height="44" viewBox="0 0 400 44" style="position:absolute;left:0;top:10px"><path d="${p}" fill="none" stroke="${T.ink}" stroke-width="1.6" opacity=".55"/>${b}</svg>`}
+
+function drawCard(c,D){
+ const T=TH[D.th],[W,H]=DIM[D.fm],[hf,k,fw,fst]=NF[D.nf],L=D.x.length,mo=MO[D.mo],gr=GR[D.gr];
+ c.dataset.fm=D.fm;c.style.width=W+'px';c.style.height=H+'px';
+ ['ink','ac','sk','cw','a','b','bb','pt'].forEach(n=>c.style.setProperty('--'+n,T[n]));
+ c.style.background=`linear-gradient(165deg,${T.a},${T.b})`;c.style.color=T.ink;c.style.fontFamily=hf;c.style.fontWeight=fw;c.style.fontStyle=fst;
+ const to=D.to||'',fr=D.fr||'',cd=cdn(D.cd),mi=D.ms.map(i=>OFF[i]);
+ const pills=mi.length?`<div class="tps">`+mi.map(o=>`<span class="pp">${o.e} ${esc(o.n)}</span>`).join('')+`</div>`:'';
+ const cdp=cd?`<div class="tps"><span class="pl">${esc(cd)}</span></div>`:'';
+ const sig=fr?'— '+esc(fr):'';
+ let h='';
+ if(D.fm===0){
+  const fs=Math.round((L>110?19:L>80?21:23)*k);
+  h=`<div class="cane" style="top:0"></div><div class="cane" style="bottom:0"></div>${lights(T)}`
+   +`<div class="in c" style="padding:50px 28px 24px"><div style="font-size:50px;line-height:1">${mo[0]}</div>`
+   +`<div class="rm">Dear ${esc(to||'you')},</div>`
+   +`<div class="hd" style="font-size:${Math.round(36*k)}px">${gr}</div>`
+   +`<div class="msg" style="font-size:${fs}px">${esc(D.x)}</div>`
+   +(D.gf?`<div class="sm"><b>🎁 With this</b> ${esc(D.gf)}</div>`:'')
+   +(D.mm?`<div class="sm"><b>Remember</b> ${esc(D.mm)}</div>`:'')
+   +(mi.length?`<div class="rm">Wishing you…</div>${pills}`:'')+cdp
+   +`<div class="sig" style="font-size:${Math.round(30*k)}px;margin-top:auto">${sig}</div></div>`;
+ }else if(D.fm===1){
+  const fs=Math.round((L>110?19:L>80?21:23)*k);
+  const who=[to?'For '+esc(to):'',fr?'From '+esc(fr):''].filter(Boolean).join(' · ');
+  h=`<div class="cane" style="top:0"></div><div class="cane" style="bottom:0"></div>`
+   +`<div class="in c" style="padding:24px 24px 20px"><div class="hd" style="font-size:${Math.round(34*k)}px">${gr}</div>`
+   +`<div class="gl"><div class="gb"><span>${mo[0]}</span></div><div class="gs"></div></div>`
+   +`<div class="msg" style="font-size:${fs}px">${esc(D.x)}</div>`
+   +(D.gf?`<div class="sm"><b>🎁</b> ${esc(D.gf)}</div>`:'')+pills+cdp
+   +`<div class="sig" style="font-size:${Math.round(26*k)}px;margin-top:auto">${who}</div></div>`;
+ }else{
+  const fs=Math.round((L>110?18:L>80?19:21)*k),sz=Math.round(((to.length>10||fr.length>10)?20:26)*k);
+  h=`<div class="tk"><div class="stub"><div style="font-size:48px;line-height:1">${mo[0]}</div><div class="rm">Do not open till Christmas</div></div>`
+   +`<div class="tb"><div class="rm">${gr}</div>`
+   +`<div class="rt2"><div><small>to</small><b style="font-size:${sz}px">${esc(to||'You')}</b></div><div style="text-align:right"><small>from</small><b style="font-size:${sz}px">${esc(fr||'Me')}</b></div></div>`
+   +`<div class="msg" style="font-size:${fs}px">${esc(D.x)}</div>`
+   +(D.gf?`<div class="sm"><b>Inside</b> ${esc(D.gf)}</div>`:'')
+   +(D.mm?`<div class="sm"><b>Remember</b> ${esc(D.mm)}</div>`:'')
+   +pills+(cd?`<div class="tps" style="margin-top:auto"><span class="pl">${esc(cd)}</span></div>`:'')+`</div></div>`;
+ }
+ c.innerHTML=h;
+}
+function fit(c,s){const[w,h]=DIM[+c.dataset.fm||0];
+ s=s||Math.min(1.1,c.parentElement.parentElement.clientWidth/w,(c.id==='card'&&innerWidth>=900)?(innerHeight-130)/h:9);
+ c.style.transform=`scale(${s})`;const p=c.parentElement;p.style.width=w*s+'px';p.style.height=h*s+'px'}
+
+/* maker */
+function draw(){drawCard($('card'),S);mark();fit($('card'))}
+function mark(){
+ [['whg',S.who],['tng',S.tn],['nfg',S.nf],['fmg',S.fm],['thg',S.th],['grg',S.gr],['mog',S.mo],['cdg',S.cd?0:1]].forEach(([id,v])=>[...$(id).children].forEach((n,i)=>n.classList.toggle('on',i===v)));
+ [...$('mig').children].forEach((n,i)=>n.classList.toggle('on',S.ms.includes(i)))}
+function setMsg(){S.x=MS[S.who][S.tn];$('fx').value=S.x}
+function setWho(i){S.who=i;setMsg();draw()}
+function setTn(i){S.tn=i;setMsg();draw()}
+function togMi(i){const j=S.ms.indexOf(i);if(j>=0)S.ms.splice(j,1);else{if(S.ms.length>=3){alert('Pick up to 3.');return}S.ms.push(i)}draw()}
+function build(){
+ $('whg').innerHTML=WH.map((n,i)=>`<button class="cp" onclick="setWho(${i})">${n}</button>`).join('');
+ $('tng').innerHTML=TN.map((n,i)=>`<button class="cp" onclick="setTn(${i})">${n}</button>`).join('');
+ $('grg').innerHTML=GR.map((n,i)=>`<button class="cp" onclick="S.gr=${i};draw()">${n}</button>`).join('');
+ $('mog').innerHTML=MO.map(([e,n],i)=>`<button class="cp" onclick="S.mo=${i};draw()">${e} ${n}</button>`).join('');
+ $('nfg').innerHTML=NF.map(([f,,w,st],i)=>`<button class="cp" style="font-family:${f};font-weight:${w};font-style:${st};font-size:1.15rem" onclick="S.nf=${i};draw()">Merry Christmas</button>`).join('');
+ $('mig').innerHTML=OFF.map((o,i)=>`<button class="cp" onclick="togMi(${i})">${o.e} ${o.n}</button>`).join('');
+ $('cdg').innerHTML=CDO.map((n,i)=>`<button class="cp" onclick="S.cd=${i===0?1:0};draw()">${n}</button>`).join('');
+ $('fmg').innerHTML=FM.map((n,i)=>`<button class="cp" onclick="S.fm=${i};draw()">${n}</button>`).join('');
+ $('thg').innerHTML=TH.map((t,i)=>`<button class="sw" style="background:linear-gradient(135deg,${t.a},${t.b})" title="${t.n}" aria-label="${t.n}" onclick="S.th=${i};draw()"></button>`).join('');
+ $('fx').value=S.x;draw()}
+
+/* share link */
+const enc=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const dec=s=>JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g,'+').replace(/_/g,'/')))));
+function getLink(){
+ const{who,fm,th,nf,gr,mo,to,fr,x,gf,mm,ms,cd,rs}=S;
+ const u=location.origin+location.pathname+'?view=1&d='+enc({who,fm,th,nf,gr,mo,to,fr,x,gf,mm,ms,cd,rs});
+ $('lk').value=u;$('wa').href='https://wa.me/?text='+encodeURIComponent('🎁 I have a little Christmas gift for you. Tap to unwrap it: '+u)}
+function copyLink(){getLink();navigator.clipboard?.writeText($('lk').value).then(()=>alert('Link copied!'),()=>{$('lk').select();document.execCommand('copy')})}
+
+/* download */
+async function dl(c){
+ await document.fonts.ready;fit(c,1);
+ try{const cv=await html2canvas(c,{scale:3,useCORS:true,backgroundColor:null,logging:false});
+  const a=document.createElement('a');a.download='christmas-card.png';a.href=cv.toDataURL('image/png');a.click()}
+ catch(e){alert('Could not create the PNG. Please try again.')}
+ fit(c)}
+
+/* snow */
+function snow(){
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ const cv=$('cv'),x=cv.getContext('2d'),W=cv.width=innerWidth,H=cv.height=innerHeight,E=['❄️','✨','🎄','🎁','⭐'];cv.style.display='block';
+ const P=Array.from({length:40},(_,i)=>({x:Math.random()*W,y:-20-Math.random()*H*.6,s:16+Math.random()*16,v:1.5+Math.random()*2.5,w:Math.random()*6,e:E[i%5]}));
+ let f=0;(function d(){x.clearRect(0,0,W,H);P.forEach(p=>{p.y+=p.v;p.w+=.04;p.x+=Math.sin(p.w)*1;x.globalAlpha=Math.max(0,1-f/340);x.font=p.s+'px serif';x.fillText(p.e,p.x,p.y)});
+ if(++f<340)requestAnimationFrame(d);else cv.style.display='none'})()}
+
+/* share page */
+function openG(){
+ const o=$('ov');if(o.classList.contains('on'))return;o.classList.add('on');
+ setTimeout(snow,500);setTimeout(()=>o.classList.add('go'),2000);setTimeout(()=>{o.style.display='none';fit($('card2'))},2900)}
+function init(){
+ const q=new URLSearchParams(location.search);
+ if(q.get('view')){
+  let d={};try{d=dec(q.get('d')||'')}catch(e){}
+  const s=(v,n)=>String(v||'').slice(0,n),ix=(v,a)=>Number.isInteger(v)&&v>=0&&v<a.length?v:0;
+  const D={who:ix(d.who,WH),fm:ix(d.fm,DIM),th:ix(d.th,TH),nf:ix(d.nf,NF),gr:ix(d.gr,GR),mo:ix(d.mo,MO),to:s(d.to,24),fr:s(d.fr,24),x:s(d.x,150),gf:s(d.gf,28),mm:s(d.mm,40),
+   ms:[...new Set((Array.isArray(d.ms)?d.ms:[]).filter(i=>Number.isInteger(i)&&i>=0&&i<OFF.length))].slice(0,3),
+   cd:d.cd===0?0:1,rs:String(d.rs||'').replace(/\D/g,'').slice(0,15)};
+  $('oh').textContent=D.fr?D.fr+' sent you a gift':'You have a gift';
+  $('s1').textContent=D.fr?D.fr+' wishes you '+GR[D.gr]:'A Christmas wish for you';
+  if(D.rs.length>7){
+   const hi='Hi'+(D.fr?' '+D.fr:'')+'! I got your card',u=t=>'https://wa.me/'+D.rs+'?text='+encodeURIComponent(t);
+   $('r1').href=u(hi+'. Merry Christmas to you too! 🎄');
+   $('r2').href=u(hi+'. Thank you! Let’s catch up over a call soon. 📞');
+   $('r3').href=u(hi+', and it was so thoughtful. Thank you, it made my day. 🎁');
+   $('rp').hidden=false}
+  $('pm').style.display='none';$('ps').classList.add('show');
+  drawCard($('card2'),D);fit($('card2'));document.title='A Christmas gift for you 🎁';
+  document.fonts.ready.then(()=>fit($('card2')));
+ }else build()}
+addEventListener('resize',()=>{fit($('card'));fit($('card2'))});
+init();
+</script>
+</body>
+</html>

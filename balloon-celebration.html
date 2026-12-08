@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Balloon Celebration Card Maker — Free Digital Celebration Cards | Wondermayank</title>
+<meta name="description" content="Mark any joyful occasion worth celebrating. Make a free digital balloon card for a birthday, anniversary, graduation, new baby, new home, promotion or just because. Share with a balloon-pop reveal, countdown, calendar and map. No sign-up.">
+<meta name="keywords" content="balloon card maker, digital celebration card, free e-card, birthday card, anniversary card, graduation card, congratulations card, wondermayank cards">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","@id":"https://project.wondermayank.in/love/card/celebrating#app","name":"Balloon Celebration Card Maker","url":"https://project.wondermayank.in/love/card/celebrating","description":"A free digital celebration card maker for birthdays, anniversaries, congratulations, graduations, new babies, new homes, promotions and any joyful occasion, with share link, countdown, calendar, map and PNG download.","applicationCategory":"LifestyleApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"author":{"@type":"Person","name":"Wondermayank","url":"https://about.wondermayank.in"},"isPartOf":{"@type":"WebSite","name":"Project Wondermayank","url":"https://project.wondermayank.in/"}},
+{"@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Project Wondermayank","item":"https://project.wondermayank.in/"},
+{"@type":"ListItem","position":2,"name":"Love & Greeting Cards Studio","item":"https://project.wondermayank.in/love"},
+{"@type":"ListItem","position":3,"name":"Card Studio","item":"https://project.wondermayank.in/love/card"},
+{"@type":"ListItem","position":4,"name":"Balloon Celebration Card Maker","item":"https://project.wondermayank.in/love/card/celebrating"}]}]}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Lobster&family=Pacifico&display=swap" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<style>
+:root{--pu:#3a2a55;--pi:#ff4d6d;--cr:#fffaf0;--ink:#3a2a55}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Baloo 2',sans-serif;font-weight:500;font-size:1.08rem;color:var(--ink);background:radial-gradient(circle at 25% 25%,rgba(255,93,115,.14) 4px,transparent 5px) 0 0/60px 60px,radial-gradient(circle at 75% 75%,rgba(56,189,248,.17) 4px,transparent 5px) 0 0/60px 60px,var(--cr);min-height:100vh;overflow-x:hidden}
+button{font-family:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--pi);outline-offset:2px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:8px 20px;background:var(--pu)}
+.lg{display:flex;align-items:center;gap:8px;font-family:'Lobster',cursive;font-size:1.7rem;color:#ffe9a8}
+.lg svg{width:30px;height:46px;overflow:visible}
+.bunt{height:28px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='28'%3E%3Cpath d='M0 1H120' stroke='%23777' stroke-width='2'/%3E%3Cpolygon points='0,1 24,1 12,26' fill='%23ff5d73'/%3E%3Cpolygon points='24,1 48,1 36,26' fill='%23ffb703'/%3E%3Cpolygon points='48,1 72,1 60,26' fill='%2338bdf8'/%3E%3Cpolygon points='72,1 96,1 84,26' fill='%236fcf6f'/%3E%3Cpolygon points='96,1 120,1 108,26' fill='%23b184ff'/%3E%3C/svg%3E") repeat-x 0 0/120px 28px}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 20px;background:linear-gradient(180deg,#ff7a8d,#ff4d6d);color:#fff;border:2px solid #c72e4c;border-radius:50px;font-size:.98rem;font-weight:700;text-decoration:none;box-shadow:0 3px 0 #c72e4c}
+.b:active{transform:translateY(3px);box-shadow:none}
+.b.m{background:var(--pu);color:#ffe9a8;border-color:#231738;box-shadow:0 3px 0 #231738}
+.hero{text-align:center;padding:22px 18px 4px}
+.hb{width:150px;height:140px;display:block;margin:0 auto;overflow:visible;animation:fl 4s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.hero h1{font-family:'Lobster',cursive;font-size:clamp(2rem,7vw,3.4rem);font-weight:400;color:var(--pu);line-height:1.2;margin-top:6px}
+.hero p{max-width:540px;margin:6px auto 0;line-height:1.4}
+.orn{margin-top:8px;letter-spacing:.4em;font-size:1.1rem}
+.mk{max-width:1100px;margin:0 auto;padding:30px 14px 90px;display:grid;gap:24px}
+@media(min-width:900px){.mk{grid-template-columns:1fr 420px}.pv{position:sticky;top:14px;align-self:start;order:0!important}#fb{display:none!important}}
+.pn{position:relative;background:#fff;border:3px solid var(--pc,#ff5d73);border-radius:26px;padding:26px 22px;margin-bottom:34px}
+.mk>div>.pn:nth-child(4n+1){--pc:#ff5d73;--pd:#38bdf8}
+.mk>div>.pn:nth-child(4n+2){--pc:#ffb703;--pd:#b184ff}
+.mk>div>.pn:nth-child(4n+3){--pc:#38bdf8;--pd:#6fcf6f}
+.mk>div>.pn:nth-child(4n){--pc:#b184ff;--pd:#ff8fab}
+.pn::before,.pn::after{content:'';position:absolute;border-radius:50% 50% 50% 50%/58% 58% 42% 42%}
+.pn::before{top:-26px;right:30px;width:26px;height:32px;background:var(--pc);transform:rotate(8deg)}
+.pn::after{top:-19px;right:62px;width:20px;height:25px;background:var(--pd);transform:rotate(-10deg)}
+.pn h2{font-size:1.15rem;font-weight:700;color:var(--pu);margin-bottom:14px}
+.pn h2::after{content:' 🎈';font-size:.95rem}
+.fi{margin-bottom:13px}.fi label{display:block;font-size:.95rem;font-weight:600;margin-bottom:4px;color:var(--pu)}
+input[type=text],input[type=date],input[type=time],input[type=tel],textarea{width:100%;padding:8px 14px;border:2px solid #e4d9ff;border-radius:16px;font:inherit;background:#fff;color:var(--ink)}
+textarea{resize:vertical;min-height:72px}
+input:focus,textarea:focus{border-color:var(--pi);box-shadow:0 0 0 3px rgba(255,77,109,.25);outline:none}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:480px){.g2{grid-template-columns:1fr}}
+.row{display:flex;gap:9px;flex-wrap:wrap}
+.ch{padding:5px 14px;border:2px solid #e4d9ff;border-radius:50px;background:#fff;font-size:.95rem;font-weight:600}
+.ch.on{background:var(--pu);color:#ffe9a8;border-color:var(--pu)}
+.sw{width:44px;height:44px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px #cbbdf0}
+.sw.on{box-shadow:0 0 0 3px var(--pi)}
+.hint{font-size:.9rem;opacity:.75;margin-top:6px;line-height:1.35}
+.lbl{text-align:center;font-weight:700;font-size:.9rem;color:var(--pu);margin-bottom:10px}
+.pv{order:-1}
+.stage{margin:0 auto;overflow:hidden;border-radius:18px;box-shadow:0 12px 34px rgba(58,42,85,.35);width:360px;height:520px}
+.pv .row{justify-content:center;margin-top:18px}
+#fb{position:fixed;right:14px;bottom:14px;z-index:50}
+/* CARD 360x520 */
+.card{width:360px;height:520px;position:relative;overflow:hidden;transform-origin:0 0;font-family:'Baloo 2',sans-serif;font-weight:500}
+.fr{position:absolute;inset:0;width:100%;height:100%}
+.in{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-align:center}
+.in.p0{padding:64px 50px 40px}.in.p1{padding:78px 40px 40px}.in.p2,.in.p3{padding:40px}
+.bl{font-family:'Pacifico',cursive;font-size:14px;line-height:1.3;color:var(--ac)}
+.mo{font-size:28px;line-height:1.1}
+.hd{font-family:'Lobster',cursive;font-weight:400;line-height:1.1}
+.pw{position:relative;width:76px;height:76px;margin:4px 0}
+.pw.q0{width:68px;height:80px}
+.pw img{display:block;width:100%;height:100%;object-fit:cover;border:3px solid var(--ac);border-radius:50%}
+.pw.q0 img{border-radius:50% 50% 50% 50%/58% 58% 42% 42%}
+.pw.q2 img{border-radius:20px}
+.pw.q0::after{content:'';position:absolute;left:50%;bottom:-7px;margin-left:-6px;width:0;height:0;border-left:6px solid transparent;border-right:6px solid transparent;border-bottom:8px solid var(--ac)}
+.na{color:var(--ac);line-height:1.15}
+.ms{display:flex;align-items:center;justify-content:center;min-width:46px;height:54px;padding:0 10px;margin:3px 0;border-radius:50% 50% 50% 50%/58% 58% 42% 42%;background:var(--ac);font-weight:800;font-size:22px;line-height:1}
+.mem{font-size:13.5px;line-height:1.3;margin-top:2px}
+.dt{font-size:13.5px;font-weight:700;letter-spacing:.03em;margin-top:2px}
+.vn{font-size:12.5px;line-height:1.25}
+.ex{font-size:12px;font-style:italic;line-height:1.25;opacity:.9}
+.hs{font-family:'Pacifico',cursive;font-size:13px;color:var(--ac);margin-top:2px}
+/* SHARE PAGE */
+#ps{display:none;min-height:100vh;flex-direction:column;align-items:center;text-align:center;padding-bottom:30px}
+#ps.show{display:flex}
+.s1{font-family:'Lobster',cursive;font-size:clamp(1.8rem,6.5vw,2.6rem);font-weight:400;color:var(--pu);margin:22px 14px 14px;line-height:1.2}
+[hidden]{display:none!important}
+.rv{width:min(400px,92vw)}
+.cap{margin-top:22px;font-weight:700;color:var(--pu)}
+.cd{display:flex;gap:10px;justify-content:center;margin:8px 8px 4px}
+.cd div{min-width:64px;padding:8px 6px;background:var(--pu);color:#ffe9a8;border:2px solid var(--pi);border-radius:18px}
+.cd b{display:block;font-size:1.4rem;font-weight:800}.cd span{font-size:.82rem}
+.cur{position:fixed;inset:0;z-index:90;cursor:pointer;overflow:hidden;background:var(--cb);color:var(--ci);transition:opacity .5s .9s}
+.cur.open{opacity:0}
+#bw{position:absolute;inset:0}
+.bn{position:absolute;width:var(--w);height:calc(var(--w)*1.18);background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.55) 0 8%,transparent 9%),var(--c);border-radius:50% 50% 50% 50%/58% 58% 42% 42%;animation:bob 3.6s ease-in-out infinite;transition:transform 1.5s cubic-bezier(.5,0,.9,.4)}
+.bn::after{content:'';position:absolute;left:50%;top:100%;width:2px;height:calc(var(--w)*.9);background:rgba(80,70,100,.45);transform:translateX(-50%)}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+.cur.open .bn{animation:none;transform:translateY(-150vh)}
+.mn{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-size:1.05rem;font-weight:700;transition:opacity .3s;text-align:center;padding:0 20px;pointer-events:none}
+.mm{font-family:'Lobster',cursive;font-size:clamp(3rem,15vw,5.5rem);line-height:1.1;font-weight:400;text-shadow:0 3px 0 rgba(255,255,255,.6)}
+.cur.open .mn{opacity:0}
+#cv{position:fixed;inset:0;pointer-events:none;z-index:99;display:none}
+footer{background:var(--pu);color:#ffe9a8;text-align:center;padding:22px 14px;font-size:.95rem;margin-top:auto;width:100%}
+footer a{color:#ffc2cf}
+@media(prefers-reduced-motion:reduce){.bn,.hb{animation:none}.cur,.bn{transition:none}}
+</style>
+<!-- SEO / AEO / GEO / AIO / SXO Meta Tags -->
+<link rel="canonical" href="https://project.wondermayank.in/love/card/balloon-celebration">
+<link rel="alternate" hreflang="en-IN" href="https://project.wondermayank.in/love/card/balloon-celebration">
+<link rel="alternate" hreflang="x-default" href="https://project.wondermayank.in/love/card/balloon-celebration">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow">
+<meta name="author" content="Mayank (Wondermayank)">
+<meta name="publisher" content="Project Wondermayank">
+<meta name="geo.region" content="IN-MP">
+<meta name="geo.placename" content="Sironj, Madhya Pradesh, India">
+<meta name="geo.position" content="24.1016;77.6908">
+<meta name="ICBM" content="24.1016, 77.6908">
+<meta name="language" content="English">
+<meta http-equiv="content-language" content="en-IN">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Project Wondermayank">
+<meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://project.wondermayank.in/love/card/balloon-celebration">
+<meta property="og:title" content="Balloon Celebration Card Maker — Free Digital Celebration Cards | Wondermayank">
+<meta property="og:description" content="Mark any joyful occasion worth celebrating. Make a free digital balloon card for a birthday, anniversary, graduation, new baby, new home, promotion or just because. Share with a balloon-pop reveal, countdown, calendar and map. No sign-up.">
+<meta property="og:image" content="https://project.wondermayank.in/img/og-love-card-balloon-celebration.png">
+<meta property="og:image:secure_url" content="https://project.wondermayank.in/img/og-love-card-balloon-celebration.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Balloon Celebration Card Maker — Free Digital Celebration Cards | Wondermayank">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@wondermayankx">
+<meta name="twitter:creator" content="@wondermayankx">
+<meta name="twitter:title" content="Balloon Celebration Card Maker — Free Digital Celebration Cards | Wondermayank">
+<meta name="twitter:description" content="Mark any joyful occasion worth celebrating. Make a free digital balloon card for a birthday, anniversary, graduation, new baby, new home, promotion or just because. Share with a balloon-pop reveal, countdown, calendar and map. No sign-up.">
+<meta name="twitter:image" content="https://project.wondermayank.in/img/og-love-card-balloon-celebration.png">
+<meta name="twitter:image:alt" content="Balloon Celebration Card Maker — Free Digital Celebration Cards | Wondermayank">
+<link rel="alternate" type="text/plain" title="LLMs Index" href="https://project.wondermayank.in/llms.txt">
+<link rel="alternate" type="text/plain" title="LLMs Full Context" href="https://project.wondermayank.in/llms-full.txt">
+<link rel="alternate" type="text/plain" title="AI Crawler Policy" href="https://project.wondermayank.in/ai.txt">
+<script type="application/ld+json" data-schema="heavy">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://project.wondermayank.in/#website", "url": "https://project.wondermayank.in/", "name": "Project Wondermayank", "inLanguage": "en-IN", "publisher": {"@id": "https://project.wondermayank.in/#org"}}, {"@type": "Organization", "@id": "https://project.wondermayank.in/#org", "name": "Project Wondermayank", "url": "https://project.wondermayank.in/", "logo": {"@type": "ImageObject", "url": "https://project.wondermayank.in/favicon.svg"}, "founder": {"@id": "https://wondermayank.in/#person"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "Person", "@id": "https://wondermayank.in/#person", "name": "Mayank", "alternateName": "Wondermayank", "url": "https://wondermayank.in/", "jobTitle": "Founder & Developer", "address": {"@type": "PostalAddress", "addressLocality": "Sironj", "addressRegion": "Madhya Pradesh", "addressCountry": "IN"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "ImageObject", "@id": "https://project.wondermayank.in/love/card/balloon-celebration#primaryimage", "url": "https://project.wondermayank.in/img/og-love-card-balloon-celebration.png", "contentUrl": "https://project.wondermayank.in/img/og-love-card-balloon-celebration.png", "width": 1200, "height": 630, "caption": "Balloon Celebration Card Maker"}, {"@type": "WebPage", "@id": "https://project.wondermayank.in/love/card/balloon-celebration#webpage", "url": "https://project.wondermayank.in/love/card/balloon-celebration", "name": "Balloon Celebration Card Maker — Free Digital Celebration Cards | Wondermayank", "description": "Mark any joyful occasion worth celebrating. Make a free digital balloon card for a birthday, anniversary, graduation, new baby, new home, promotion or just because. Share with a balloon-pop reveal, countdown, calendar and map. No sign-up.", "keywords": "balloon card maker, digital celebration card, free e-card, birthday card, anniversary card, graduation card, congratulations card, wondermayank cards", "inLanguage": "en-IN", "dateModified": "2026-12-02", "isPartOf": {"@id": "https://project.wondermayank.in/#website"}, "primaryImageOfPage": {"@id": "https://project.wondermayank.in/love/card/balloon-celebration#primaryimage"}, "breadcrumb": {"@id": "https://project.wondermayank.in/love/card/balloon-celebration#breadcrumb"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", "h2", ".hero-sub", ".aeo-geo-guide p"]}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}, "mainEntity": {"@id": "https://project.wondermayank.in/love/card/balloon-celebration#app"}}, {"@type": "BreadcrumbList", "@id": "https://project.wondermayank.in/love/card/balloon-celebration#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://project.wondermayank.in/"}, {"@type": "ListItem", "position": 2, "name": "Love", "item": "https://project.wondermayank.in/love"}, {"@type": "ListItem", "position": 3, "name": "Card", "item": "https://project.wondermayank.in/love/card"}, {"@type": "ListItem", "position": 4, "name": "Balloon Celebration", "item": "https://project.wondermayank.in/love/card/balloon-celebration"}]}, {"@type": "WebApplication", "@id": "https://project.wondermayank.in/love/card/balloon-celebration#app", "name": "Balloon Celebration Card Maker", "url": "https://project.wondermayank.in/love/card/balloon-celebration", "description": "Mark any joyful occasion worth celebrating. Make a free digital balloon card for a birthday, anniversary, graduation, new baby, new home, promotion or just because. Share with a balloon-pop reveal, countdown, calendar and map. No sign-up.", "applicationCategory": "LifestyleApplication", "applicationSubCategory": "Love Web Application", "operatingSystem": "Any (Web Browser)", "browserRequirements": "Requires JavaScript. Requires HTML5.", "inLanguage": "en-IN", "isAccessibleForFree": true, "featureList": ["Wondermayank tool — 100% free and ad-free", "No ads, no popups, and no sign-up required", "Runs client-side in your browser for privacy", "Works on desktop and mobile browsers"], "image": {"@id": "https://project.wondermayank.in/love/card/balloon-celebration#primaryimage"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock"}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}}]}</script>
+</head>
+<body>
+<canvas id="cv"></canvas>
+
+<div id="pm">
+<nav><div class="lg"><span id="lgc"></span>Celebrations</div><a class="b" href="https://project.wondermayank.in/love/card/gellwellsoon">🌻 Other Cards</a></nav>
+<div class="bunt" aria-hidden="true"></div>
+<header class="hero">
+<div id="hb"></div>
+<h1>Pop the balloons, it's celebration time!</h1>
+<p>Mark any joyful occasion worth celebrating. Pick the moment, add your details, and send a card that opens when the balloons pop.</p>
+<div class="orn">🎈 🎉 🎈</div>
+</header>
+<main class="mk">
+<div>
+<div class="pn"><h2>What are we celebrating?</h2><div class="row" id="mtg"></div><p class="hint">This sets the greeting, headline, colours and closing note. You can change any of them after.</p></div>
+
+<div class="pn"><h2>Who is it for?</h2>
+<div class="g2"><div class="fi"><label for="fn">Celebrating</label><input type="text" id="fn" maxlength="24" placeholder="Anaya" oninput="S.n=this.value;draw()"></div>
+<div class="fi"><label for="fms">Milestone <small>(optional)</small></label><input type="text" id="fms" maxlength="6" placeholder="e.g. 30" oninput="S.ms=this.value;draw()"></div></div>
+<div class="fi"><label for="fhd">Custom headline <small>(optional)</small></label><input type="text" id="fhd" maxlength="22" placeholder="e.g. Cheers to You!" oninput="S.hd=this.value;draw()"></div>
+<div class="fi"><label for="fo">From / hosted by</label><input type="text" id="fo" maxlength="40" placeholder="e.g. Rohan &amp; family" oninput="S.o=this.value;draw()"></div></div>
+
+<div class="pn"><h2>Message and party details</h2>
+<div class="fi"><label for="fm">Your message</label><textarea id="fm" maxlength="90" placeholder="e.g. Wishing you a year full of laughter and cake." oninput="S.m=this.value;draw()"></textarea></div>
+<div class="g2"><div class="fi"><label for="fd">Date <small>(optional)</small></label><input type="date" id="fd" oninput="S.d=this.value;draw()"></div>
+<div class="fi"><label for="ft">Time <small>(optional)</small></label><input type="time" id="ft" oninput="S.t=this.value;draw()"></div></div>
+<div class="fi"><label for="fv">Venue <small>(optional)</small></label><input type="text" id="fv" maxlength="50" placeholder="e.g. Sunshine Banquet Hall" oninput="S.v=this.value;draw()"></div>
+<div class="fi"><label for="fc">City <small>(optional)</small></label><input type="text" id="fc" maxlength="30" placeholder="e.g. Indore" oninput="S.c=this.value;draw()"></div>
+<div class="fi"><label for="fx">Closing note</label><input type="text" id="fx" maxlength="70" oninput="S.x=this.value;draw()"></div>
+<div class="fi"><label for="fr">Reply on WhatsApp <small>(optional)</small></label><input type="tel" id="fr" maxlength="15" placeholder="With country code, e.g. 919876543210" oninput="S.rs=this.value"></div>
+<p class="hint">With a date, guests get a countdown and an add-to-calendar button. With a venue, they get a map link. Birthdays and anniversaries repeat the calendar reminder every year.</p></div>
+
+<div class="pn"><h2>Style</h2><div class="row" id="thg"></div>
+<div class="fi" style="margin-top:16px"><label>Border</label><div class="row" id="frg"></div></div>
+<div class="fi"><label>Name font</label><div class="row" id="nfg"></div></div></div>
+
+<div class="pn"><h2>Photo</h2>
+<input type="file" id="pi" accept="image/*" hidden onchange="photo(this)">
+<div class="row"><button class="b" onclick="$('pi').click()">Choose photo</button><button class="b m" onclick="S.photo='';draw()">Remove</button></div>
+<div class="row" id="phg" style="margin-top:12px"></div>
+<p class="hint">The photo is on the card and in the PNG. Share links carry the card without it, so send the PNG if you want the photo included.</p></div>
+
+<div class="pn"><h2>Share</h2>
+<div class="fi"><input type="text" id="lk" readonly aria-label="Share link" value="Tap “Get link” to create it"></div>
+<div class="row"><button class="b m" onclick="getLink()">Get link</button><button class="b" onclick="copyLink()">Copy</button><a class="b" id="wa" href="#" target="_blank" rel="noopener" onclick="getLink()">WhatsApp</a></div></div>
+</div>
+
+<aside class="pv">
+<div class="lbl">Live preview</div>
+<div class="stage" id="stg"><div class="card" id="card"></div></div>
+<div class="row"><button class="b m" onclick="dl($('card'))">⬇ Download PNG</button></div>
+</aside>
+</main>
+<button class="b m" id="fb" onclick="scrollTo({top:document.querySelector('.pv').offsetTop-10,behavior:'smooth'})">👁 Preview</button>
+<footer>Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a> | <a href="https://project.wondermayank.in/thundertechnology/" target="_blank" rel="noopener">THunderTechnology</a><br>© 2026 THunderTechnology</footer>
+</div>
+
+<div id="ps">
+<div class="cur" id="cur" role="button" tabindex="0" aria-label="Pop the balloons to open the card" onclick="openCur()" onkeydown="if(event.key==='Enter')openCur()">
+<div id="bw"></div>
+<div class="mn"><div class="mm">Surprise!</div><div>Tap to pop the balloons 🎈</div></div></div>
+<div class="s1" id="s1">A celebration for you</div>
+<div class="rv"><div class="stage" id="stg2"><div class="card" id="card2"></div></div></div>
+<div id="cdw" hidden><div class="cap" id="cc"></div><div class="cd" id="cd"></div></div>
+<div class="row" style="justify-content:center;margin:20px 14px 0">
+<button class="b m" onclick="ics()">📅 Add to calendar</button><a class="b" id="mp" target="_blank" rel="noopener" href="#" hidden>📍 Map</a><a class="b" id="rv2" target="_blank" rel="noopener" href="#" hidden>🎉 Send cheers</a><button class="b" onclick="dl($('card2'))">⬇ PNG</button><a class="b m" href="?">Make yours</a></div>
+<footer style="margin-top:30px">Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a></footer>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const PAL=['#ff5d73','#ffb703','#38bdf8','#6fcf6f','#b184ff','#ff8fab'];
+const bal=(x,y,s,c,r=0)=>`<g transform="translate(${x},${y}) rotate(${r}) scale(${s})"><path d="M0 47Q-6 60 0 72T0 100" fill="none" stroke="#7a7a8c" stroke-width="1.3" opacity=".7"/><path d="M0 -36C20 -36 29 -14 29 2C29 24 11 38 0 40C-11 38 -29 24 -29 2C-29 -14 -20 -36 0 -36Z" fill="${c}"/><path d="M0 38L-5 47L5 47Z" fill="${c}"/><ellipse cx="-12" cy="-14" rx="5" ry="9" fill="#fff" opacity=".4" transform="rotate(25 -12 -14)"/></g>`;
+const bunch=()=>`<svg viewBox="0 0 200 190" class="hb" aria-hidden="true">${[[48,100,.9,PAL[4],-16],[152,98,.9,PAL[3],16],[70,62,1.1,PAL[0],-10],[130,58,1.1,PAL[2],10],[100,40,1.25,PAL[1],0]].map(([x,y,s,c,r])=>bal(x,y,s,c,r)).join('')}</svg>`;
+const MT=[
+{n:'Birthday',e:'🎂',bl:'Make a wish and blow the candles',hd:'Happy Birthday!',h:'Happy Birthday, {n}! 🎂',ex:'Cake, balloons and good vibes await.',th:0,rec:1},
+{n:'Anniversary',e:'💞',bl:'Cheers to love that lasts',hd:'Happy Anniversary!',h:'Happy Anniversary, {n}! 💞',ex:'Here is to many more years together.',th:4,rec:1},
+{n:'Congratulations',e:'🎉',bl:'You did it, and we are so proud',hd:'Congratulations!',h:'Congratulations, {n}! 🎉',ex:'Wishing you every success ahead.',th:1,rec:0},
+{n:'Graduation',e:'🎓',bl:'Hats off to the graduate',hd:'Hats Off, Grad!',h:'Congratulations, {n}! 🎓',ex:'The best chapter is just beginning.',th:2,rec:0},
+{n:'New Baby',e:'🍼',bl:'A tiny new reason to celebrate',hd:'Welcome, Baby!',h:'Welcome to the world, {n}! 🍼',ex:'Our hearts just got bigger.',th:3,rec:0},
+{n:'New Home',e:'🏡',bl:'Home sweet new home',hd:'Housewarming!',h:'Welcome home, {n}! 🏡',ex:'Come see the new place and bring your appetite.',th:3,rec:0},
+{n:'New Job or Promotion',e:'🚀',bl:'Onwards and upwards',hd:'Big Career Win!',h:'Big career win, {n}! 🚀',ex:'Cheers to the next big adventure.',th:1,rec:0},
+{n:'Just Because',e:'🎈',bl:'Any reason is a good reason',hd:"Let's Celebrate!",h:'Let us celebrate, {n}! 🎈',ex:'Good company, good food, good times.',th:0,rec:0}];
+const TH=[
+{n:'Rainbow Pop',bg:'linear-gradient(160deg,#fff7e6,#ffe0ea)',ink:'#3a2a55',ac:'#ff4d6d',tc:'#fff'},
+{n:'Sunny Yellow',bg:'linear-gradient(160deg,#fff3b0,#ffd166)',ink:'#4a2c00',ac:'#e4572e',tc:'#fff'},
+{n:'Sky Blue',bg:'linear-gradient(160deg,#e3f4ff,#b8e0ff)',ink:'#123a5e',ac:'#1e7fd8',tc:'#fff'},
+{n:'Mint & Peach',bg:'linear-gradient(160deg,#e7fbf1,#ffe5d4)',ink:'#2c4a3e',ac:'#ec5f42',tc:'#fff'},
+{n:'Lavender Dream',bg:'linear-gradient(160deg,#f3e9ff,#dcc8ff)',ink:'#3b2a66',ac:'#8e4bd8',tc:'#fff'},
+{n:'Party Night',bg:'linear-gradient(160deg,#1b1340,#3b2178)',ink:'#fff3d6',ac:'#ffd23f',tc:'#1b1340'}];
+const NF=["'Pacifico',cursive","'Lobster',cursive","'Baloo 2',sans-serif"],NFS=[.85,1,.9],NFW=[400,400,800];
+let S={mt:0,n:'',ms:'',hd:'',o:'',d:'',t:'',v:'',c:'',m:'',x:MT[0].ex,rs:'',th:0,fr:0,nf:0,ph:0,photo:''};
+
+function frame(k,c){
+ let s='';
+ if(k===0){
+  s+=`<rect x="10" y="10" width="340" height="500" rx="22" fill="none" stroke="${c}" stroke-width="1.4" opacity=".45"/>`;
+  [[34,44,.9,0,-8],[66,36,.8,1,6],[18,88,.7,2,-14],[326,44,.9,3,8],[294,36,.8,4,-6],[342,88,.7,5,14]].forEach(([x,y,sc,i,r])=>s+=bal(x,y,sc,PAL[i],r));
+ }else if(k===1){
+  s+=`<rect x="12" y="12" width="336" height="496" rx="22" fill="none" stroke="${c}" stroke-width="1.6" stroke-dasharray="2 7" stroke-linecap="round" opacity=".7"/><path d="M0 28Q180 70 360 28" fill="none" stroke="${c}" stroke-width="1.6" opacity=".8"/>`;
+  for(let i=0;i<8;i++){const t=.07+i*.12,x=360*t,y=(1-t)*(1-t)*28+2*(1-t)*t*70+t*t*28;s+=`<path d="M${x-11} ${y}L${x+11} ${y}L${x} ${y+24}Z" fill="${PAL[i%6]}"/>`}
+ }else if(k===2){
+  let sd=7;const r=()=>(sd=sd*16807%2147483647)/2147483647;
+  for(let i=0;i<64;i++){const side=i%4,t=r(),o=8+r()*24,a=Math.round(r()*180),col=PAL[i%6];
+   const x=side===0?t*360:side===1?t*360:side===2?o:360-o,y=side===0?o:side===1?520-o:t*520;
+   if(i%3===0)s+=`<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="9" height="3.6" rx="1" fill="${col}" transform="rotate(${a} ${x.toFixed(1)} ${y.toFixed(1)})"/>`;
+   else if(i%3===1)s+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="3.2" fill="${col}"/>`;
+   else s+=`<path d="M${x.toFixed(1)} ${y.toFixed(1)}l5 8l-10 0z" fill="${col}" transform="rotate(${a} ${x.toFixed(1)} ${y.toFixed(1)})"/>`}
+ }else{
+  s+=`<rect x="14" y="14" width="332" height="492" rx="26" fill="none" stroke="${c}" stroke-width="1.2" opacity=".8"/><rect x="21" y="21" width="318" height="478" rx="20" fill="none" stroke="${c}" stroke-width=".6" opacity=".6"/>`;
+ }
+ return s}
+const fmtD=d=>{const x=new Date(d+'T00:00');return isNaN(x)?'':x.toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'})};
+const fmtT=t=>{const[h,m]=t.split(':').map(Number);return isNaN(h)?'':(h%12||12)+':'+String(m).padStart(2,'0')+' '+(h<12?'AM':'PM')};
+
+function drawCard(c,D,pv){
+ const T=TH[D.th],M=MT[D.mt],hd=D.hd||M.hd,nm=D.n||(pv?'Someone Special':'');
+ c.style.background=T.bg;c.style.color=T.ink;c.style.setProperty('--ac',T.ac);
+ const hs=hd.length>18?24:hd.length>14?30:36,L=nm.length,fs=(L>14?30:L>10?36:44)*NFS[D.nf];
+ const tm=D.t?fmtT(D.t):'',dtx=(fmtD(D.d)||(pv?'Date of the Celebration':''))+(fmtD(D.d)&&tm?' · '+tm:''),vn=[D.v,D.c].filter(Boolean).join(', ')||(pv?'Venue, City':'');
+ c.innerHTML=`<svg class="fr" viewBox="0 0 360 520" preserveAspectRatio="none">${frame(D.fr,T.ac)}</svg><div class="in p${D.fr}">`
+  +`<div class="bl">${esc(M.bl)}</div><div class="mo">${M.e}</div><div class="hd" style="font-size:${hs}px">${esc(hd)}</div>`
+  +(D.photo?`<div class="pw q${D.ph}"><img src="${D.photo}" alt=""></div>`:'')
+  +(nm?`<div class="na" style="font-family:${NF[D.nf]};font-weight:${NFW[D.nf]};font-size:${fs}px">${esc(nm)}</div>`:'')
+  +(D.ms?`<div class="ms" style="color:${T.tc}">${esc(D.ms)}</div>`:'')
+  +(D.m?`<div class="mem">${esc(D.m)}</div>`:'')
+  +(dtx?`<div class="dt">${esc(dtx)}</div>`:'')+(vn?`<div class="vn">${esc(vn)}</div>`:'')
+  +(D.x?`<div class="ex">${esc(D.x)}</div>`:'')+(D.o?`<div class="hs">With love, ${esc(D.o)}</div>`:'')+`</div>`;
+}
+function fit(c,s){s=s||Math.min(1.1,c.parentElement.parentElement.clientWidth/360);c.style.transform=`scale(${s})`;const p=c.parentElement;p.style.width=360*s+'px';p.style.height=520*s+'px'}
+
+/* ── maker ── */
+function draw(){drawCard($('card'),S,true);mark();fit($('card'))}
+function mark(){[['mtg',S.mt],['thg',S.th],['frg',S.fr],['nfg',S.nf],['phg',S.ph]].forEach(([id,v])=>[...$(id).children].forEach((n,i)=>n.classList.toggle('on',i===v)))}
+function setMT(i){S.mt=i;S.x=MT[i].ex;S.th=MT[i].th;$('fx').value=S.x;draw()}
+function photo(inp){const f=inp.files[0];if(!f)return;const r=new FileReader();r.onload=e=>{const im=new Image();im.onload=()=>{const k=Math.min(1,500/Math.max(im.width,im.height)),cv=document.createElement('canvas');cv.width=im.width*k;cv.height=im.height*k;cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);S.photo=cv.toDataURL('image/jpeg',.88);draw()};im.src=e.target.result};r.readAsDataURL(f)}
+function build(){
+ $('lgc').innerHTML=`<svg viewBox="-30 -38 60 100" aria-hidden="true">${bal(0,0,1,'#ff5d73')}</svg>`;$('hb').innerHTML=bunch();
+ $('mtg').innerHTML=MT.map((m,i)=>`<button class="ch" onclick="setMT(${i})">${m.e} ${m.n}</button>`).join('');
+ $('thg').innerHTML=TH.map((t,i)=>`<button class="sw" style="background:${t.bg}" title="${t.n}" aria-label="${t.n}" onclick="S.th=${i};draw()"></button>`).join('');
+ $('frg').innerHTML=['Balloons','Bunting','Confetti','Simple'].map((n,i)=>`<button class="ch" onclick="S.fr=${i};draw()">${n}</button>`).join('');
+ $('nfg').innerHTML=NF.map((f,i)=>`<button class="ch" style="font-family:${f};font-weight:${NFW[i]}" onclick="S.nf=${i};draw()">Anaya</button>`).join('');
+ $('phg').innerHTML=['Balloon','Round','Soft square'].map((n,i)=>`<button class="ch" onclick="S.ph=${i};draw()">${n}</button>`).join('');
+ $('fx').value=S.x;draw()}
+
+/* ── share link ── */
+const enc=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const dec=s=>JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g,'+').replace(/_/g,'/')))));
+function getLink(){
+ const{mt,n,ms,hd,o,d,t,v,c,m,x,rs,th,fr,nf,ph}=S;
+ const u=location.origin+location.pathname+'?view=1&d='+enc({mt,n,ms,hd,o,d,t,v,c,m,x,rs,th,fr,nf,ph});
+ $('lk').value=u;$('wa').href='https://wa.me/?text='+encodeURIComponent('🎈 A celebration for you! Tap to pop the balloons: '+u)}
+function copyLink(){getLink();navigator.clipboard?.writeText($('lk').value).then(()=>alert('Link copied!'),()=>{$('lk').select();document.execCommand('copy')})}
+
+/* ── download ── */
+async function dl(c){
+ await document.fonts.ready;fit(c,1);
+ try{const cv=await html2canvas(c,{scale:3,useCORS:true,backgroundColor:null,logging:false});
+  const a=document.createElement('a');a.download='celebration-card.png';a.href=cv.toDataURL('image/png');a.click()}
+ catch(e){alert('Could not create the PNG. Please try again.')}
+ fit(c)}
+
+/* ── confetti ── */
+function shower(){
+ const cv=$('cv'),x=cv.getContext('2d'),W=cv.width=innerWidth,H=cv.height=innerHeight,E=['🎈','🎉','✨','🎊'];cv.style.display='block';
+ const P=Array.from({length:90},(_,i)=>({x:Math.random()*W,y:-20-Math.random()*H*.6,s:6+Math.random()*8,v:2+Math.random()*3,w:Math.random()*6,r:Math.random()*6,c:PAL[i%6],e:i%9===0?E[i%4]:''}));
+ let f=0;(function d(){x.clearRect(0,0,W,H);P.forEach(p=>{p.y+=p.v;p.w+=.04;p.r+=.1;p.x+=Math.sin(p.w)*1.2;x.globalAlpha=Math.max(0,1-f/340);
+  if(p.e){x.font='22px serif';x.fillText(p.e,p.x,p.y)}else{x.save();x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=p.c;x.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);x.restore()}});
+ if(++f<340)requestAnimationFrame(d);else cv.style.display='none'})()}
+
+/* ── share page ── */
+let SD=null;
+function mkBalloons(){$('bw').innerHTML=Array.from({length:18},(_,i)=>`<i class="bn" style="--c:${PAL[i%6]};--w:${Math.round(70+Math.random()*60)}px;left:${(Math.random()*90).toFixed(1)}%;top:${(Math.random()*78).toFixed(1)}%;animation-delay:${(-Math.random()*4).toFixed(2)}s;transition-delay:${(Math.random()*.5).toFixed(2)}s"></i>`).join('')}
+function openCur(){
+ const c=$('cur');if(c.classList.contains('open'))return;c.classList.add('open');
+ setTimeout(()=>{c.style.display='none'},1800);setTimeout(()=>{shower();fit($('card2'))},350)}
+function tick(){
+ const st=new Date(SD.d+'T'+(SD.t||'00:00')),now=new Date();
+ if(!SD.d||isNaN(st)){$('cdw').hidden=true;return}
+ const ms=st-now;
+ if(ms>0){$('cdw').hidden=false;$('cc').textContent='Counting down to the celebration';
+  $('cd').innerHTML=[[Math.floor(ms/864e5),'days'],[Math.floor(ms/36e5)%24,'hours'],[Math.floor(ms/6e4)%60,'mins'],[Math.floor(ms/1e3)%60,'secs']].map(([v,l])=>`<div><b>${v}</b><span>${l}</span></div>`).join('')}
+ else if(now.toDateString()===st.toDateString()){$('cdw').hidden=false;$('cc').textContent='Today is the day! 🎉';$('cd').innerHTML=''}
+ else $('cdw').hidden=true}
+function ics(){
+ const D=SD,M=MT[D.mt],p=n=>String(n).padStart(2,'0'),s=new Date(D.d+'T'+(D.t||'10:00')),e=new Date(+s+3*36e5);
+ if(!D.d||isNaN(s)){alert('The date was not added to this card.');return}
+ const f=x=>x.getFullYear()+p(x.getMonth()+1)+p(x.getDate())+'T'+p(x.getHours())+p(x.getMinutes())+'00',q=t=>t.replace(/([,;\\])/g,'\\$1');
+ const L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Wondermayank//Celebrating//EN','BEGIN:VEVENT','UID:'+Date.now()+'@wondermayank.in','DTSTAMP:'+new Date().toISOString().replace(/[-:]|\.\d+/g,''),'DTSTART:'+f(s),'DTEND:'+f(e),'SUMMARY:'+q((D.hd||M.n)+(D.n?': '+D.n:'')),'LOCATION:'+q([D.v,D.c].filter(Boolean).join(', '))];
+ if(M.rec)L.push('RRULE:FREQ=YEARLY');
+ L.push('END:VEVENT','END:VCALENDAR');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([L.join('\r\n')],{type:'text/calendar'}));a.download='celebration.ics';a.click()}
+function init(){
+ const q=new URLSearchParams(location.search);
+ if(q.get('view')){
+  let d={};try{d=dec(q.get('d')||'')}catch(e){}
+  const s=(v,n)=>String(v||'').slice(0,n);
+  const D=SD={mt:MT[d.mt]?d.mt:0,n:s(d.n,24),ms:s(d.ms,6),hd:s(d.hd,22),o:s(d.o,40),d:/^\d{4}-\d{2}-\d{2}$/.test(d.d)?d.d:'',t:/^\d{2}:\d{2}$/.test(d.t)?d.t:'',v:s(d.v,50),c:s(d.c,30),m:s(d.m,90),x:s(d.x,70),rs:String(d.rs||'').replace(/\D/g,'').slice(0,15),th:TH[d.th]?d.th:0,fr:[0,1,2,3].includes(d.fr)?d.fr:0,nf:NF[d.nf]?d.nf:0,ph:[0,1,2].includes(d.ph)?d.ph:0,photo:''};
+  const T=TH[D.th],R=document.documentElement.style;R.setProperty('--cb',T.bg);R.setProperty('--ci',T.ink);
+  mkBalloons();
+  $('s1').textContent=MT[D.mt].h.replace('{n}',D.n||'superstar');
+  const loc=[D.v,D.c].filter(Boolean).join(' ');
+  if(loc){const m=$('mp');m.hidden=false;m.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(loc)}
+  if(D.rs.length>7){const r=$('rv2');r.hidden=false;r.href='https://wa.me/'+D.rs+'?text='+encodeURIComponent('Cheers! 🎉 Loved your celebration card'+(D.n?' for '+D.n:'')+'!')}
+  $('pm').style.display='none';$('ps').classList.add('show');
+  drawCard($('card2'),D,false);fit($('card2'));tick();setInterval(tick,1000);document.title='A celebration for you 🎈';
+ }else build()}
+addEventListener('resize',()=>{fit($('card'));fit($('card2'))});
+init();
+</script>
+</body>
+</html>

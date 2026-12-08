@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Time Capsule Maker — Preserve Precious Memories for the Future | Wondermayank</title>
+<meta name="description" content="Make a free digital time capsule: write a letter to the future, add what is inside, stamp the exact time you sealed it, and share a link that stays locked until the date you choose. No sign-up.">
+<meta name="keywords" content="time capsule maker, letter to future self, digital time capsule, precious memories, message to the future, free e-card, wondermayank cards">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","@id":"https://project.wondermayank.in/love/card/precious#app","name":"Time Capsule Maker","url":"https://project.wondermayank.in/love/card/precious","description":"A free digital time capsule maker with letter, capsule and label styles, a letter to the future, a sealed-at time stamp, an open-on date, keepsakes, a share link that stays locked with a countdown until the open date, three replies and PNG download.","applicationCategory":"LifestyleApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"author":{"@type":"Person","name":"Wondermayank","url":"https://about.wondermayank.in"},"isPartOf":{"@type":"WebSite","name":"Project Wondermayank","url":"https://project.wondermayank.in/"}},
+{"@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Project Wondermayank","item":"https://project.wondermayank.in/"},
+{"@type":"ListItem","position":2,"name":"Love & Greeting Cards Studio","item":"https://project.wondermayank.in/love"},
+{"@type":"ListItem","position":3,"name":"Card Studio","item":"https://project.wondermayank.in/love/card"},
+{"@type":"ListItem","position":4,"name":"Time Capsule Maker","item":"https://project.wondermayank.in/love/card/precious"}]}]}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Special+Elite&family=Hanken+Grotesk:wght@500;700&family=Nanum+Pen+Script&display=swap" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<style>
+:root{--ink:#efe4cc;--go:#d6a24a;--pp:#12262d;--bd:#2c4a54;--fd:#0a171c}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:hidden}
+body{font-family:'Hanken Grotesk',system-ui,sans-serif;font-weight:500;font-size:15px;color:var(--ink);background:linear-gradient(180deg,#08141a,#14323d) fixed;min-height:100vh;overflow-x:hidden}
+button{font-family:inherit;color:inherit;cursor:pointer}
+button:disabled{cursor:default}
+:focus-visible{outline:3px solid var(--go);outline-offset:2px}
+[hidden]{display:none!important}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 22px}
+.brand{font-family:'IM Fell English',serif;font-style:italic;font-size:1.5rem;color:var(--go)}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:11px 22px;border:1px solid var(--go);border-radius:3px;background:var(--go);color:#0a171c;font-weight:700;font-size:.92rem;text-decoration:none}
+.bt:active{transform:translateY(1px)}
+.bt.o{background:transparent;color:var(--go)}
+.hero{text-align:center;padding:34px 18px 8px}
+.hero h1{font-family:'IM Fell English',serif;font-weight:400;font-size:clamp(2.3rem,8vw,4rem);line-height:1.1}
+.hero p{max-width:540px;margin:14px auto 0;line-height:1.6;opacity:.88}
+.wrap{max-width:1100px;margin:0 auto;padding:22px 14px 90px;display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+.wrap>*{min-width:0}
+@media(min-width:900px){.wrap{grid-template-columns:440px minmax(0,1fr)}.pv{position:sticky;top:14px;align-self:start}#fb{display:none!important}}
+.fm{display:flex;flex-direction:column;gap:16px}
+.pn{background:var(--pp);border:1px solid var(--bd);border-radius:4px;padding:20px 20px 8px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.pn h2{font-family:'IM Fell English',serif;font-weight:400;font-size:1.45rem;color:var(--go)}
+.pn h2::after{content:'';display:block;height:1px;width:80px;margin:6px 0 14px;background:repeating-linear-gradient(90deg,var(--go) 0 6px,transparent 6px 10px)}
+.fi{margin-bottom:14px}.fi>label{display:block;font-size:.82rem;margin-bottom:5px;opacity:.8}
+input[type=text],input[type=tel],input[type=date],textarea{width:100%;padding:10px 14px;border:1px solid #3d6070;border-radius:3px;font:inherit;background:var(--fd);color:var(--ink);color-scheme:dark}
+textarea{resize:vertical;min-height:90px;line-height:1.5}
+input:focus,textarea:focus{outline:none;border-color:var(--go);box-shadow:0 0 0 3px rgba(214,162,74,.3)}
+::placeholder{color:#7a97a3}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.cp{padding:8px 14px;border:1px solid #3d6070;border-radius:3px;background:var(--fd);font-weight:700;font-size:.86rem}
+.cp.on{background:var(--go);color:#0a171c;border-color:var(--go)}
+.sw{width:42px;height:42px;border-radius:50%;border:3px solid #fff;box-shadow:0 1px 6px rgba(0,0,0,.5)}
+.sw.on{box-shadow:0 0 0 3px var(--go)}
+.hint{font-size:.82rem;opacity:.75;margin:-4px 0 14px;line-height:1.45}
+.pr{margin-bottom:10px}
+.lbl{text-align:center;font-family:'IM Fell English',serif;font-style:italic;font-size:1.25rem;color:var(--go);margin-bottom:12px}
+.stage{margin:0 auto;overflow:hidden;border-radius:3px;box-shadow:0 14px 40px rgba(0,0,0,.55)}
+.pv .row{justify-content:center;margin-top:20px}
+#fb{position:fixed;right:14px;bottom:14px;z-index:50}
+/* card */
+.card{position:relative;overflow:hidden;transform-origin:0 0}
+.in{position:absolute;inset:0;padding:24px;display:flex;flex-direction:column;gap:7px;text-align:left}
+.in.c{align-items:center;text-align:center;padding:28px 34px 22px}
+.frm{position:absolute;inset:12px;border:1.5px dashed var(--ac);opacity:.65}
+.rm{font-family:'IM Fell English',serif;font-style:italic;font-size:14px;line-height:1.3;opacity:.92}
+.hd{font-family:'IM Fell English',serif;font-weight:400;font-style:normal;line-height:1.1;color:var(--ac)}
+.msg{line-height:1.25}.sig{line-height:1.1;margin-top:auto}
+.mi{line-height:1.25;text-align:left}.mi b{font-weight:400;color:var(--ac)}
+.tps{display:flex;flex-wrap:wrap;gap:6px}.c .tps{justify-content:center}
+.pp{font-family:'Hanken Grotesk',sans-serif;font-weight:700;font-size:11.5px;padding:3px 11px;border:1px solid var(--ac);border-radius:3px;background:var(--bb)}
+.stp{font-family:'Special Elite',monospace;font-style:normal;font-weight:400;border:2px double var(--ac);color:var(--ac);padding:4px 10px 3px;transform:rotate(-5deg);text-align:center;font-size:11px;line-height:1.25;flex:0 0 auto}
+.stp div:first-child{font-size:13px;letter-spacing:.2em}.stp .tz{font-size:9px;opacity:.85}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px}
+/* share */
+#ps{display:none;min-height:100vh;flex-direction:column;align-items:center;text-align:center;padding-bottom:30px}
+#ps.show{display:flex}
+.s1{font-family:'IM Fell English',serif;color:var(--go);font-size:clamp(1.8rem,6vw,2.8rem);line-height:1.15;max-width:620px;margin:28px 16px 12px}
+.ot{font-family:'Special Elite',monospace;font-size:.8rem;opacity:.8;margin:0 14px 16px;max-width:560px}
+.rv{width:min(560px,94vw)}
+.rp{max-width:560px;margin:24px 14px 0}
+.rp p{margin-bottom:12px;line-height:1.5}
+.ov{position:fixed;inset:0;z-index:90;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;background:radial-gradient(circle at 50% 45%,#1c4552,#07121a 72%);color:#efe4cc;text-align:center;padding:20px}
+.ov h2{font-family:'IM Fell English',serif;font-weight:400;font-size:clamp(1.8rem,6vw,2.6rem)}
+.ov p{font-size:.95rem;opacity:.88;font-family:'Special Elite',monospace}
+.ov.go{opacity:0;pointer-events:none;transition:opacity .9s}
+.hb{background:none;border:0;padding:16px}
+.hb svg{display:block;overflow:visible;max-width:44vw;height:auto;filter:drop-shadow(0 14px 22px rgba(0,0,0,.55))}
+.ct,.cb{transform-box:fill-box}
+.ct{transform-origin:0 100%;transition:transform .9s .2s}.cb{transform-origin:100% 0;transition:transform .9s .2s}
+.on .ct{transform:translateY(-34px) rotate(-16deg)}.on .cb{transform:translateY(24px) rotate(10deg)}
+.gl{opacity:0;transition:opacity .8s .3s}.on .gl{opacity:1}
+footer{text-align:center;padding:22px 14px;font-size:.9rem;margin-top:auto;width:100%;background:rgba(0,0,0,.25);border-top:1px solid var(--bd)}
+footer a{color:var(--go)}
+@media(prefers-reduced-motion:reduce){.ct,.cb,.gl,.ov.go{transition:none}}
+</style>
+<!-- SEO / AEO / GEO / AIO / SXO Meta Tags -->
+<link rel="canonical" href="https://project.wondermayank.in/love/card/precious">
+<link rel="alternate" hreflang="en-IN" href="https://project.wondermayank.in/love/card/precious">
+<link rel="alternate" hreflang="x-default" href="https://project.wondermayank.in/love/card/precious">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow">
+<meta name="author" content="Mayank (Wondermayank)">
+<meta name="publisher" content="Project Wondermayank">
+<meta name="geo.region" content="IN-MP">
+<meta name="geo.placename" content="Sironj, Madhya Pradesh, India">
+<meta name="geo.position" content="24.1016;77.6908">
+<meta name="ICBM" content="24.1016, 77.6908">
+<meta name="language" content="English">
+<meta http-equiv="content-language" content="en-IN">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Project Wondermayank">
+<meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://project.wondermayank.in/love/card/precious">
+<meta property="og:title" content="Time Capsule Maker — Preserve Precious Memories for the Future | Wondermayank">
+<meta property="og:description" content="Make a free digital time capsule: write a letter to the future, add what is inside, stamp the exact time you sealed it, and share a link that stays locked until the date you choose. No sign-up.">
+<meta property="og:image" content="https://project.wondermayank.in/img/og-love-card-precious.png">
+<meta property="og:image:secure_url" content="https://project.wondermayank.in/img/og-love-card-precious.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Time Capsule Maker — Preserve Precious Memories for the Future | Wondermayank">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@wondermayankx">
+<meta name="twitter:creator" content="@wondermayankx">
+<meta name="twitter:title" content="Time Capsule Maker — Preserve Precious Memories for the Future | Wondermayank">
+<meta name="twitter:description" content="Make a free digital time capsule: write a letter to the future, add what is inside, stamp the exact time you sealed it, and share a link that stays locked until the date you choose. No sign-up.">
+<meta name="twitter:image" content="https://project.wondermayank.in/img/og-love-card-precious.png">
+<meta name="twitter:image:alt" content="Time Capsule Maker — Preserve Precious Memories for the Future | Wondermayank">
+<link rel="alternate" type="text/plain" title="LLMs Index" href="https://project.wondermayank.in/llms.txt">
+<link rel="alternate" type="text/plain" title="LLMs Full Context" href="https://project.wondermayank.in/llms-full.txt">
+<link rel="alternate" type="text/plain" title="AI Crawler Policy" href="https://project.wondermayank.in/ai.txt">
+<script type="application/ld+json" data-schema="heavy">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://project.wondermayank.in/#website", "url": "https://project.wondermayank.in/", "name": "Project Wondermayank", "inLanguage": "en-IN", "publisher": {"@id": "https://project.wondermayank.in/#org"}}, {"@type": "Organization", "@id": "https://project.wondermayank.in/#org", "name": "Project Wondermayank", "url": "https://project.wondermayank.in/", "logo": {"@type": "ImageObject", "url": "https://project.wondermayank.in/favicon.svg"}, "founder": {"@id": "https://wondermayank.in/#person"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "Person", "@id": "https://wondermayank.in/#person", "name": "Mayank", "alternateName": "Wondermayank", "url": "https://wondermayank.in/", "jobTitle": "Founder & Developer", "address": {"@type": "PostalAddress", "addressLocality": "Sironj", "addressRegion": "Madhya Pradesh", "addressCountry": "IN"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "ImageObject", "@id": "https://project.wondermayank.in/love/card/precious#primaryimage", "url": "https://project.wondermayank.in/img/og-love-card-precious.png", "contentUrl": "https://project.wondermayank.in/img/og-love-card-precious.png", "width": 1200, "height": 630, "caption": "Time Capsule Maker"}, {"@type": "WebPage", "@id": "https://project.wondermayank.in/love/card/precious#webpage", "url": "https://project.wondermayank.in/love/card/precious", "name": "Time Capsule Maker — Preserve Precious Memories for the Future | Wondermayank", "description": "Make a free digital time capsule: write a letter to the future, add what is inside, stamp the exact time you sealed it, and share a link that stays locked until the date you choose. No sign-up.", "keywords": "time capsule maker, letter to future self, digital time capsule, precious memories, message to the future, free e-card, wondermayank cards", "inLanguage": "en-IN", "dateModified": "2026-12-02", "isPartOf": {"@id": "https://project.wondermayank.in/#website"}, "primaryImageOfPage": {"@id": "https://project.wondermayank.in/love/card/precious#primaryimage"}, "breadcrumb": {"@id": "https://project.wondermayank.in/love/card/precious#breadcrumb"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", "h2", ".hero-sub", ".aeo-geo-guide p"]}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}, "mainEntity": {"@id": "https://project.wondermayank.in/love/card/precious#app"}}, {"@type": "BreadcrumbList", "@id": "https://project.wondermayank.in/love/card/precious#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://project.wondermayank.in/"}, {"@type": "ListItem", "position": 2, "name": "Love", "item": "https://project.wondermayank.in/love"}, {"@type": "ListItem", "position": 3, "name": "Card", "item": "https://project.wondermayank.in/love/card"}, {"@type": "ListItem", "position": 4, "name": "Precious", "item": "https://project.wondermayank.in/love/card/precious"}]}, {"@type": "WebApplication", "@id": "https://project.wondermayank.in/love/card/precious#app", "name": "Time Capsule Maker", "url": "https://project.wondermayank.in/love/card/precious", "description": "Make a free digital time capsule: write a letter to the future, add what is inside, stamp the exact time you sealed it, and share a link that stays locked until the date you choose. No sign-up.", "applicationCategory": "LifestyleApplication", "applicationSubCategory": "Love Web Application", "operatingSystem": "Any (Web Browser)", "browserRequirements": "Requires JavaScript. Requires HTML5.", "inLanguage": "en-IN", "isAccessibleForFree": true, "featureList": ["Wondermayank tool — 100% free and ad-free", "No ads, no popups, and no sign-up required", "Runs client-side in your browser for privacy", "Works on desktop and mobile browsers"], "image": {"@id": "https://project.wondermayank.in/love/card/precious#primaryimage"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock"}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}}]}</script>
+</head>
+<body>
+
+<div id="pm">
+<nav class="top"><div class="brand">⏳ Time Capsule</div><a class="bt o" href="https://project.wondermayank.in/love/card">Other Cards</a></nav>
+<header class="hero">
+<h1>Seal it today, open it someday</h1>
+<p>Write to the future, choose what goes inside, and the capsule stamps the exact second you seal it. The link stays locked until the date you pick.</p>
+</header>
+<main class="wrap">
+<aside class="pv">
+<div class="lbl">Your capsule</div>
+<div class="stage" id="stg"><div class="card" id="card"></div></div>
+<div class="row"><button class="bt" onclick="dl($('card'))">⬇ Download PNG</button></div>
+</aside>
+
+<div class="fm">
+<section class="pn"><h2>Who is it for?</h2>
+<div class="fi"><div class="row" id="whg"></div></div>
+<div class="g2"><div class="fi"><label for="fto">Their name</label><input type="text" id="fto" maxlength="24" placeholder="Me, in 2036" oninput="S.to=this.value;draw()"></div>
+<div class="fi"><label for="ffr">Your name</label><input type="text" id="ffr" maxlength="24" placeholder="Mayank" oninput="S.fr=this.value;draw()"></div></div></section>
+
+<section class="pn"><h2>Your letter</h2>
+<div class="fi"><label>Tone</label><div class="row" id="tng"></div></div>
+<div class="fi"><label for="fx">Your message</label><textarea id="fx" maxlength="150" oninput="S.x=this.value;draw()"></textarea></div>
+<p class="hint">Choosing who and a tone fills this in. Write it in your own words.</p>
+<div class="fi"><label>Handwriting</label><div class="row" id="nfg"></div></div></section>
+
+<section class="pn"><h2>This moment</h2>
+<div id="prs"></div>
+<p class="hint">Small details are what you will love most when you open it.</p>
+<div class="fi"><label>Keepsakes inside (pick up to 3)</label><div class="row" id="peg"></div></div></section>
+
+<section class="pn"><h2>When can it be opened?</h2>
+<div class="fi"><div class="row" id="opg"></div></div>
+<div class="fi"><label for="fou">Open on</label><input type="date" id="fou" oninput="S.ou=this.value;draw()"></div>
+<p class="hint">The sealed time is stamped automatically. Leave the date empty to let them open it any time.</p></section>
+
+<section class="pn"><h2>Card style</h2>
+<div class="fi"><label>Format</label><div class="row" id="fmg"></div></div>
+<div class="fi"><label>Colours</label><div class="row" id="thg"></div></div></section>
+
+<section class="pn"><h2>Seal and send</h2>
+<div class="fi"><label for="frs">Your WhatsApp (so they can reply)</label><input type="tel" id="frs" maxlength="15" placeholder="With country code, e.g. 919876543210" oninput="S.rs=this.value"></div>
+<p class="hint">Optional. “Get link” stamps the sealing time into the link. The date lock is an honour lock: it is not secure against a technical person.</p>
+<div class="fi"><input type="text" id="lk" readonly aria-label="Share link" value="Tap “Get link” to seal it"></div>
+<div class="row" style="margin-bottom:14px"><button class="bt" onclick="getLink()">Get link</button><button class="bt o" onclick="copyLink()">Copy</button><a class="bt o" id="wa" href="#" target="_blank" rel="noopener" onclick="getLink()">WhatsApp</a></div></section>
+</div>
+</main>
+<button class="bt" id="fb" onclick="scrollTo({top:0,behavior:'smooth'})">⏳ Preview</button>
+<footer>Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a> | <a href="https://project.wondermayank.in/thundertechnology/" target="_blank" rel="noopener">THunderTechnology</a><br>© 2026 THunderTechnology</footer>
+</div>
+
+<div id="ps">
+<div class="ov" id="ov"><h2 id="oh">A time capsule for you</h2>
+<button class="hb" id="hbb" aria-label="Tap the capsule to open it" onclick="openIt()"></button>
+<p id="lp">Tap the capsule to open it</p></div>
+<div class="s1" id="s1">A time capsule for you</div>
+<div class="ot" id="ot"></div>
+<div class="rv"><div class="stage" id="stg2"><div class="card" id="card2"></div></div></div>
+<div class="rp" id="rp" hidden><p>Send a reply back, if you like.</p>
+<div class="row" style="justify-content:center"><a class="bt" id="r1" target="_blank" rel="noopener" href="#">💌 Opened, thank you</a><a class="bt o" id="r2" target="_blank" rel="noopener" href="#">🥹 This moved me</a><a class="bt o" id="r3" target="_blank" rel="noopener" href="#">⏳ Let’s make another</a></div></div>
+<div class="row" style="justify-content:center;margin:20px 14px 0"><button class="bt o" onclick="dl($('card2'))">⬇ PNG</button><a class="bt o" href="?">Make one too</a></div>
+<footer style="margin-top:30px">Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a></footer>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const WH=['Future me','Us (couple)','My family','A friend','My child'];
+const TN=['💛 Heartfelt','🌟 Hopeful','😂 Playful','🗣️ Hinglish'];
+const MS=[
+['Hello, future me. I hope you are happy and proud. Remember how far you came to get there, and be kind to yourself.','I hope the dreams I am chasing today became real for you. Keep going, you were always capable of more than you knew.','Dear future me: did you finally fix your sleep, learn that skill and stop overthinking? Please say yes.','Future mujhe, umeed hai tum khush ho aur apne sapne jee rahe ho. Aaj ki mehnat yaad rakhna, woh sab kaam aayi hogi.'],
+['By the time we open this, I hope we are still holding hands. Whatever happened in between, I would choose you again.','I hope we kept growing together and laughing at the same silly things. Today I am happy, and I wanted to remember it.','Dear us: did we finally travel to that place, win the arguments about food and still steal each other’s fries?','Humare future ke naam: umeed hai hum aaj bhi saath hain, hanste hue. Jo bhi hua, tumhara saath sabse khoobsurat tha.'],
+['To our family: today we are together and all is well. I hope that when you read this, the love in our home is still strong.','I hope we kept the dinners long and the laughter loud. Thank you for every day that made this a home.','Dear family: I bet someone still has not returned the cooker, and someone still tells the same joke at dinner.','Parivaar ke naam: aaj sab saath hain aur sab theek hai. Umeed hai jab ye khulega, tab bhi ghar mein wahi pyaar hoga.'],
+['To my friend: I hope life took you somewhere wonderful and you still remember how much this friendship meant.','Thank you for being in my story. Wherever we are when this opens, I hope we are still just a call away.','Dear friend: did we finally go on that trip, or are we still saying next month? Open this and call me.','Dost ke naam: umeed hai hum aaj bhi yaad karte hain wo purane din. Ye khol, aur mujhe turant call kar!'],
+['My dear child, today you are little and the world is big. When you read this, know that you were deeply loved.','I hope you grew into someone brave and kind. Whatever you chose, we are proud of the person you became.','Dear you: I hope you still laugh at silly jokes, hide veggies from your plate and have forgiven us for the bad haircut.','Mere bachche, aaj tum chhote ho aur duniya badi. Jab ye padho, yaad rakhna ki tumhe bahut pyaar kiya gaya.']];
+const PL=['Feeling','Listening to','Hoping for'],PH=['happy and a little nervous','our favourite song','a calm, healthy year'];
+const OPT=[['1 month',1],['6 months',6],['1 year',12],['5 years',60],['10 years',120]];
+const OFF=[{e:'📸',n:'Photo'},{e:'🎵',n:'Song'},{e:'🎟️',n:'Ticket'},{e:'🧸',n:'Toy'},{e:'🌹',n:'Dried flower'},{e:'🪙',n:'Coin'}];
+const FM=['⏳ Letter','🏺 Capsule','🏷️ Label'];
+const DIM=[[400,520],[400,520],[540,380]];
+const L1='rgba(255,255,255,.5)',D1='rgba(255,255,255,.07)';
+const TH=[
+{n:'Parchment',a:'#f5ead0',b:'#e3d1a8',ink:'#3b2a14',ac:'#8a5a1a',bb:L1},
+{n:'Kraft',a:'#d8b98a',b:'#c29d68',ink:'#2e1f0e',ac:'#6b3f12',bb:L1},
+{n:'Midnight Vault',a:'#0f1c2e',b:'#1b3350',ink:'#eadfc6',ac:'#e0b050',bb:D1},
+{n:'Verdigris',a:'#10312e',b:'#1d5249',ink:'#e8f0e0',ac:'#e3b660',bb:D1},
+{n:'Rose Dust',a:'#f3e1dc',b:'#e2c0b8',ink:'#4a2a2a',ac:'#9c5a3c',bb:L1},
+{n:'Silver',a:'#e6e9ec',b:'#c3cad2',ink:'#1f2a36',ac:'#55687d',bb:L1}];
+const NF=[["'IM Fell English',serif",.95,400,'italic'],["'Nanum Pen Script',cursive",1.2,400,'normal'],["'Special Elite',monospace",.8,400,'normal']];
+const pd=m=>{const d=new Date();d.setMonth(d.getMonth()+m);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+let S={who:0,tn:0,fm:0,th:0,nf:0,to:'',fr:'',x:MS[0][0],ou:'',pr:['','',''],pe:[],rs:'',ts:Date.now()};
+
+const fd=(d,o)=>/^\d{4}-\d{2}-\d{2}$/.test(d)?new Date(d+'T00:00:00').toLocaleDateString('en-GB',o):'';
+const sp=ts=>{const d=new Date(ts);return[d.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}),d.toLocaleTimeString('en-IN',{hour:'numeric',minute:'2-digit',second:'2-digit',hour12:true}),(new Intl.DateTimeFormat('en-GB',{timeZoneName:'short'}).formatToParts(d).find(p=>p.type==='timeZoneName')||{}).value||'']};
+const stp=ts=>{const[a,b,z]=sp(ts);return`<div class="stp"><div>SEALED</div><div class="tsd">${a}</div><div class="tst">${b}</div><div class="tz">${z}</div></div>`};
+const caps=(T,s,o)=>{const c=T.ac;return`<svg width="${Math.round(s*.6)}" height="${s}" viewBox="0 0 60 100"><g class="ct"><path d="M8 50V26A22 22 0 0 1 52 26V50Z" fill="${T.bb}" stroke="${c}" stroke-width="3" stroke-linejoin="round"/><circle cx="30" cy="27" r="10" fill="none" stroke="${c}" stroke-width="2.5"/><path d="M30 27V20M30 27L35 30" stroke="${c}" stroke-width="2" stroke-linecap="round"/></g><g class="cb"><path d="M8 50H52V74A22 22 0 0 1 8 74Z" fill="${T.bb}" stroke="${c}" stroke-width="3" stroke-linejoin="round"/><circle cx="20" cy="82" r="2" fill="${c}"/><circle cx="40" cy="82" r="2" fill="${c}"/></g>${o?'<ellipse class="gl" cx="30" cy="50" rx="34" ry="14" fill="#ffd77a" opacity=".85"/>':''}</svg>`};
+
+function drawCard(c,D){
+ const T=TH[D.th],[W,H]=DIM[D.fm],[hf,k,fw,fst]=NF[D.nf],L=D.x.length;
+ c.dataset.fm=D.fm;c.style.width=W+'px';c.style.height=H+'px';
+ ['ink','ac','a','b','bb'].forEach(n=>c.style.setProperty('--'+n,T[n]));
+ c.style.background=`linear-gradient(165deg,${T.a},${T.b})`;c.style.color=T.ink;c.style.fontFamily=hf;c.style.fontWeight=fw;c.style.fontStyle=fst;
+ const to=D.to||'',fr=D.fr||'',pe=D.pe.map(i=>OFF[i]);
+ const rows=z=>D.pr.map((v,i)=>v?`<div class="mi" style="font-size:${Math.round(z*k)}px"><b>${PL[i]}:</b> ${esc(v)}</div>`:'').join('');
+ const hasR=D.pr.some(Boolean);
+ const pills=pe.length?`<div class="tps">`+pe.map(o=>`<span class="pp">${o.e} ${esc(o.n)}</span>`).join('')+`</div>`:'';
+ const sig=fr?'— '+esc(fr):'',od=fd(D.ou,{day:'numeric',month:'long',year:'numeric'}),open=od?'Do not open before '+od:'Open when you are ready';
+ const fs=Math.round((L>110?19:L>80?21:23)*k),hdt=to?'To '+esc(to)+',':'To the future,';
+ let h='';
+ if(D.fm===0){
+  h=`<div class="in" style="padding:26px 30px 22px"><div class="bar">${caps(T,66)}${stp(D.ts)}</div><div class="rm" style="margin-top:4px">${hdt}</div>`
+   +`<div class="hd" style="font-size:${Math.round(36)}px">A letter to the future</div><div class="msg" style="font-size:${fs}px">${esc(D.x)}</div>`
+   +(hasR?`<div class="rm">Inside my head today</div>`+rows(16):'')+pills
+   +`<div class="sig"><div class="rm">${open}</div><div style="font-size:${Math.round(28*k)}px;margin-top:4px">${sig}</div></div></div>`;
+ }else if(D.fm===1){
+  h=`<div class="frm"></div><div class="in c">${caps(T,78)}<div class="rm">${hdt}</div><div class="hd" style="font-size:32px">A letter to the future</div>`
+   +`<div class="msg" style="font-size:${Math.round(fs*.92)}px">${esc(D.x)}</div>${hasR?rows(15):''}${pills}`
+   +`<div class="sig bar" style="width:100%;padding:0 6px">${stp(D.ts)}<div style="text-align:right"><div class="rm">${open}</div><div style="font-size:${Math.round(24*k)}px;margin-top:2px">${sig}</div></div></div></div>`;
+ }else{
+  h=`<div class="frm"></div><div class="in" style="flex-direction:row;gap:0;padding:26px 26px 22px"><div style="flex:0 0 140px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px">${caps(T,100)}${stp(D.ts)}</div>`
+   +`<div style="flex:1;min-width:0;border-left:1.5px solid ${T.ac};padding-left:20px;display:flex;flex-direction:column;gap:6px"><div class="rm">${hdt}</div><div class="hd" style="font-size:28px">A letter to the future</div>`
+   +`<div class="msg" style="font-size:${Math.round(fs*.82)}px">${esc(D.x)}</div>${hasR?rows(14):''}${pills}<div class="sig"><div class="rm" style="font-size:13px">${open}</div><div style="font-size:${Math.round(22*k)}px">${sig}</div></div></div></div>`;
+ }
+ c.innerHTML=h;
+}
+function fit(c,s){const[w,h]=DIM[+c.dataset.fm||0];
+ s=s||Math.min(1.1,c.parentElement.parentElement.clientWidth/w,(c.id==='card'&&innerWidth>=900)?(innerHeight-130)/h:9);
+ c.style.transform=`scale(${s})`;const p=c.parentElement;p.style.width=w*s+'px';p.style.height=h*s+'px'}
+
+/* maker */
+function draw(){S.ts=Date.now();drawCard($('card'),S);mark();fit($('card'))}
+function tick(){if(!$('pm').offsetParent)return;const[a,b,z]=sp(Date.now()),c=$('card');
+ c.querySelector('.tsd').textContent=a;c.querySelector('.tst').textContent=b;c.querySelector('.tz').textContent=z}
+function mark(){
+ [['whg',S.who],['tng',S.tn],['nfg',S.nf],['fmg',S.fm],['thg',S.th]].forEach(([id,v])=>[...$(id).children].forEach((n,i)=>n.classList.toggle('on',i===v)));
+ [...$('peg').children].forEach((n,i)=>n.classList.toggle('on',S.pe.includes(i)))}
+function setMsg(){S.x=MS[S.who][S.tn];$('fx').value=S.x}
+function setWho(i){S.who=i;setMsg();draw()}
+function setTn(i){S.tn=i;setMsg();draw()}
+function setOu(m){S.ou=pd(m);$('fou').value=S.ou;draw()}
+function togPe(i){const j=S.pe.indexOf(i);if(j>=0)S.pe.splice(j,1);else{if(S.pe.length>=3){alert('Pick up to 3.');return}S.pe.push(i)}draw()}
+function build(){
+ $('whg').innerHTML=WH.map((n,i)=>`<button class="cp" onclick="setWho(${i})">${n}</button>`).join('');
+ $('tng').innerHTML=TN.map((n,i)=>`<button class="cp" onclick="setTn(${i})">${n}</button>`).join('');
+ $('nfg').innerHTML=NF.map(([f,,w,st],i)=>`<button class="cp" style="font-family:${f};font-weight:${w};font-style:${st};font-size:1.05rem" onclick="S.nf=${i};draw()">Dear future</button>`).join('');
+ $('prs').innerHTML=PL.map((l,i)=>`<div class="fi"><label for="pr${i}">${l}</label><input type="text" id="pr${i}" maxlength="30" placeholder="e.g. ${PH[i]}" oninput="S.pr[${i}]=this.value;draw()"></div>`).join('');
+ $('peg').innerHTML=OFF.map((o,i)=>`<button class="cp" onclick="togPe(${i})">${o.e} ${o.n}</button>`).join('');
+ $('opg').innerHTML=OPT.map(([n,m])=>`<button class="cp" onclick="setOu(${m})">In ${n}</button>`).join('');
+ $('fmg').innerHTML=FM.map((n,i)=>`<button class="cp" onclick="S.fm=${i};draw()">${n}</button>`).join('');
+ $('thg').innerHTML=TH.map((t,i)=>`<button class="sw" style="background:linear-gradient(135deg,${t.a},${t.b});border-color:${t.ac}" title="${t.n}" aria-label="${t.n}" onclick="S.th=${i};draw()"></button>`).join('');
+ $('fx').value=S.x;draw();setInterval(tick,1000)}
+
+/* share link */
+const enc=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const dec=s=>JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g,'+').replace(/_/g,'/')))));
+function getLink(){
+ draw();const{who,fm,th,nf,to,fr,x,ou,pr,pe,rs,ts}=S;
+ const u=location.origin+location.pathname+'?view=1&d='+enc({who,fm,th,nf,to,fr,x,ou,pr,pe,rs,ts});
+ $('lk').value=u;$('wa').href='https://wa.me/?text='+encodeURIComponent('⏳ I sealed a time capsule for you. Open it when the time comes: '+u)}
+function copyLink(){getLink();navigator.clipboard?.writeText($('lk').value).then(()=>alert('Link copied!'),()=>{$('lk').select();document.execCommand('copy')})}
+
+/* download */
+async function dl(c){
+ if(c.id==='card')draw();
+ await document.fonts.ready;fit(c,1);
+ try{const cv=await html2canvas(c,{scale:3,useCORS:true,backgroundColor:null,logging:false});
+  const a=document.createElement('a');a.download='time-capsule.png';a.href=cv.toDataURL('image/png');a.click()}
+ catch(e){alert('Could not create the PNG. Please try again.')}
+ fit(c)}
+
+/* share page */
+let VD,UT=0;
+const left=ms=>{const m=Math.floor(ms/6e4),d=Math.floor(m/1440),h=Math.floor(m%1440/60);return d+(d===1?' day, ':' days, ')+h+(h===1?' hour, ':' hours, ')+m%60+' min'};
+function lockTick(){
+ const ms=UT-Date.now(),b=$('hbb');
+ if(ms>0){$('lp').textContent='Opens in '+left(ms);b.disabled=true}
+ else{$('lp').textContent='Tap the capsule to open it';b.disabled=false}}
+function openIt(){
+ const o=$('ov');if(o.classList.contains('on')||UT>Date.now())return;o.classList.add('on');
+ const[a,b,z]=sp(VD.ts),[a2,b2,z2]=sp(Date.now());
+ $('ot').textContent='Sealed '+a+', '+b+' '+z+'  ·  Opened '+a2+', '+b2+' '+z2;
+ drawCard($('card2'),VD);fit($('card2'));
+ setTimeout(()=>o.classList.add('go'),2300);setTimeout(()=>{o.style.display='none';fit($('card2'))},3300)}
+function init(){
+ const q=new URLSearchParams(location.search);
+ if(q.get('view')){
+  let d={};try{d=dec(q.get('d')||'')}catch(e){}
+  const s=(v,n)=>String(v||'').slice(0,n),ix=(v,a)=>Number.isInteger(v)&&v>=0&&v<a.length?v:0;
+  VD={who:ix(d.who,WH),fm:ix(d.fm,DIM),th:ix(d.th,TH),nf:ix(d.nf,NF),to:s(d.to,24),fr:s(d.fr,24),x:s(d.x,150),
+   ou:/^\d{4}-\d{2}-\d{2}$/.test(d.ou)?d.ou:'',ts:Number.isFinite(d.ts)&&d.ts>1e12&&d.ts<4e12?d.ts:Date.now(),
+   pr:[0,1,2].map(i=>s((d.pr||[])[i],30)),
+   pe:[...new Set((Array.isArray(d.pe)?d.pe:[]).filter(i=>Number.isInteger(i)&&i>=0&&i<OFF.length))].slice(0,3),
+   rs:String(d.rs||'').replace(/\D/g,'').slice(0,15)};
+  const D=VD;UT=D.ou?new Date(D.ou+'T00:00:00').getTime():0;
+  $('hbb').innerHTML=caps(TH[2],170,1);
+  $('oh').textContent=UT>Date.now()?'Sealed until '+fd(D.ou,{day:'numeric',month:'long',year:'numeric'}):(D.fr?D.fr+' left something for you':'A time capsule for you');
+  $('s1').textContent=D.fr?D.fr+' sent you a time capsule':'A time capsule for you';
+  lockTick();setInterval(lockTick,1000);
+  if(D.rs.length>7){
+   const hi='Hi'+(D.fr?' '+D.fr:'')+'! I opened your time capsule',u=t=>'https://wa.me/'+D.rs+'?text='+encodeURIComponent(t);
+   $('r1').href=u(hi+'. Thank you for this. 💌');
+   $('r2').href=u(hi+' and it moved me. Thank you for saving this moment. 🥹');
+   $('r3').href=u(hi+'. Let’s make another one for the future. ⏳');
+   $('rp').hidden=false}
+  $('pm').style.display='none';$('ps').classList.add('show');document.title='A time capsule for you ⏳'
+ }else build()}
+addEventListener('resize',()=>{fit($('card'));fit($('card2'))});
+init();
+</script>
+</body>
+</html>

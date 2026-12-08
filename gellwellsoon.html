@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Get Well Soon Card Maker — Free Digital Cards | Wondermayank</title>
+<meta name="description" content="Make a free get well soon card in soft neumorphic style. Add a recovery meter, a love prescription, your photo and a message, then share or download as PNG. No sign-up.">
+<meta name="keywords" content="get well soon card maker, free ecard, digital get well card, feel better card, speedy recovery card, wondermayank cards">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","@id":"https://project.wondermayank.in/love/card/gellwellsoon#app","name":"Get Well Soon Card Maker","url":"https://project.wondermayank.in/love/card/gellwellsoon","description":"A free get well soon card maker with a recovery meter, love prescription, themes, photo upload, share link and PNG download.","applicationCategory":"LifestyleApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"author":{"@type":"Person","name":"Wondermayank","url":"https://about.wondermayank.in"},"isPartOf":{"@type":"WebSite","name":"Project Wondermayank","url":"https://project.wondermayank.in/"}},
+{"@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Project Wondermayank","item":"https://project.wondermayank.in/"},
+{"@type":"ListItem","position":2,"name":"Love & Greeting Cards Studio","item":"https://project.wondermayank.in/love"},
+{"@type":"ListItem","position":3,"name":"Card Studio","item":"https://project.wondermayank.in/love/card"},
+{"@type":"ListItem","position":4,"name":"Get Well Soon Card Maker","item":"https://project.wondermayank.in/love/card/gellwellsoon"}]}]}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&family=Quicksand:wght@600;700&family=Dancing+Script:wght@600&family=Caveat:wght@600&family=Lora:ital,wght@1,600&display=swap" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<style>
+:root{--bg:#e0e5ec;--sl:#fff;--sd:#a3b1c6;--ink:#44546a;--ac:#5b8def}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Nunito',sans-serif;background:var(--bg);color:var(--ink);min-height:100vh;overflow-x:hidden}
+button{font-family:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:14px 20px}
+.lg{font-family:'Quicksand',sans-serif;font-weight:700;font-size:1.3rem}.lg span{color:var(--ac)}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:11px 18px;background:var(--bg);border:none;border-radius:16px;font-weight:800;font-size:.9rem;text-decoration:none;color:var(--ink);box-shadow:5px 5px 10px var(--sd),-5px -5px 10px var(--sl);transition:box-shadow .15s}
+.b:active,.on{box-shadow:inset 3px 3px 6px var(--sd),inset -3px -3px 6px var(--sl)}
+.b.p{color:var(--ac)}
+.hero{text-align:center;padding:26px 18px 6px}
+.hero h1{font-family:'Quicksand',sans-serif;font-size:clamp(1.9rem,6vw,3.1rem);line-height:1.2}
+.hero p{max-width:500px;margin:10px auto 0;line-height:1.6;opacity:.8}
+.mk{max-width:1100px;margin:0 auto;padding:22px 16px 90px;display:grid;gap:26px}
+@media(min-width:900px){.mk{grid-template-columns:1fr 420px}.pv{position:sticky;top:14px;align-self:start;order:0!important}#fb{display:none!important}}
+.pn{border-radius:28px;padding:22px;margin-bottom:26px;box-shadow:9px 9px 18px var(--sd),-9px -9px 18px var(--sl)}
+.pn h2{font-family:'Quicksand',sans-serif;font-size:1.1rem;margin-bottom:14px}
+.fi{margin-bottom:14px}.fi label{display:block;font-size:.85rem;font-weight:800;margin-bottom:7px}
+input[type=text],textarea{width:100%;padding:12px 15px;border:none;border-radius:14px;font:inherit;background:var(--bg);color:var(--ink);box-shadow:inset 4px 4px 8px var(--sd),inset -4px -4px 8px var(--sl)}
+input[type=range]{width:100%;accent-color:var(--ac)}
+.row{display:flex;gap:11px;flex-wrap:wrap}
+.ch{padding:8px 14px;border:none;border-radius:50px;background:var(--bg);font-weight:700;font-size:.85rem;box-shadow:4px 4px 8px var(--sd),-4px -4px 8px var(--sl)}
+.ch.on{color:var(--ac)}
+.sw{width:46px;height:46px;border-radius:50%;border:7px solid var(--bg);box-shadow:4px 4px 8px var(--sd),-4px -4px 8px var(--sl)}
+.sw.on{box-shadow:inset 3px 3px 6px var(--sd),inset -3px -3px 6px var(--sl)}
+.sg{display:grid;gap:11px}.sg button{text-align:left;padding:11px 14px;border:none;border-radius:16px;background:var(--bg);font-size:.84rem;line-height:1.4;box-shadow:4px 4px 8px var(--sd),-4px -4px 8px var(--sl)}
+.sg button:active{box-shadow:inset 3px 3px 6px var(--sd),inset -3px -3px 6px var(--sl)}
+.hint{font-size:.8rem;opacity:.7;margin-top:8px;line-height:1.4}
+.lbl{text-align:center;font-weight:800;margin-bottom:12px}
+.pv{order:-1}
+.stage{margin:0 auto;overflow:hidden;border-radius:30px;width:360px;height:450px;box-shadow:10px 10px 20px var(--sd),-10px -10px 20px var(--sl)}
+.pv .row{justify-content:center;margin-top:22px}
+#fb{position:fixed;right:14px;bottom:14px;z-index:50}
+/* CARD (360x450, scaled by JS) */
+.card{width:360px;height:450px;padding:18px;transform-origin:0 0}
+.pl{width:100%;height:100%;border-radius:30px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:16px 20px;text-align:center;box-shadow:6px 6px 12px var(--sd),-6px -6px 12px var(--sl)}
+.ic{width:84px;height:84px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:40px;overflow:hidden;box-shadow:6px 6px 12px var(--sd),-6px -6px 12px var(--sl);background:linear-gradient(145deg,var(--sl),var(--bg))}
+.ic img{width:100%;height:100%;object-fit:cover}
+.ic.sm{width:46px;height:46px;font-size:22px;box-shadow:4px 4px 8px var(--sd),-4px -4px 8px var(--sl)}
+.rxh{display:flex;align-items:center;gap:14px}
+.rx{font-family:'Lora',serif;font-size:38px;color:var(--ac);line-height:1}
+.hd{line-height:1.1}
+.nm{color:var(--ac);font-weight:800;font-size:20px}
+.ms{font-size:14px;line-height:1.4;max-height:5.8em;overflow:hidden;white-space:pre-wrap}
+.rxl .ms{font-size:13px;max-height:4.3em}
+.dz{list-style:none;display:flex;flex-direction:column;gap:7px;width:100%}
+.dz li{display:flex;gap:9px;align-items:center;text-align:left;font-size:13px;font-weight:600;padding:5px 12px;border-radius:14px;box-shadow:3px 3px 6px var(--sd),-3px -3px 6px var(--sl)}
+.mt{display:flex;align-items:center;gap:8px;width:100%;font-size:12px;font-weight:800}
+.tr{flex:1;height:14px;border-radius:10px;padding:3px;background:linear-gradient(145deg,var(--sd),var(--sl))}
+.tr i{display:block;height:100%;border-radius:8px;background:var(--ac)}
+.fr{font-size:12px;font-weight:600;opacity:.85}
+/* SHARE PAGE */
+#ps{display:none;min-height:100vh;flex-direction:column;align-items:center;text-align:center;padding-bottom:30px}
+#ps.show{display:flex}
+.s1{font-family:'Quicksand',sans-serif;font-size:1.6rem;margin:26px 16px 6px}
+.s2{opacity:.75;margin:0 16px}
+.big{width:170px;height:170px;border-radius:50%;margin:34px 0 18px;display:flex;align-items:center;justify-content:center;font-size:4.6rem;cursor:pointer;box-shadow:12px 12px 24px var(--sd),-12px -12px 24px var(--sl);transition:box-shadow .25s,transform .25s}
+.big.on{box-shadow:inset 8px 8px 16px var(--sd),inset -8px -8px 16px var(--sl);transform:scale(.96)}
+.hl{width:min(300px,80vw);font-weight:800}
+.hl .tr{margin-top:8px}
+.rv{width:min(400px,92vw);margin-top:18px;opacity:0;transform:translateY(24px);transition:.7s ease}
+.rv:not(.show){height:0;overflow:hidden;margin:0}
+.rv.show{opacity:1;transform:none}
+#cv{position:fixed;inset:0;pointer-events:none;z-index:99;display:none}
+footer{text-align:center;padding:24px 14px;font-size:.85rem;margin-top:auto;width:100%;opacity:.8}
+footer a{color:var(--ac)}
+</style>
+<!-- SEO / AEO / GEO / AIO / SXO Meta Tags -->
+<link rel="canonical" href="https://project.wondermayank.in/love/card/gellwellsoon">
+<link rel="alternate" hreflang="en-IN" href="https://project.wondermayank.in/love/card/gellwellsoon">
+<link rel="alternate" hreflang="x-default" href="https://project.wondermayank.in/love/card/gellwellsoon">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow">
+<meta name="author" content="Mayank (Wondermayank)">
+<meta name="publisher" content="Project Wondermayank">
+<meta name="geo.region" content="IN-MP">
+<meta name="geo.placename" content="Sironj, Madhya Pradesh, India">
+<meta name="geo.position" content="24.1016;77.6908">
+<meta name="ICBM" content="24.1016, 77.6908">
+<meta name="language" content="English">
+<meta http-equiv="content-language" content="en-IN">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Project Wondermayank">
+<meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://project.wondermayank.in/love/card/gellwellsoon">
+<meta property="og:title" content="Get Well Soon Card Maker — Free Digital Cards | Wondermayank">
+<meta property="og:description" content="Make a free get well soon card in soft neumorphic style. Add a recovery meter, a love prescription, your photo and a message, then share or download as PNG. No sign-up.">
+<meta property="og:image" content="https://project.wondermayank.in/img/og-love-card-gellwellsoon.png">
+<meta property="og:image:secure_url" content="https://project.wondermayank.in/img/og-love-card-gellwellsoon.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Get Well Soon Card Maker — Free Digital Cards | Wondermayank">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@wondermayankx">
+<meta name="twitter:creator" content="@wondermayankx">
+<meta name="twitter:title" content="Get Well Soon Card Maker — Free Digital Cards | Wondermayank">
+<meta name="twitter:description" content="Make a free get well soon card in soft neumorphic style. Add a recovery meter, a love prescription, your photo and a message, then share or download as PNG. No sign-up.">
+<meta name="twitter:image" content="https://project.wondermayank.in/img/og-love-card-gellwellsoon.png">
+<meta name="twitter:image:alt" content="Get Well Soon Card Maker — Free Digital Cards | Wondermayank">
+<link rel="alternate" type="text/plain" title="LLMs Index" href="https://project.wondermayank.in/llms.txt">
+<link rel="alternate" type="text/plain" title="LLMs Full Context" href="https://project.wondermayank.in/llms-full.txt">
+<link rel="alternate" type="text/plain" title="AI Crawler Policy" href="https://project.wondermayank.in/ai.txt">
+<script type="application/ld+json" data-schema="heavy">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://project.wondermayank.in/#website", "url": "https://project.wondermayank.in/", "name": "Project Wondermayank", "inLanguage": "en-IN", "publisher": {"@id": "https://project.wondermayank.in/#org"}}, {"@type": "Organization", "@id": "https://project.wondermayank.in/#org", "name": "Project Wondermayank", "url": "https://project.wondermayank.in/", "logo": {"@type": "ImageObject", "url": "https://project.wondermayank.in/favicon.svg"}, "founder": {"@id": "https://wondermayank.in/#person"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "Person", "@id": "https://wondermayank.in/#person", "name": "Mayank", "alternateName": "Wondermayank", "url": "https://wondermayank.in/", "jobTitle": "Founder & Developer", "address": {"@type": "PostalAddress", "addressLocality": "Sironj", "addressRegion": "Madhya Pradesh", "addressCountry": "IN"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "ImageObject", "@id": "https://project.wondermayank.in/love/card/gellwellsoon#primaryimage", "url": "https://project.wondermayank.in/img/og-love-card-gellwellsoon.png", "contentUrl": "https://project.wondermayank.in/img/og-love-card-gellwellsoon.png", "width": 1200, "height": 630, "caption": "Get Well Soon Card Maker"}, {"@type": "WebPage", "@id": "https://project.wondermayank.in/love/card/gellwellsoon#webpage", "url": "https://project.wondermayank.in/love/card/gellwellsoon", "name": "Get Well Soon Card Maker — Free Digital Cards | Wondermayank", "description": "Make a free get well soon card in soft neumorphic style. Add a recovery meter, a love prescription, your photo and a message, then share or download as PNG. No sign-up.", "keywords": "get well soon card maker, free ecard, digital get well card, feel better card, speedy recovery card, wondermayank cards", "inLanguage": "en-IN", "dateModified": "2026-12-02", "isPartOf": {"@id": "https://project.wondermayank.in/#website"}, "primaryImageOfPage": {"@id": "https://project.wondermayank.in/love/card/gellwellsoon#primaryimage"}, "breadcrumb": {"@id": "https://project.wondermayank.in/love/card/gellwellsoon#breadcrumb"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", "h2", ".hero-sub", ".aeo-geo-guide p"]}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}, "mainEntity": {"@id": "https://project.wondermayank.in/love/card/gellwellsoon#app"}}, {"@type": "BreadcrumbList", "@id": "https://project.wondermayank.in/love/card/gellwellsoon#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://project.wondermayank.in/"}, {"@type": "ListItem", "position": 2, "name": "Love", "item": "https://project.wondermayank.in/love"}, {"@type": "ListItem", "position": 3, "name": "Card", "item": "https://project.wondermayank.in/love/card"}, {"@type": "ListItem", "position": 4, "name": "Gellwellsoon", "item": "https://project.wondermayank.in/love/card/gellwellsoon"}]}, {"@type": "WebApplication", "@id": "https://project.wondermayank.in/love/card/gellwellsoon#app", "name": "Get Well Soon Card Maker", "url": "https://project.wondermayank.in/love/card/gellwellsoon", "description": "Make a free get well soon card in soft neumorphic style. Add a recovery meter, a love prescription, your photo and a message, then share or download as PNG. No sign-up.", "applicationCategory": "LifestyleApplication", "applicationSubCategory": "Love Web Application", "operatingSystem": "Any (Web Browser)", "browserRequirements": "Requires JavaScript. Requires HTML5.", "inLanguage": "en-IN", "isAccessibleForFree": true, "featureList": ["Wondermayank tool — 100% free and ad-free", "No ads, no popups, and no sign-up required", "Runs client-side in your browser for privacy", "Works on desktop and mobile browsers"], "image": {"@id": "https://project.wondermayank.in/love/card/gellwellsoon#primaryimage"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock"}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}}]}</script>
+</head>
+<body>
+<canvas id="cv"></canvas>
+
+<div id="pm">
+<nav><div class="lg">getwell<span>card</span></div><a class="b" href="https://project.wondermayank.in/love/card/congratulations">🎉 Congrats Cards</a></nav>
+<header class="hero">
+<h1>Send a soft little hug</h1>
+<p>Make a get well card with a recovery meter and a love prescription. Share the link, or save it as a PNG.</p>
+</header>
+<main class="mk">
+<div>
+<div class="pn"><h2>💛 What’s going on?</h2><div class="row" id="rg"></div></div>
+
+<div class="pn"><h2>✍️ Words</h2>
+<div class="fi"><label for="fh">Headline</label><input type="text" id="fh" maxlength="24" oninput="S.h=this.value;draw()"></div>
+<div class="fi"><label for="ft">To</label><input type="text" id="ft" maxlength="40" placeholder="e.g. Maa, Rohan, Coach" oninput="S.t=this.value;draw()"></div>
+<div class="fi"><label for="fm">Message</label><textarea id="fm" rows="4" maxlength="200" placeholder="Write from the heart, or tap an idea below" oninput="S.m=this.value;draw()"></textarea></div>
+<div class="sg" id="sg"></div>
+<div class="fi" style="margin-top:14px"><label for="ff">From</label><input type="text" id="ff" maxlength="40" placeholder="Your name" oninput="S.f=this.value;draw()"></div>
+</div>
+
+<div class="pn"><h2>🩺 Card layout</h2><div class="row" id="lyg"></div>
+<div class="fi" style="margin-top:18px"><label>Recovery meter: <span id="mv">60%</span></label><input type="range" id="mt" min="0" max="100" value="60" oninput="S.mt=+this.value;$('mv').textContent=this.value+'%';draw()"></div>
+<div class="fi"><label>Love prescription (pick up to 4)</label><div class="row" id="dzg"></div><p class="hint">Shown in the Prescription layout.</p></div>
+<div class="fi"><label>Icon</label><div class="row" id="icg"></div><p class="hint">Shown in the Soft note layout, unless you add a photo.</p></div></div>
+
+<div class="pn"><h2>🎨 Look</h2><div class="row" id="thg"></div>
+<div class="fi" style="margin-top:18px"><label>Headline font</label><div class="row" id="hfg"></div></div>
+<input type="file" id="pi" accept="image/*" hidden onchange="photo(this)">
+<div class="fi"><label>Photo</label><div class="row"><button class="b" onclick="$('pi').click()">Choose photo</button><button class="b" onclick="S.photo='';draw()">Remove</button></div>
+<p class="hint">The photo replaces the icon. Share links carry the card without the photo, so send the PNG to include it.</p></div></div>
+
+<div class="pn"><h2>🔗 Share</h2>
+<div class="fi"><input type="text" id="lk" readonly aria-label="Share link" value="Tap “Get link” to create it"></div>
+<div class="row"><button class="b p" onclick="getLink()">Get link</button><button class="b" onclick="copyLink()">Copy</button><a class="b" id="wa" href="#" target="_blank" rel="noopener" onclick="getLink()">WhatsApp</a></div>
+<p class="hint">They press a soft button, watch the recovery meter fill, and the card appears.</p></div>
+</div>
+
+<aside class="pv">
+<div class="lbl">Live preview</div>
+<div class="stage" id="stg"><div class="card" id="card"></div></div>
+<div class="row"><button class="b p" onclick="dl($('card'))">⬇ Download PNG</button><button class="b" onclick="petals()">🌸 Send love</button></div>
+</aside>
+</main>
+<button class="b p" id="fb" onclick="scrollTo({top:document.querySelector('.pv').offsetTop-10,behavior:'smooth'})">👁 Preview</button>
+<footer>Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a> | <a href="https://project.wondermayank.in/thundertechnology/" target="_blank" rel="noopener">THunderTechnology</a><br>© 2026 THunderTechnology</footer>
+</div>
+
+<div id="ps">
+<nav style="width:100%"><div class="lg">getwell<span>card</span></div><a class="b p" href="?">✨ Make yours free</a></nav>
+<div class="s1" id="s1">A card to lift your day</div>
+<div class="s2" id="s2">Press the button, gently</div>
+<div class="big" id="big" role="button" tabindex="0" aria-label="Open card" onclick="openIt()" onkeydown="if(event.key==='Enter')openIt()">🌻</div>
+<div class="hl" id="hl" hidden>Healing… <span id="hp">0</span>%<div class="tr"><i id="hi" style="width:0"></i></div></div>
+<div class="rv" id="rv">
+<div class="stage" id="stg2"><div class="card" id="card2"></div></div>
+<div class="row" style="justify-content:center;margin-top:22px"><button class="b p" onclick="dl($('card2'))">⬇ Download PNG</button><button class="b" onclick="petals()">🌸 Again</button></div>
+</div>
+<footer>Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a></footer>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const IC=['🌻','🌈','🍵','💊','🤗','🩹','🌿','🧸'];
+const RS=[
+['Fever & Cold','🤒','Get Well Soon',2,['Rest up, sip something warm and let the world wait, {n}. Get well soon!','Sending warm blankets and cool breezes your way, {n}. Feel better fast!','No work, no worries, just rest. We miss you, {n}!']],
+['After Surgery','🏥','Healing Wishes',6,['Every day gets a little easier, {n}. Wishing you a smooth and speedy recovery.','You are stronger than you know, {n}. Healing thoughts are with you.','Take your time to heal, {n}. We will be right here when you are ready.']],
+['Injury','🩹','Mend Quickly',5,['Sorry to hear about your injury, {n}. Mend quickly and come back stronger!','Rest the body, keep the spirit high, {n}. Back on your feet in no time!','A small break before a big comeback, {n}. Get well soon!']],
+['Long Illness','🌿','Stay Strong',1,['One day at a time, {n}. You have so many people cheering for you.','Your courage inspires us every day, {n}. Sending strength and love.','Patience, rest and hope. We are all with you, {n}.']],
+['Feeling Low','💛','Better Days Ahead',0,['Tough days do not last, {n}. Neither will this one. Sending you a big hug.','Be gentle with yourself today, {n}. Better days are coming.','You do not have to be okay right now, {n}. We are just a call away.']],
+['Just Because','🌼','Thinking of You',7,['Just a little sunshine to brighten your day, {n}. Feel better soon!','Thinking of you and hoping each day feels a bit lighter, {n}.','A small card with a big hug inside, {n}. Take care!']]];
+const DZ=[['😴','Rest, as much as needed'],['🍵','Warm chai, twice a day'],['🤗','Big hugs, whenever missed'],['😂','Laughter, one daily dose'],['☀️','Sunshine, 10 minutes'],['🍲','Hot soup, served with a smile'],['🎶','Favourite songs, on repeat'],['📵','Zero stress, strictly']];
+const TH=[
+{n:'Mist',bg:'#e0e5ec',sl:'#ffffff',sd:'#a3b1c6',ink:'#44546a',ac:'#5b8def'},
+{n:'Sage',bg:'#dfe9e0',sl:'#f7fff8',sd:'#a9bdaa',ink:'#2f4a38',ac:'#3f9b6a'},
+{n:'Peach',bg:'#f4e1d8',sl:'#fff7f2',sd:'#d2b2a3',ink:'#6a3d2e',ac:'#e8704f'},
+{n:'Lavender',bg:'#e6e1f3',sl:'#faf8ff',sd:'#b9b0d3',ink:'#3f3560',ac:'#7c5cd6'},
+{n:'Butter',bg:'#f5ecd0',sl:'#fffbe8',sd:'#d4c597',ink:'#5a4a14',ac:'#c98f00'},
+{n:'Night',bg:'#2b2f3a',sl:'#3a4050',sd:'#1d2028',ink:'#dfe4f0',ac:'#6ee7b7'}];
+const HF=["'Quicksand',sans-serif","'Dancing Script',cursive","'Caveat',cursive","'Lora',serif"];
+const DEF='Sending you warmth, rest and all the good wishes. Take it slow, you are in our thoughts.';
+let S={o:0,h:RS[0][2],t:'',m:'',f:'',th:0,hf:0,ly:0,ic:2,dz:[0,1,2],mt:60,photo:''};
+
+function drawCard(c,D){
+ const T=TH[D.th];for(const k of['bg','sl','sd','ink','ac'])c.style.setProperty('--'+k,T[k]);
+ c.style.background=T.bg;c.style.color=T.ink;
+ const h=esc(D.h||'Get Well Soon'),fs=h.length>18?28:h.length>12?34:40;
+ const icon=D.photo?`<img src="${D.photo}" alt="">`:IC[D.ic];
+ const hd=`<div class="hd" style="font-family:${HF[D.hf]};font-size:${fs}px">${h}</div>`;
+ const ms=`<div class="ms">${esc(D.m||DEF)}</div>`;
+ const mt=`<div class="mt"><span>Recovery</span><div class="tr"><i style="width:${D.mt}%"></i></div><b>${D.mt}%</b></div>`;
+ const body=D.ly===1
+  ?`<div class="rxh"><span class="rx">℞</span><div class="ic sm">${icon}</div></div>${hd}<div class="nm">For ${esc(D.t||'You')}</div><ul class="dz">${D.dz.map(i=>`<li><span>${DZ[i][0]}</span>${DZ[i][1]}</li>`).join('')}</ul>${ms}${mt}<div class="fr">Prescribed with love by ${esc(D.f||'Your Name')}</div>`
+  :`<div class="ic">${icon}</div>${hd}<div class="nm">${esc(D.t||'Someone Special')}</div>${ms}${mt}<div class="fr">With love, ${esc(D.f||'Your Name')}</div>`;
+ c.innerHTML=`<div class="pl${D.ly===1?' rxl':''}">${body}</div>`;
+}
+function fit(c,s){s=s||Math.min(1.1,c.parentElement.parentElement.clientWidth/360);c.style.transform=`scale(${s})`;const p=c.parentElement;p.style.width=360*s+'px';p.style.height=450*s+'px'}
+
+/* ── maker ── */
+function draw(){drawCard($('card'),S);mark();fit($('card'))}
+function mark(){
+ [['rg',S.o],['lyg',S.ly],['thg',S.th],['hfg',S.hf],['icg',S.ic]].forEach(([id,v])=>[...$(id).children].forEach((n,i)=>n.classList.toggle('on',i===v)));
+ [...$('dzg').children].forEach((n,i)=>n.classList.toggle('on',S.dz.includes(i)))}
+function setO(i){S.o=i;S.h=RS[i][2];S.ic=RS[i][3];$('fh').value=S.h;sug();draw()}
+function sug(){$('sg').innerHTML=RS[S.o][4].map((m,i)=>`<button onclick="useS(${i})">${esc(m.replace('{n}','you'))}</button>`).join('')}
+function useS(i){S.m=RS[S.o][4][i].replace('{n}',S.t.trim()||'you');$('fm').value=S.m;draw()}
+function tgl(i){const k=S.dz.indexOf(i);if(k>-1)S.dz.splice(k,1);else if(S.dz.length<4)S.dz.push(i);draw()}
+function photo(inp){const f=inp.files[0];if(!f)return;const r=new FileReader();r.onload=e=>{const im=new Image();im.onload=()=>{const k=Math.min(1,400/Math.max(im.width,im.height)),cv=document.createElement('canvas');cv.width=im.width*k;cv.height=im.height*k;cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);S.photo=cv.toDataURL('image/jpeg',.88);draw()};im.src=e.target.result};r.readAsDataURL(f)}
+function build(){
+ $('rg').innerHTML=RS.map((o,i)=>`<button class="ch" onclick="setO(${i})">${o[1]} ${esc(o[0])}</button>`).join('');
+ $('lyg').innerHTML=['Soft note','Prescription'].map((n,i)=>`<button class="ch" onclick="S.ly=${i};draw()">${n}</button>`).join('');
+ $('dzg').innerHTML=DZ.map((d,i)=>`<button class="ch" onclick="tgl(${i})">${d[0]} ${d[1].split(',')[0]}</button>`).join('');
+ $('icg').innerHTML=IC.map((e,i)=>`<button class="ch" aria-label="Icon ${e}" onclick="S.ic=${i};draw()">${e}</button>`).join('');
+ $('thg').innerHTML=TH.map((t,i)=>`<button class="sw" style="background:${t.ac}" title="${t.n}" aria-label="${t.n} theme" onclick="S.th=${i};draw()"></button>`).join('');
+ $('hfg').innerHTML=HF.map(f=>`<button class="ch" style="font-family:${f}" onclick="S.hf=${HF.indexOf(f)};draw()">Feel better</button>`).join('');
+ $('fh').value=S.h;sug();draw()}
+
+/* ── share link ── */
+const enc=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const dec=s=>JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g,'+').replace(/_/g,'/')))));
+function getLink(){
+ const u=location.origin+location.pathname+'?view=1&d='+enc({o:S.o,h:S.h,t:S.t,m:S.m,f:S.f,th:S.th,hf:S.hf,ly:S.ly,ic:S.ic,dz:S.dz,mt:S.mt});
+ $('lk').value=u;$('wa').href='https://wa.me/?text='+encodeURIComponent('🌻 I made a get well card for you. Press the button to open it: '+u)}
+function copyLink(){getLink();navigator.clipboard?.writeText($('lk').value).then(()=>alert('Link copied!'),()=>{$('lk').select();document.execCommand('copy')})}
+
+/* ── download ── */
+async function dl(c){
+ await document.fonts.ready;fit(c,1);
+ try{const cv=await html2canvas(c,{scale:3,useCORS:true,backgroundColor:null,logging:false});
+  const a=document.createElement('a');a.download='get-well-soon-card.png';a.href=cv.toDataURL('image/png');a.click()}
+ catch(e){alert('Could not create the PNG. Please try again.')}
+ fit(c)}
+
+/* ── falling petals ── */
+function petals(){
+ const cv=$('cv'),x=cv.getContext('2d'),W=cv.width=innerWidth,H=cv.height=innerHeight,E=['🌸','💛','🌿','✨','🌼'];cv.style.display='block';
+ const P=Array.from({length:34},(_,i)=>({x:Math.random()*W,y:H+Math.random()*200,s:16+Math.random()*18,v:1.5+Math.random()*2,w:Math.random()*6,e:E[i%5]}));
+ let f=0;(function d(){x.clearRect(0,0,W,H);P.forEach(p=>{p.y-=p.v;p.w+=.03;p.x+=Math.sin(p.w)*.8;x.globalAlpha=Math.max(0,1-f/280);x.font=p.s+'px serif';x.fillText(p.e,p.x,p.y)});
+ if(++f<280)requestAnimationFrame(d);else cv.style.display='none'})()}
+
+/* ── share page ── */
+let SD={mt:60};
+function openIt(){
+ const b=$('big');if(b.classList.contains('on'))return;b.classList.add('on');$('s2').style.visibility='hidden';$('hl').hidden=false;
+ let p=0;const t=setInterval(()=>{p=Math.min(SD.mt,p+2);$('hp').textContent=p;$('hi').style.width=p+'%';
+  if(p>=SD.mt){clearInterval(t);setTimeout(()=>{b.style.display='none';$('hl').hidden=true;$('rv').classList.add('show');fit($('card2'));petals()},500)}},35)}
+function init(){
+ const q=new URLSearchParams(location.search);
+ if(q.get('view')){
+  let d={};try{d=dec(q.get('d')||'')}catch(e){}
+  const D=SD={o:RS[d.o]?d.o:0,h:String(d.h||'').slice(0,24),t:String(d.t||'').slice(0,40),m:String(d.m||'').slice(0,200),f:String(d.f||'').slice(0,40),th:TH[d.th]?d.th:0,hf:HF[d.hf]?d.hf:0,ly:d.ly===1?1:0,ic:IC[d.ic]?d.ic:0,photo:'',
+   dz:(Array.isArray(d.dz)?d.dz:[]).filter(i=>DZ[i]).slice(0,4),mt:Math.max(0,Math.min(100,+d.mt||0))};
+  const T=TH[D.th];for(const k of['bg','sl','sd','ink','ac'])document.documentElement.style.setProperty('--'+k,T[k]);
+  $('big').textContent=IC[D.ic];$('pm').style.display='none';$('ps').classList.add('show');
+  $('s1').textContent=D.f?D.f+' sent you a little hug':'A card to lift your day';
+  drawCard($('card2'),D);fit($('card2'));document.title='A get well card for you 🌻';
+ }else build()}
+addEventListener('resize',()=>{fit($('card'));fit($('card2'))});
+init();
+</script>
+</body>
+</html>

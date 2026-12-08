@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Missing You Card Maker — Free Miss You Cards with Memories | Wondermayank</title>
+<meta name="description" content="Make a free “missing you” card: write a letter, add memories and photos, pick a postcard, polaroid or letter style, and share it in a sealed envelope with a countdown to when you meet again. No sign-up.">
+<meta name="keywords" content="missing you card maker, miss you card, long distance card, i miss you message, memories card, polaroid card, free e-card, wondermayank cards">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","@id":"https://project.wondermayank.in/love/card/care#app","name":"Missing You Card Maker","url":"https://project.wondermayank.in/love/card/care","description":"A free missing-you card maker with postcard, polaroid and letter styles, memories with photos, care items, days since you last met, a sealed-envelope share link, countdown to meeting again and PNG download.","applicationCategory":"LifestyleApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"author":{"@type":"Person","name":"Wondermayank","url":"https://about.wondermayank.in"},"isPartOf":{"@type":"WebSite","name":"Project Wondermayank","url":"https://project.wondermayank.in/"}},
+{"@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Project Wondermayank","item":"https://project.wondermayank.in/"},
+{"@type":"ListItem","position":2,"name":"Love & Greeting Cards Studio","item":"https://project.wondermayank.in/love"},
+{"@type":"ListItem","position":3,"name":"Card Studio","item":"https://project.wondermayank.in/love/card"},
+{"@type":"ListItem","position":4,"name":"Missing You Card Maker","item":"https://project.wondermayank.in/love/card/care"}]}]}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;1,500&family=Quicksand:wght@600;700&family=Caveat:wght@600;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<style>
+:root{--rose:#e2698c;--lil:#b79cff;--ink:#3b2f4a;--gl:rgba(255,255,255,.6)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:hidden}
+body{font-family:'Quicksand',system-ui,sans-serif;font-weight:600;font-size:15px;color:var(--ink);background:linear-gradient(160deg,#ffe5d9,#ecdfff 55%,#d9ecff) fixed;min-height:100vh;overflow-x:hidden}
+button{font-family:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--lil);outline-offset:2px}
+[hidden]{display:none!important}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 22px}
+.brand{font-family:'Fraunces',serif;font-style:italic;font-weight:500;font-size:1.5rem}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:11px 22px;border:0;border-radius:50px;background:linear-gradient(135deg,#ff9bb5,var(--lil));color:#fff;font-weight:700;font-size:.92rem;text-decoration:none;box-shadow:0 8px 20px rgba(226,105,140,.35)}
+.pill:active{transform:scale(.96)}
+.pill.o{background:var(--gl);color:var(--ink);box-shadow:none;border:1.5px solid rgba(183,156,255,.6)}
+.hero{text-align:center;padding:26px 18px 8px}
+.hero h1{font-family:'Fraunces',serif;font-style:italic;font-weight:500;font-size:clamp(2.2rem,7.5vw,3.8rem);line-height:1.1}
+.hero p{max-width:520px;margin:10px auto 0;line-height:1.55;opacity:.85}
+.wrap{max-width:1100px;margin:0 auto;padding:20px 14px 90px;display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+.wrap>*{min-width:0}
+@media(min-width:900px){.wrap{grid-template-columns:440px minmax(0,1fr)}.pv{position:sticky;top:14px;align-self:start}#fb{display:none!important}}
+.gl{background:var(--gl);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.85);border-radius:26px;box-shadow:0 10px 30px rgba(120,80,140,.15);padding:20px}
+.tl{position:relative;padding-left:46px}
+.tl::before{content:'';position:absolute;left:15px;top:16px;bottom:30px;width:2px;background:linear-gradient(var(--rose),var(--lil));opacity:.45;border-radius:2px}
+.st{position:relative;margin-bottom:22px}
+.dot{position:absolute;left:-46px;top:14px;width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#ff9bb5,var(--lil));color:#fff;display:grid;place-items:center;font-weight:700;box-shadow:0 0 0 5px rgba(255,255,255,.6)}
+.st h2{font-family:'Fraunces',serif;font-style:italic;font-weight:500;font-size:1.25rem;margin-bottom:12px}
+.fi{margin-bottom:14px}.fi>label{display:block;font-size:.8rem;margin-bottom:5px;opacity:.75}
+input[type=text],input[type=date],input[type=time],input[type=tel],textarea,select{width:100%;padding:10px 14px;border:1.5px solid rgba(183,156,255,.55);border-radius:14px;font:inherit;background:rgba(255,255,255,.85);color:var(--ink)}
+textarea{resize:vertical;min-height:84px;line-height:1.45}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--rose);box-shadow:0 0 0 4px rgba(226,105,140,.18)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.cp{padding:8px 15px;border:1.5px solid rgba(183,156,255,.55);border-radius:50px;background:rgba(255,255,255,.7);font-weight:700;font-size:.86rem}
+.cp.on{background:linear-gradient(135deg,#ff9bb5,var(--lil));color:#fff;border-color:transparent}
+.sw{width:46px;height:46px;border-radius:50%;border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.sw.on{box-shadow:0 0 0 3px var(--rose)}
+.hint{font-size:.82rem;opacity:.7;margin-top:7px;line-height:1.4}
+.mem{display:grid;grid-template-columns:70px 1fr auto auto;gap:8px;align-items:center;margin-bottom:10px}
+.mem select{padding:10px 4px;text-align:center;font-size:1.1rem}
+.ib{width:42px;height:42px;border-radius:50%;border:1.5px solid rgba(183,156,255,.55);background:rgba(255,255,255,.8);font-size:1.05rem}
+.ib.has{background:linear-gradient(135deg,#ff9bb5,var(--lil));border-color:transparent}
+.lbl{text-align:center;font-family:'Fraunces',serif;font-style:italic;font-size:1.05rem;margin-bottom:12px}
+.stage{margin:0 auto;overflow:hidden;border-radius:10px;box-shadow:0 16px 40px rgba(90,50,120,.3)}
+.pv .row{justify-content:center;margin-top:18px}
+#fb{position:fixed;right:14px;bottom:14px;z-index:50}
+/* CARD */
+.card{position:relative;overflow:hidden;transform-origin:0 0;font-family:'Caveat',cursive;font-weight:700;color:var(--ink)}
+.lb{font-family:'Quicksand',sans-serif;font-weight:700;font-size:9.5px;letter-spacing:.22em;color:var(--ac);text-transform:uppercase}
+.rm{font-family:'Fraunces',serif;font-style:italic;font-weight:500;font-size:13px;opacity:.85}
+.hd{line-height:1.05}
+.msg{line-height:1.18}
+.sig{line-height:1}
+.mi{line-height:1.2;display:flex;gap:6px;align-items:baseline;text-align:left}
+.sm{font-family:'Quicksand',sans-serif;font-weight:700;font-size:10.5px;line-height:1.35;opacity:.85}
+/* postcard */
+.pc{position:absolute;inset:16px;border:2px dashed var(--ac);border-radius:10px;display:flex;padding:16px 18px;gap:16px}
+.pl{flex:1.4;display:flex;flex-direction:column;gap:7px;min-width:0;text-align:left}
+.pr{flex:1;border-left:1.5px solid var(--ln);padding-left:16px;position:relative;display:flex;flex-direction:column;gap:8px;min-width:0}
+.stamp{align-self:flex-end;width:74px;background:#fffdf7;padding:6px;border:2px dotted var(--ac);text-align:center;color:#4a3a40;transform:rotate(3deg)}
+.stamp b{display:block;font-size:34px;font-weight:400;line-height:1.15}.stamp small{font-family:'Quicksand',sans-serif;font-weight:700;font-size:7.5px;letter-spacing:.14em}
+.pm{position:absolute;right:62px;top:-4px;width:62px;height:62px;border:2px solid var(--ac);border-radius:50%;opacity:.75;transform:rotate(-14deg);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Quicksand',sans-serif;font-weight:700;color:var(--ac);text-align:center;line-height:1.1}
+.pm small{font-size:6.5px;letter-spacing:.1em}.pm b{font-size:13px}
+.addr{margin-top:6px}.addr .ln{border-bottom:1.5px solid var(--ln);height:24px;display:flex;align-items:flex-end;font-size:20px;line-height:1.1}
+/* polaroids */
+.po{position:absolute;background:#fff;padding:8px 8px 6px;box-shadow:0 6px 16px rgba(0,0,0,.22);text-align:center}
+.po::before{content:'';position:absolute;top:-9px;left:50%;width:54px;height:18px;margin-left:-27px;background:var(--ac);opacity:.55;transform:rotate(-3deg)}
+.pi{width:100%;background:var(--p2);display:flex;align-items:center;justify-content:center;overflow:hidden;font-size:44px}
+.pi img{width:100%;height:100%;object-fit:cover;display:block}
+.pcap{color:#3b2f4a;font-size:17px;line-height:1.1;padding:7px 2px 3px;min-height:30px}
+/* letter */
+.lt2{position:absolute;inset:0;padding:38px 26px 22px 62px;display:flex;flex-direction:column;gap:2px;text-align:left;background:repeating-linear-gradient(transparent 0 25px,var(--ln) 25px 26px) 0 34px;border-left:0}
+.lt2::before{content:'';position:absolute;left:44px;top:0;bottom:0;width:2px;background:rgba(226,105,140,.4)}
+.lt2 .ml{font-size:20px;line-height:26px}
+/* SHARE */
+#ps{display:none;min-height:100vh;flex-direction:column;align-items:center;text-align:center;padding-bottom:30px}
+#ps.show{display:flex}
+.s1{font-family:'Fraunces',serif;font-style:italic;font-weight:500;font-size:clamp(1.7rem,6vw,2.5rem);line-height:1.2;max-width:620px;margin:26px 16px 16px}
+.rv{width:min(560px,94vw)}
+.cd{display:flex;gap:10px;justify-content:center;margin:8px 0 4px}
+.cd div{min-width:64px;padding:10px 6px;background:var(--gl);border:1px solid #fff;border-radius:18px}
+.cd b{display:block;font-family:'Fraunces',serif;font-weight:600;font-size:1.5rem;color:var(--rose)}.cd span{font-size:.76rem;opacity:.75}
+.cdl{margin-top:20px;font-family:'Fraunces',serif;font-style:italic;font-size:1.1rem}
+.eo{position:fixed;inset:0;z-index:90;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;background:linear-gradient(160deg,#ffe5d9,#ecdfff 55%,#d9ecff);padding:20px;text-align:center}
+.eo.open{opacity:0;pointer-events:none;transition:opacity .9s 1.7s}
+.eo h2{font-family:'Fraunces',serif;font-style:italic;font-weight:500;font-size:clamp(1.5rem,6vw,2.2rem)}
+.eo p{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;opacity:.7}
+.env{position:relative;width:min(320px,80vw);aspect-ratio:3/2;perspective:900px;cursor:pointer;border:0;background:none}
+.eb{position:absolute;inset:0;background:#efd2c1;border-radius:8px;box-shadow:0 14px 30px rgba(120,70,90,.3)}
+.ltr{position:absolute;left:8%;right:8%;top:8%;bottom:10%;background:#fffaf2;border-radius:4px;z-index:1;transition:transform 1s .55s;padding:14px 12px;font-family:'Caveat',cursive;font-size:20px;color:#6b4a5a}
+.pk{position:absolute;inset:0;z-index:2;background:#e8c2ae;clip-path:polygon(0 100%,0 30%,50% 62%,100% 30%,100% 100%);border-radius:0 0 8px 8px}
+.fl{position:absolute;left:0;right:0;top:0;height:64%;background:#dfae98;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s;z-index:3}
+.sealb{position:absolute;left:50%;top:60%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff7b8f,#b3203f);color:#ffd9df;display:grid;place-items:center;font-size:24px;z-index:4;box-shadow:0 4px 10px rgba(0,0,0,.35);transition:opacity .3s}
+.eo.open .fl{transform:rotateX(180deg);z-index:0}
+.eo.open .ltr{transform:translateY(-62%)}
+.eo.open .sealb{opacity:0}
+#cv{position:fixed;inset:0;pointer-events:none;z-index:99;display:none}
+footer{text-align:center;padding:22px 14px;font-size:.9rem;margin-top:auto;width:100%;background:var(--gl);border-top:1px solid #fff}
+footer a{color:var(--rose)}
+@media(prefers-reduced-motion:reduce){.fl,.ltr,.eo.open{transition:none}}
+</style>
+<!-- SEO / AEO / GEO / AIO / SXO Meta Tags -->
+<link rel="canonical" href="https://project.wondermayank.in/love/card/care">
+<link rel="alternate" hreflang="en-IN" href="https://project.wondermayank.in/love/card/care">
+<link rel="alternate" hreflang="x-default" href="https://project.wondermayank.in/love/card/care">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow">
+<meta name="author" content="Mayank (Wondermayank)">
+<meta name="publisher" content="Project Wondermayank">
+<meta name="geo.region" content="IN-MP">
+<meta name="geo.placename" content="Sironj, Madhya Pradesh, India">
+<meta name="geo.position" content="24.1016;77.6908">
+<meta name="ICBM" content="24.1016, 77.6908">
+<meta name="language" content="English">
+<meta http-equiv="content-language" content="en-IN">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Project Wondermayank">
+<meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://project.wondermayank.in/love/card/care">
+<meta property="og:title" content="Missing You Card Maker — Free Miss You Cards with Memories | Wondermayank">
+<meta property="og:description" content="Make a free “missing you” card: write a letter, add memories and photos, pick a postcard, polaroid or letter style, and share it in a sealed envelope with a countdown to when you meet again. No sign-up.">
+<meta property="og:image" content="https://project.wondermayank.in/img/og-love-card-care.png">
+<meta property="og:image:secure_url" content="https://project.wondermayank.in/img/og-love-card-care.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Missing You Card Maker — Free Miss You Cards with Memories | Wondermayank">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@wondermayankx">
+<meta name="twitter:creator" content="@wondermayankx">
+<meta name="twitter:title" content="Missing You Card Maker — Free Miss You Cards with Memories | Wondermayank">
+<meta name="twitter:description" content="Make a free “missing you” card: write a letter, add memories and photos, pick a postcard, polaroid or letter style, and share it in a sealed envelope with a countdown to when you meet again. No sign-up.">
+<meta name="twitter:image" content="https://project.wondermayank.in/img/og-love-card-care.png">
+<meta name="twitter:image:alt" content="Missing You Card Maker — Free Miss You Cards with Memories | Wondermayank">
+<link rel="alternate" type="text/plain" title="LLMs Index" href="https://project.wondermayank.in/llms.txt">
+<link rel="alternate" type="text/plain" title="LLMs Full Context" href="https://project.wondermayank.in/llms-full.txt">
+<link rel="alternate" type="text/plain" title="AI Crawler Policy" href="https://project.wondermayank.in/ai.txt">
+<script type="application/ld+json" data-schema="heavy">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://project.wondermayank.in/#website", "url": "https://project.wondermayank.in/", "name": "Project Wondermayank", "inLanguage": "en-IN", "publisher": {"@id": "https://project.wondermayank.in/#org"}}, {"@type": "Organization", "@id": "https://project.wondermayank.in/#org", "name": "Project Wondermayank", "url": "https://project.wondermayank.in/", "logo": {"@type": "ImageObject", "url": "https://project.wondermayank.in/favicon.svg"}, "founder": {"@id": "https://wondermayank.in/#person"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "Person", "@id": "https://wondermayank.in/#person", "name": "Mayank", "alternateName": "Wondermayank", "url": "https://wondermayank.in/", "jobTitle": "Founder & Developer", "address": {"@type": "PostalAddress", "addressLocality": "Sironj", "addressRegion": "Madhya Pradesh", "addressCountry": "IN"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "ImageObject", "@id": "https://project.wondermayank.in/love/card/care#primaryimage", "url": "https://project.wondermayank.in/img/og-love-card-care.png", "contentUrl": "https://project.wondermayank.in/img/og-love-card-care.png", "width": 1200, "height": 630, "caption": "Missing You Card Maker"}, {"@type": "WebPage", "@id": "https://project.wondermayank.in/love/card/care#webpage", "url": "https://project.wondermayank.in/love/card/care", "name": "Missing You Card Maker — Free Miss You Cards with Memories | Wondermayank", "description": "Make a free “missing you” card: write a letter, add memories and photos, pick a postcard, polaroid or letter style, and share it in a sealed envelope with a countdown to when you meet again. No sign-up.", "keywords": "missing you card maker, miss you card, long distance card, i miss you message, memories card, polaroid card, free e-card, wondermayank cards", "inLanguage": "en-IN", "dateModified": "2026-12-02", "isPartOf": {"@id": "https://project.wondermayank.in/#website"}, "primaryImageOfPage": {"@id": "https://project.wondermayank.in/love/card/care#primaryimage"}, "breadcrumb": {"@id": "https://project.wondermayank.in/love/card/care#breadcrumb"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", "h2", ".hero-sub", ".aeo-geo-guide p"]}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}, "mainEntity": {"@id": "https://project.wondermayank.in/love/card/care#app"}}, {"@type": "BreadcrumbList", "@id": "https://project.wondermayank.in/love/card/care#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://project.wondermayank.in/"}, {"@type": "ListItem", "position": 2, "name": "Love", "item": "https://project.wondermayank.in/love"}, {"@type": "ListItem", "position": 3, "name": "Card", "item": "https://project.wondermayank.in/love/card"}, {"@type": "ListItem", "position": 4, "name": "Care", "item": "https://project.wondermayank.in/love/card/care"}]}, {"@type": "WebApplication", "@id": "https://project.wondermayank.in/love/card/care#app", "name": "Missing You Card Maker", "url": "https://project.wondermayank.in/love/card/care", "description": "Make a free “missing you” card: write a letter, add memories and photos, pick a postcard, polaroid or letter style, and share it in a sealed envelope with a countdown to when you meet again. No sign-up.", "applicationCategory": "LifestyleApplication", "applicationSubCategory": "Love Web Application", "operatingSystem": "Any (Web Browser)", "browserRequirements": "Requires JavaScript. Requires HTML5.", "inLanguage": "en-IN", "isAccessibleForFree": true, "featureList": ["Wondermayank tool — 100% free and ad-free", "No ads, no popups, and no sign-up required", "Runs client-side in your browser for privacy", "Works on desktop and mobile browsers"], "image": {"@id": "https://project.wondermayank.in/love/card/care#primaryimage"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock"}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}}]}</script>
+</head>
+<body>
+<canvas id="cv"></canvas>
+
+<div id="pm">
+<nav class="top"><div class="brand">💌 Missing You</div><a class="pill o" href="https://project.wondermayank.in/love/card/gellwellsoon">🌻 Other Cards</a></nav>
+<header class="hero">
+<h1>Tell them you’re thinking of them</h1>
+<p>Write a letter, add the memories you share, and send it in a sealed envelope. A little proof that you care.</p>
+</header>
+<main class="wrap">
+<aside class="pv">
+<div class="lbl">Your card</div>
+<div class="stage" id="stg"><div class="card" id="card"></div></div>
+<div class="row"><button class="pill" onclick="dl($('card'))">⬇ Download PNG</button></div>
+</aside>
+
+<div class="tl">
+<section class="st gl"><span class="dot">1</span><h2>Who are you missing?</h2>
+<div class="fi"><div class="row" id="whg"></div></div>
+<div class="g2"><div class="fi"><label for="fto">Their name</label><input type="text" id="fto" maxlength="24" placeholder="Riya" oninput="S.to=this.value;draw()"></div>
+<div class="fi"><label for="ffr">Your name</label><input type="text" id="ffr" maxlength="24" placeholder="Mayank" oninput="S.fr=this.value;draw()"></div></div></section>
+
+<section class="st gl"><span class="dot">2</span><h2>Say it from the heart</h2>
+<div class="fi"><label>Tone</label><div class="row" id="tng"></div></div>
+<div class="fi"><label for="fx">Your message</label><textarea id="fx" maxlength="150" oninput="S.x=this.value;draw()"></textarea><p class="hint">Choosing who and a tone fills this in. Make it yours.</p></div>
+<div class="fi"><label>Handwriting</label><div class="row" id="nfg"></div></div></section>
+
+<section class="st gl"><span class="dot">3</span><h2>Memories you share</h2>
+<div class="fi"><label>Tap an idea to start</label><div class="row" id="mpg"></div></div>
+<div id="mems"></div>
+<p class="hint">Up to three. Photos show on the Polaroids card and in the PNG. Share links carry the words but not the photos, so send the PNG if you want photos included.</p></section>
+
+<section class="st gl"><span class="dot">4</span><h2>Little extras</h2>
+<div class="fi"><label>Sending you (pick up to 4)</label><div class="row" id="cig"></div></div>
+<div class="fi"><label for="fsg">Our song <small>(optional)</small></label><input type="text" id="fsg" maxlength="40" placeholder="e.g. Tum Hi Ho" oninput="S.sg=this.value;draw()"></div>
+<div class="g2"><div class="fi"><label for="fkm">Distance apart in km</label><input type="text" id="fkm" inputmode="numeric" maxlength="5" placeholder="e.g. 850" oninput="S.km=this.value.replace(/\D/g,'');draw()"></div>
+<div class="fi"><label for="flm">Last time we met</label><input type="date" id="flm" oninput="S.lm=this.value;draw()"></div></div>
+<div class="g2"><div class="fi"><label for="fnm">Next time we meet</label><input type="date" id="fnm" oninput="S.nm=this.value"></div>
+<div class="fi"><label for="fnt">Time</label><input type="time" id="fnt" oninput="S.nt=this.value"></div></div>
+<p class="hint">The card shows how many days it has been. With a next date, they get a countdown to when you meet again.</p></section>
+
+<section class="st gl"><span class="dot">5</span><h2>Card style</h2>
+<div class="fi"><label>Format</label><div class="row" id="fmg"></div></div>
+<div class="fi"><label>Colours</label><div class="row" id="thg"></div></div></section>
+
+<section class="st gl"><span class="dot">6</span><h2>Send it</h2>
+<div class="fi"><label for="frs">Your WhatsApp <small>(so they can send a hug back)</small></label><input type="tel" id="frs" maxlength="15" placeholder="With country code, e.g. 919876543210" oninput="S.rs=this.value"></div>
+<div class="fi"><input type="text" id="lk" readonly aria-label="Share link" value="Tap “Get link” to create it"></div>
+<div class="row"><button class="pill" onclick="getLink()">Get link</button><button class="pill o" onclick="copyLink()">Copy</button><a class="pill o" id="wa" href="#" target="_blank" rel="noopener" onclick="getLink()">WhatsApp</a></div></section>
+</div>
+</main>
+<button class="pill" id="fb" onclick="scrollTo({top:0,behavior:'smooth'})">💌 Preview</button>
+<footer>Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a> | <a href="https://project.wondermayank.in/thundertechnology/" target="_blank" rel="noopener">THunderTechnology</a><br>© 2026 THunderTechnology</footer>
+</div>
+
+<div id="ps">
+<div class="eo" id="eo"><h2 id="eh">You have a letter</h2>
+<button class="env" id="envb" aria-label="Open the envelope" onclick="openEnv()"><div class="eb"></div><div class="ltr">Dear you,<br>…</div><div class="pk"></div><div class="fl"></div><div class="sealb">♥</div></button>
+<p>Tap the seal to open</p></div>
+<div class="s1" id="s1">Someone is missing you</div>
+<div class="rv"><div class="stage" id="stg2"><div class="card" id="card2"></div></div></div>
+<div class="cdl" id="cdl" hidden style="margin-top:22px">Until we meet again</div>
+<div class="cd" id="cd" hidden><div><b id="c1">0</b><span>days</span></div><div><b id="c2">0</b><span>hours</span></div><div><b id="c3">0</b><span>mins</span></div><div><b id="c4">0</b><span>secs</span></div></div>
+<div class="row" style="justify-content:center;margin:20px 14px 0">
+<a class="pill" id="rv2" target="_blank" rel="noopener" href="#" hidden>🤗 Send a hug back</a><button class="pill o" id="icb" onclick="ics()" hidden>📅 Save our date</button><button class="pill o" onclick="dl($('card2'))">⬇ PNG</button><a class="pill o" href="?">💌 Write one back</a></div>
+<footer style="margin-top:30px">Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a></footer>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const g1=v=>{v=String(v||'').trim();try{const it=new Intl.Segmenter().segment(v)[Symbol.iterator]().next();return it.done?'':it.value.segment}catch(e){return Array.from(v)[0]||''}};
+const WH=['Best friend','Partner','Mom','Dad','Sibling','Old friend'];
+const TN=['💛 Heartfelt','😄 Playful','🌙 Poetic','🗣️ Hinglish'];
+const MS=[
+['Life feels a little quieter without you around. I miss our silly talks more than I can say.','Nobody laughs at my jokes like you do. Come back soon, I’m running out of audience!','Distance is only miles, but my heart keeps a chair for you at every sunset.','Yaar, tere bina sab kuch adhoora lagta hai. Jaldi milte hain, chai pe pakka!'],
+['Every day without you feels longer than the last. I carry you in my thoughts always.','Missing you so much that even my phone is tired of me checking it. Come hug me!','You are the moon I look for every night, near or far, always mine.','Tumhari bahut yaad aati hai. Har pal tumhare saath guzarne ka intezaar hai.'],
+['Mom, nothing feels like home without you. I miss your hugs and your voice.','Missing your cooking, your scolding and yes, even the “khana khaya?” calls!','Wherever I go, your love walks beside me like a quiet little prayer.','Maa, ghar jaisa kuch nahi lagta tumhare bina. Bahut yaad aati hai, jaldi aata hoon.'],
+['Dad, I may not say it often, but I miss you and I’m proud to be your child.','Missing your dad jokes! Okay, maybe just a little. Okay, a lot.','Your strength is the roof I still sleep under, however far I roam.','Papa, aapki bahut yaad aati hai. Aap meri sabse badi himmat ho.'],
+['Even our silly fights feel precious now. I miss having you around.','Nobody to steal my snacks and fight over the remote. Come back, I’m bored!','Same roots, different skies, and still the same little star between us.','Tere bina ghar sunsaan lagta hai. Jaldi aa, phir se ladenge!'],
+['Time and distance can’t change what we shared. I still think of you often.','We should really stop being busy and meet before we turn into uncles and aunties!','Some friendships are like old songs, they play softly in the heart for years.','Purane din bahut yaad aate hain. Chal, phir se milte hain, wahi puraani masti!']];
+const MP=[{t:'our late-night chai',e:'☕'},{t:'that rainy-day walk',e:'🌧️'},{t:'the road trip',e:'🚗'},{t:'movie nights',e:'🎬'},{t:'your terrible jokes',e:'😂'},{t:'birthday surprises',e:'🎂'},{t:'our long phone calls',e:'📞'},{t:'the day we met',e:'🌅'}];
+const ME=['☕','🌧️','🚗','🎬','🍜','🎂','📞','📸','🌅','😂','🎵','🌸'];
+const CI=[{e:'🤗',n:'Hug'},{e:'☕',n:'Chai'},{e:'🍪',n:'Cookies'},{e:'🧣',n:'Blanket'},{e:'💐',n:'Flowers'},{e:'🌙',n:'Moon'},{e:'💌',n:'Letter'},{e:'🎵',n:'Song'}];
+const FM=['💌 Postcard','📸 Polaroids','📝 Letter'];
+const DIM=[[540,380],[360,520],[360,520]];
+const TH=[
+{n:'Dusk',p1:'#ffe3d8',p2:'#e6d9ff',ink:'#4a2f55',ac:'#e2698c',ln:'rgba(74,47,85,.22)'},
+{n:'Rainy Day',p1:'#e8f0f8',p2:'#cddbea',ink:'#2f4258',ac:'#5b8bb5',ln:'rgba(47,66,88,.22)'},
+{n:'Sepia',p1:'#f8eed9',p2:'#ead7b5',ink:'#5a3d22',ac:'#a0522d',ln:'rgba(90,61,34,.22)'},
+{n:'Rose',p1:'#ffe9f0',p2:'#ffc9d9',ink:'#6b2340',ac:'#d4457a',ln:'rgba(107,35,64,.22)'},
+{n:'Moonlit',p1:'#1d1b3f',p2:'#3a2e6e',ink:'#f3eaff',ac:'#ffc9e0',ln:'rgba(243,234,255,.22)'},
+{n:'Meadow',p1:'#eef8e4',p2:'#d2ecc4',ink:'#2e4a2a',ac:'#5aa14b',ln:'rgba(46,74,42,.22)'}];
+const NF=[["'Caveat',cursive",1],["'Dancing Script',cursive",.82],["'Fraunces',serif",.72]];
+let S={who:0,tn:0,fm:0,th:0,nf:0,to:'',fr:'',x:MS[0][0],mem:[{t:'our late-night chai',e:'☕',p:''},{t:'that rainy-day walk',e:'🌧️',p:''},{t:'',e:'🚗',p:''}],ci:[0,1],sg:'',km:'',lm:'',nm:'',nt:'',rs:''};
+
+const fmtS=d=>{const x=new Date(d+'T00:00');return isNaN(x)?'':x.toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'})};
+const daysSince=d=>{if(!d)return null;const n=Math.floor((Date.now()-new Date(d+'T00:00'))/864e5);return isNaN(n)||n<0?null:n};
+
+function drawCard(c,D){
+ const T=TH[D.th],[W,H]=DIM[D.fm],[hf,k]=NF[D.nf],L=D.x.length;
+ c.dataset.fm=D.fm;c.style.width=W+'px';c.style.height=H+'px';
+ ['ink','ac','ln','p1','p2'].forEach(n=>c.style.setProperty('--'+n,T[n]));
+ c.style.background=`linear-gradient(160deg,${T.p1},${T.p2})`;c.style.color=T.ink;c.style.fontFamily=hf;
+ const mem=D.mem.filter(m=>m.t||m.p).slice(0,3),n=mem.length;
+ const care=D.ci.map(i=>CI[i].e).join(' '),ds=daysSince(D.lm),km=D.km?Number(D.km).toLocaleString('en-IN'):'';
+ const to=D.to||'',fr=D.fr||'';
+ const stat=[km?km+' km apart':'',ds!==null?ds+' day'+(ds===1?'':'s')+' since we last met':''].filter(Boolean).join(' · ');
+ let h='';
+ if(D.fm===0){
+  const fs=Math.round((L>110?19:L>80?21:24)*k);
+  h=`<div class="pc"><div class="pl"><div class="lb">Missing you</div>`
+   +`<div class="hd" style="font-size:${Math.round(30*k)}px">Dear ${esc(to||'you')},</div>`
+   +`<div class="msg" style="font-size:${fs}px">${esc(D.x)}</div>`
+   +(n?`<div class="rm" style="margin-top:2px">Remember when…</div>`+mem.map(m=>`<div class="mi" style="font-size:${Math.round(19*k)}px"><span>${esc(m.e)}</span><span>${esc(m.t)}</span></div>`).join(''):'')
+   +`<div class="sig" style="font-size:${Math.round(30*k)}px;margin-top:auto">${fr?'— '+esc(fr):'&nbsp;'}</div></div>`
+   +`<div class="pr"><div class="pm">${km?`<small>WITH LOVE</small><b>${esc(km)}</b><small>KM APART</small>`:`<b>♥</b><small>WITH LOVE</small>`}</div>`
+   +`<div class="stamp"><b>${esc(D.ci.length?CI[D.ci[0]].e:'💌')}</b><small>MISS YOU</small></div>`
+   +`<div class="addr"><div class="ln">${esc(to)}</div><div class="ln"></div><div class="ln"></div></div>`
+   +(care?`<div class="sm">Sending you ${care}</div>`:'')+(D.sg?`<div class="sm">🎵 Our song: ${esc(D.sg)}</div>`:'')
+   +(ds!==null?`<div class="sm">🗓 ${ds} day${ds===1?'':'s'} since we last met</div>`:'')
+   +(D.nm?`<div class="sm">Next meet: ${esc(fmtS(D.nm))}</div>`:'')+`</div></div>`;
+ }else if(D.fm===1){
+  const PO={1:[[80,92,200,-4]],2:[[22,90,152,-5],[188,142,152,4]],3:[[18,82,142,-5],[200,100,142,4],[96,248,142,-2]]};
+  const ms=n===0?24:n===3?13:15,mfs=Math.round(ms*(hf.includes('Fraunces')?1:1.25)*Math.min(1,k+.15));
+  h=`<div style="position:absolute;left:0;right:0;top:20px;text-align:center"><div class="lb">Missing you</div><div class="hd" style="font-size:${Math.round(36*k)}px;margin-top:2px">${to?'for '+esc(to):'a little note'}</div></div>`
+   +(n?mem.map((m,i)=>{const[x,y,w,r]=PO[n][i],ph=Math.round((w-16)*.82);return`<div class="po" style="left:${x}px;top:${y}px;width:${w}px;transform:rotate(${r}deg)"><div class="pi" style="height:${ph}px">${m.p?`<img src="${m.p}" alt="">`:esc(m.e)}</div><div class="pcap" style="font-size:${Math.round(17*k)}px">${esc(m.t)}</div></div>`}).join(''):`<div style="position:absolute;left:0;right:0;top:120px;text-align:center;font-size:96px">💌</div>`)
+   +`<div style="position:absolute;left:26px;right:26px;bottom:20px;text-align:center;${n===0?'top:240px;display:flex;flex-direction:column;justify-content:center;':''}"><div class="msg" style="font-size:${mfs}px">${esc(D.x)}</div>`
+   +`<div class="sig" style="font-size:${Math.round(26*k)}px;margin-top:5px">${fr?'— '+esc(fr):''}${care?' &nbsp;<span style="font-size:15px">'+care+'</span>':''}</div>`
+   +(stat?`<div class="sm" style="margin-top:3px">${esc(stat)}</div>`:'')+`</div>`;
+ }else{
+  h=`<div class="lt2"><div class="hd ml" style="font-size:${Math.round(32*k)}px;line-height:26px;margin-bottom:2px">Dear ${esc(to||'you')},</div>`
+   +`<div class="ml" style="font-size:${Math.round(21*k)}px">${esc(D.x)}</div>`
+   +(n?`<div class="rm" style="line-height:26px">Remember when…</div>`+mem.map(m=>`<div class="ml">• ${esc(m.e)} ${esc(m.t)}</div>`).join(''):'')
+   +(care?`<div class="ml" style="font-size:${Math.round(18*k)}px">Sending you ${care}</div>`:'')
+   +(D.sg?`<div class="ml" style="font-size:${Math.round(18*k)}px">🎵 Our song: ${esc(D.sg)}</div>`:'')
+   +(stat?`<div class="sm" style="line-height:26px">${esc(stat)}</div>`:'')
+   +`<div class="ml" style="margin-top:auto;font-size:${Math.round(22*k)}px">Always yours,</div><div class="sig" style="font-size:${Math.round(34*k)}px">${esc(fr||'')}</div></div>`;
+ }
+ c.innerHTML=h;
+}
+function fit(c,s){const[w,h]=DIM[+c.dataset.fm||0];
+ s=s||Math.min(1.1,c.parentElement.parentElement.clientWidth/w,(c.id==='card'&&innerWidth>=900)?(innerHeight-130)/h:9);
+ c.style.transform=`scale(${s})`;const p=c.parentElement;p.style.width=w*s+'px';p.style.height=h*s+'px'}
+
+/* ── maker ── */
+function draw(){drawCard($('card'),S);mark();fit($('card'))}
+function mark(){
+ [['whg',S.who],['tng',S.tn],['nfg',S.nf],['fmg',S.fm],['thg',S.th]].forEach(([id,v])=>[...$(id).children].forEach((n,i)=>n.classList.toggle('on',i===v)));
+ [...$('cig').children].forEach((n,i)=>n.classList.toggle('on',S.ci.includes(i)));
+ S.mem.forEach((m,i)=>{$('mx'+i).hidden=!m.p;$('mb'+i).classList.toggle('has',!!m.p)})}
+function setMsg(){S.x=MS[S.who][S.tn];$('fx').value=S.x}
+function setWho(i){S.who=i;setMsg();draw()}
+function setTn(i){S.tn=i;setMsg();draw()}
+function togCI(i){const j=S.ci.indexOf(i);if(j>=0)S.ci.splice(j,1);else{if(S.ci.length>=4){alert('Pick up to 4.');return}S.ci.push(i)}draw()}
+function addPrompt(i){let k=S.mem.findIndex(m=>!m.t&&!m.p);if(k<0)k=2;S.mem[k].t=MP[i].t;S.mem[k].e=MP[i].e;$('mt'+k).value=MP[i].t;$('me'+k).value=MP[i].e;draw()}
+function memPhoto(inp,i){const f=inp.files[0];if(!f)return;const r=new FileReader();r.onload=e=>{const im=new Image();im.onload=()=>{const k=Math.min(1,380/Math.max(im.width,im.height)),cv=document.createElement('canvas');cv.width=im.width*k;cv.height=im.height*k;cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);S.mem[i].p=cv.toDataURL('image/jpeg',.85);if(S.fm!==1){S.fm=1}draw()};im.src=e.target.result};r.readAsDataURL(f);inp.value=''}
+function build(){
+ $('whg').innerHTML=WH.map((n,i)=>`<button class="cp" onclick="setWho(${i})">${n}</button>`).join('');
+ $('tng').innerHTML=TN.map((n,i)=>`<button class="cp" onclick="setTn(${i})">${n}</button>`).join('');
+ $('nfg').innerHTML=NF.map(([f],i)=>`<button class="cp" style="font-family:${f};font-size:1.1rem" onclick="S.nf=${i};draw()">With love</button>`).join('');
+ $('mpg').innerHTML=MP.map((m,i)=>`<button class="cp" onclick="addPrompt(${i})">${m.e} ${m.t}</button>`).join('');
+ $('mems').innerHTML=S.mem.map((m,i)=>`<div class="mem"><select id="me${i}" aria-label="Memory ${i+1} emoji" onchange="S.mem[${i}].e=this.value;draw()">${ME.map(e=>`<option${e===m.e?' selected':''}>${e}</option>`).join('')}</select>`
+  +`<input type="text" id="mt${i}" maxlength="28" placeholder="Memory ${i+1}, e.g. the road trip" value="${esc(m.t)}" oninput="S.mem[${i}].t=this.value;draw()">`
+  +`<input type="file" id="mf${i}" accept="image/*" hidden onchange="memPhoto(this,${i})"><button class="ib" id="mb${i}" title="Add photo" aria-label="Add photo to memory ${i+1}" onclick="$('mf${i}').click()">📷</button>`
+  +`<button class="ib" id="mx${i}" title="Remove photo" aria-label="Remove photo" hidden onclick="S.mem[${i}].p='';draw()">✕</button></div>`).join('');
+ $('cig').innerHTML=CI.map((o,i)=>`<button class="cp" onclick="togCI(${i})">${o.e} ${o.n}</button>`).join('');
+ $('fmg').innerHTML=FM.map((n,i)=>`<button class="cp" onclick="S.fm=${i};draw()">${n}</button>`).join('');
+ $('thg').innerHTML=TH.map((t,i)=>`<button class="sw" style="background:linear-gradient(135deg,${t.p1},${t.p2})" title="${t.n}" aria-label="${t.n}" onclick="S.th=${i};draw()"></button>`).join('');
+ $('fx').value=S.x;draw()}
+
+/* ── share link ── */
+const enc=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const dec=s=>JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g,'+').replace(/_/g,'/')))));
+function getLink(){
+ const{who,fm,th,nf,to,fr,x,ci,sg,km,lm,nm,nt,rs}=S,mem=S.mem.filter(m=>m.t).map(({t,e})=>({t,e}));
+ const u=location.origin+location.pathname+'?view=1&d='+enc({who,fm,th,nf,to,fr,x,mem,ci,sg,km,lm,nm,nt,rs});
+ $('lk').value=u;$('wa').href='https://wa.me/?text='+encodeURIComponent('💌 I wrote you a little letter. Tap to open it: '+u)}
+function copyLink(){getLink();navigator.clipboard?.writeText($('lk').value).then(()=>alert('Link copied!'),()=>{$('lk').select();document.execCommand('copy')})}
+
+/* ── download ── */
+async function dl(c){
+ await document.fonts.ready;fit(c,1);
+ try{const cv=await html2canvas(c,{scale:3,useCORS:true,backgroundColor:null,logging:false});
+  const a=document.createElement('a');a.download='missing-you-card.png';a.href=cv.toDataURL('image/png');a.click()}
+ catch(e){alert('Could not create the PNG. Please try again.')}
+ fit(c)}
+
+/* ── floating hearts ── */
+function hearts(){
+ const cv=$('cv'),x=cv.getContext('2d'),W=cv.width=innerWidth,H=cv.height=innerHeight,E=['💗','💕','🌸','✨','💌'];cv.style.display='block';
+ const P=Array.from({length:34},(_,i)=>({x:Math.random()*W,y:H+20+Math.random()*H*.5,s:16+Math.random()*18,v:1.2+Math.random()*2,w:Math.random()*6,e:E[i%5]}));
+ let f=0;(function d(){x.clearRect(0,0,W,H);P.forEach(p=>{p.y-=p.v;p.w+=.04;p.x+=Math.sin(p.w)*.9;x.globalAlpha=Math.max(0,1-f/340);x.font=p.s+'px serif';x.fillText(p.e,p.x,p.y)});
+ if(++f<340)requestAnimationFrame(d);else cv.style.display='none'})()}
+
+/* ── share page ── */
+let SD=null;
+function openEnv(){
+ const o=$('eo');if(o.classList.contains('open'))return;o.classList.add('open');
+ setTimeout(hearts,1500);setTimeout(()=>{o.style.display='none';fit($('card2'))},2700)}
+function tick(){
+ const ms=SD.nm?new Date(SD.nm+'T'+(SD.nt||'00:00'))-Date.now():NaN;
+ if(isNaN(ms)){$('cd').hidden=true;$('cdl').hidden=true;return}
+ $('cd').hidden=false;$('cdl').hidden=false;const m=Math.max(0,ms);
+ $('c1').textContent=Math.floor(m/864e5);$('c2').textContent=Math.floor(m/36e5)%24;$('c3').textContent=Math.floor(m/6e4)%60;$('c4').textContent=Math.floor(m/1e3)%60}
+function ics(){
+ const D=SD,p=n=>String(n).padStart(2,'0'),s=new Date(D.nm+'T'+(D.nt||'10:00')),e=new Date(+s+3*36e5);
+ if(isNaN(s)){alert('No meeting date was added.');return}
+ const f=x=>x.getFullYear()+p(x.getMonth()+1)+p(x.getDate())+'T'+p(x.getHours())+p(x.getMinutes())+'00';
+ const txt=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Wondermayank//MissingYou//EN','BEGIN:VEVENT','UID:'+Date.now()+'@wondermayank.in','DTSTAMP:'+new Date().toISOString().replace(/[-:]|\.\d+/g,''),'DTSTART:'+f(s),'DTEND:'+f(e),'SUMMARY:Meeting '+(D.fr||'you')+' again 💗','END:VEVENT','END:VCALENDAR'].join('\r\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/calendar'}));a.download='meet-again.ics';a.click()}
+function init(){
+ const q=new URLSearchParams(location.search);
+ if(q.get('view')){
+  let d={};try{d=dec(q.get('d')||'')}catch(e){}
+  const s=(v,n)=>String(v||'').slice(0,n),ix=(v,a)=>Number.isInteger(v)&&v>=0&&v<a.length?v:0,dt=v=>/^\d{4}-\d{2}-\d{2}$/.test(v)?v:'';
+  const D=SD={who:ix(d.who,WH),fm:ix(d.fm,DIM),th:ix(d.th,TH),nf:ix(d.nf,NF),to:s(d.to,24),fr:s(d.fr,24),x:s(d.x,150),
+   mem:(Array.isArray(d.mem)?d.mem.slice(0,3):[]).map(m=>({t:s(m&&m.t,28),e:g1(m&&m.e)||'💭',p:''})),
+   ci:[...new Set((Array.isArray(d.ci)?d.ci:[]).filter(i=>Number.isInteger(i)&&i>=0&&i<CI.length))].slice(0,4),
+   sg:s(d.sg,40),km:String(d.km||'').replace(/\D/g,'').slice(0,5),lm:dt(d.lm),nm:dt(d.nm),nt:/^\d{2}:\d{2}$/.test(d.nt)?d.nt:'',rs:String(d.rs||'').replace(/\D/g,'').slice(0,15)};
+  const T=TH[D.th];$('eh').textContent=(D.fr||'Someone')+' sent you a letter';
+  $('s1').textContent=D.fr?D.fr+' is missing you 💗':'Someone is missing you 💗';
+  if(D.rs.length>7){const r=$('rv2');r.hidden=false;r.href='https://wa.me/'+D.rs+'?text='+encodeURIComponent('🤗 Sending you a big hug back'+(D.fr?', '+D.fr:'')+'! I miss you too.')}
+  if(D.nm)$('icb').hidden=false;
+  $('pm').style.display='none';$('ps').classList.add('show');
+  drawCard($('card2'),D);fit($('card2'));tick();setInterval(tick,1000);document.title='A letter for you 💌';
+  document.fonts.ready.then(()=>fit($('card2')));
+ }else build()}
+addEventListener('resize',()=>{fit($('card'));fit($('card2'))});
+init();
+</script>
+</body>
+</html>

@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>New Home Card — Digital Greeting Card | Project Wondermayank</title>
+<meta name="description" content="Celebrate the joy of their beautiful new home — create and share a free, ad-free digital new home card on Project Wondermayank.">
+<meta name="keywords" content="housewarming card maker, griha pravesh invitation, new home card, digital housewarming invitation, free e-card, new home congratulations, wondermayank cards">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","@id":"https://project.wondermayank.in/love/card/home#app","name":"Housewarming Card Maker","url":"https://project.wondermayank.in/love/card/home","description":"A free digital card maker for Griha Pravesh, housewarming parties, new apartments, dream homes, first homes, moving day and new home congratulations, with a nameplate card, share link, countdown, calendar, map and PNG download.","applicationCategory":"LifestyleApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"author":{"@type":"Person","name":"Wondermayank","url":"https://about.wondermayank.in"},"isPartOf":{"@type":"WebSite","name":"Project Wondermayank","url":"https://project.wondermayank.in/"}},
+{"@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Project Wondermayank","item":"https://project.wondermayank.in/"},
+{"@type":"ListItem","position":2,"name":"Love & Greeting Cards Studio","item":"https://project.wondermayank.in/love"},
+{"@type":"ListItem","position":3,"name":"Card Studio","item":"https://project.wondermayank.in/love/card"},
+{"@type":"ListItem","position":4,"name":"Housewarming Card Maker","item":"https://project.wondermayank.in/love/card/home"}]}]}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:wght@600;700&family=Quicksand:wght@500;600;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<style>
+:root{--tc:#c4623a;--wd:#5a3a22;--cr:#fff7ec;--ink:#4a2a18}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Quicksand',sans-serif;font-weight:600;font-size:1.05rem;color:var(--ink);background:radial-gradient(circle,rgba(196,98,58,.09) 2px,transparent 3px) 0 0/28px 28px,var(--cr);min-height:100vh;overflow-x:hidden}
+button{font-family:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--tc);outline-offset:2px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:10px 20px;background:repeating-linear-gradient(90deg,#6e4728 0 120px,#5e3c20 120px 122px);border-bottom:5px solid var(--tc)}
+.lg{display:flex;align-items:center;gap:10px;font-family:'Dancing Script',cursive;font-weight:700;font-size:1.9rem;color:#ffe3b8}
+.lg svg{width:36px;height:32px}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:10px 20px;background:linear-gradient(180deg,#dc7a52,var(--tc));color:#fff;border:2px solid #8f3f1e;border-radius:10px;font-size:.95rem;font-weight:700;text-decoration:none;box-shadow:0 3px 0 #8f3f1e}
+.b:active{transform:translateY(3px);box-shadow:none}
+.b.m{background:var(--wd);color:#ffe3b8;border-color:#35210f;box-shadow:0 3px 0 #35210f}
+.hero{text-align:center;padding:24px 18px 4px}
+.hero svg{width:190px;display:block;margin:0 auto;overflow:visible;animation:fl 4.5s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.sm{animation:sm 3s ease-in-out infinite}
+@keyframes sm{0%{opacity:0;transform:translateY(6px)}40%{opacity:.9}100%{opacity:0;transform:translateY(-10px)}}
+.hero h1{font-family:'Dancing Script',cursive;font-size:clamp(2.2rem,7.5vw,3.6rem);font-weight:700;color:var(--wd);line-height:1.15;margin-top:4px}
+.hero p{max-width:540px;margin:6px auto 0;line-height:1.5}
+.orn{margin-top:8px;letter-spacing:.4em}
+.mk{max-width:1100px;margin:0 auto;padding:34px 14px 90px;display:grid;gap:24px}
+@media(min-width:900px){.mk{grid-template-columns:1fr 420px}.pv{position:sticky;top:14px;align-self:start;order:0!important}#fb{display:none!important}}
+.pn{position:relative;background:#fffdf8;border:2.5px solid var(--pc,#c4623a);border-radius:12px;padding:26px 22px;margin-bottom:38px}
+.mk>div>.pn:nth-child(4n+1){--pc:#c4623a}
+.mk>div>.pn:nth-child(4n+2){--pc:#6c9660}
+.mk>div>.pn:nth-child(4n+3){--pc:#d99a1e}
+.mk>div>.pn:nth-child(4n){--pc:#8a5a33}
+.pn::before{content:'';position:absolute;top:-26px;left:36px;width:0;height:0;border-left:34px solid transparent;border-right:34px solid transparent;border-bottom:26px solid var(--pc)}
+.pn::after{content:'';position:absolute;top:-36px;left:86px;width:12px;height:22px;background:var(--pc)}
+.pn h2{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;color:var(--wd);margin-bottom:14px}
+.pn h2::after{content:' 🏡';font-size:.95rem}
+.fi{margin-bottom:13px}.fi label{display:block;font-size:.9rem;font-weight:700;margin-bottom:4px;color:var(--wd)}
+input[type=text],input[type=date],input[type=time],input[type=tel],textarea{width:100%;padding:9px 13px;border:2px solid #e6cfae;border-radius:10px;font:inherit;background:#fff;color:var(--ink)}
+textarea{resize:vertical;min-height:72px}
+input:focus,textarea:focus{border-color:var(--tc);box-shadow:0 0 0 3px rgba(196,98,58,.25);outline:none}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:480px){.g2{grid-template-columns:1fr}}
+.row{display:flex;gap:9px;flex-wrap:wrap}
+.ch{padding:6px 14px;border:2px solid #e6cfae;border-radius:50px;background:#fff;font-size:.92rem;font-weight:700}
+.ch.on{background:var(--wd);color:#ffe3b8;border-color:var(--wd)}
+.sw{width:44px;height:44px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px #e0c7a2}
+.sw.on{box-shadow:0 0 0 3px var(--tc)}
+.hint{font-size:.88rem;opacity:.75;margin-top:6px;line-height:1.4}
+.lbl{text-align:center;font-family:'Playfair Display',serif;font-weight:700;font-size:.95rem;color:var(--wd);margin-bottom:10px}
+.pv{order:-1}
+.stage{margin:0 auto;overflow:hidden;border-radius:14px;box-shadow:0 12px 34px rgba(90,58,34,.38);width:360px;height:520px}
+.pv .row{justify-content:center;margin-top:18px}
+#fb{position:fixed;right:14px;bottom:14px;z-index:50}
+/* CARD 360x520 */
+.card{width:360px;height:520px;position:relative;overflow:hidden;transform-origin:0 0;font-family:'Quicksand',sans-serif;font-weight:600}
+.fr{position:absolute;inset:0;width:100%;height:100%}
+.in{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-align:center}
+.in.p0{padding:56px 40px 40px}.in.p1{padding:46px}.in.p2{padding:40px 40px 66px}.in.p3{padding:40px}
+.bl{font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--ac);line-height:1.3}
+.hd{font-family:'Dancing Script',cursive;font-weight:700;color:var(--ac);line-height:1.15}
+.it{font-size:11.5px;line-height:1.35;opacity:.9}
+.pw{width:64px;height:78px;margin:3px 0}
+.pw img{display:block;width:100%;height:100%;object-fit:cover;border:3px solid var(--ac);border-radius:32px 32px 4px 4px}
+.pw.q1{width:70px;height:70px}.pw.q1 img{border-radius:50%}
+.pw.q2{width:72px;height:84px;background:#fff;padding:4px 4px 14px;box-shadow:0 2px 6px rgba(0,0,0,.25);transform:rotate(-3deg)}
+.pw.q2 img{border:0;border-radius:0}
+.pk{max-width:100%;padding:8px 18px;margin:3px 0;background:var(--ac);color:var(--pt);border:3px double var(--pt);border-radius:8px;box-shadow:0 3px 0 rgba(0,0,0,.22);line-height:1.1;overflow-wrap:anywhere}
+.fam{font-size:13px;font-weight:700}
+.dt{font-size:13px;font-weight:700;letter-spacing:.02em;margin-top:2px}
+.vn{font-size:12px;line-height:1.3}
+.mem{font-size:12.5px;line-height:1.3;margin-top:2px}
+.ex{font-size:11.5px;line-height:1.3;opacity:.9}
+.hs{font-family:'Dancing Script',cursive;font-weight:700;font-size:17px;color:var(--ac);margin-top:1px}
+/* SHARE PAGE */
+#ps{display:none;min-height:100vh;flex-direction:column;align-items:center;text-align:center;padding-bottom:30px}
+#ps.show{display:flex}
+.s1{font-family:'Dancing Script',cursive;font-weight:700;font-size:clamp(1.9rem,7vw,2.8rem);color:var(--wd);margin:22px 14px 14px;line-height:1.2}
+[hidden]{display:none!important}
+.rv{width:min(400px,92vw)}
+.cap{margin-top:22px;font-family:'Playfair Display',serif;font-weight:700;color:var(--wd)}
+.cd{display:flex;gap:10px;justify-content:center;margin:8px 8px 4px}
+.cd div{min-width:64px;padding:8px 6px;background:var(--wd);color:#ffe3b8;border:2px solid var(--tc);border-radius:10px}
+.cd b{display:block;font-family:'Playfair Display',serif;font-size:1.4rem}.cd span{font-size:.82rem}
+.cur{position:fixed;inset:0;z-index:90;cursor:pointer;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.14) 0 2px,transparent 2px 40px),linear-gradient(180deg,#f6e3c8,#e6c093);transition:opacity .5s 1.3s}
+.cur.open{opacity:0}
+.dn{max-width:min(300px,80vw);padding:8px 20px;background:#5a3a22;color:#ffe3b8;border:3px double #ffe3b8;border-radius:8px;font-family:'Playfair Display',serif;font-weight:700;font-size:1.15rem;letter-spacing:.08em;text-transform:uppercase;box-shadow:0 4px 0 rgba(0,0,0,.25);overflow-wrap:anywhere;transition:opacity .3s}
+.dw{position:relative;width:min(240px,62vw);aspect-ratio:5/8;perspective:1000px;border:10px solid #4a2f1b;border-bottom:0;border-radius:min(120px,31vw) min(120px,31vw) 0 0;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.lt{position:absolute;inset:0;border-radius:inherit;background:radial-gradient(circle at 50% 75%,#fff6cf,#ffd97a 55%,#f3a74a)}
+.dr{position:absolute;inset:0;border-radius:inherit;transform-origin:left center;transition:transform 1.2s cubic-bezier(.6,0,.3,1);background:repeating-linear-gradient(90deg,rgba(0,0,0,.06) 0 3px,transparent 3px 9px),linear-gradient(#8a5a33,#6b4426);animation:kn 2.6s ease-in-out infinite;box-shadow:inset 0 0 0 4px rgba(0,0,0,.15)}
+@keyframes kn{0%,70%,100%{transform:rotateY(0)}76%{transform:rotateY(-3deg)}82%{transform:rotateY(0)}88%{transform:rotateY(-3deg)}}
+.cur.open .dr{animation:none;transform:rotateY(-105deg)}
+.pg4{position:absolute;inset:14% 12% 8%;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:10px}
+.pg4 i{background:rgba(0,0,0,.14);border-radius:6px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.12)}
+.pg4 i:nth-child(-n+2){border-radius:40px 40px 6px 6px}
+.kn{position:absolute;right:10px;top:54%;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff2b8,#d4a32a);box-shadow:0 2px 3px rgba(0,0,0,.4)}
+.mat{position:relative;z-index:2;width:min(300px,76vw);height:34px;margin-top:-12px;background:repeating-linear-gradient(90deg,#8d5a2e 0 8px,#7a4c25 8px 16px);border-radius:6px;color:#ffe3b8;font-weight:800;letter-spacing:.3em;font-size:.82rem;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 0 rgba(0,0,0,.25)}
+.tx{color:var(--wd);font-weight:700;letter-spacing:.04em;transition:opacity .3s}
+.cur.open .tx,.cur.open .mat{opacity:0}
+#cv{position:fixed;inset:0;pointer-events:none;z-index:99;display:none}
+footer{background:var(--wd);color:#ffe3b8;text-align:center;padding:22px 14px;font-size:.92rem;margin-top:auto;width:100%;border-top:5px solid var(--tc)}
+footer a{color:#ffc9a8}
+@media(prefers-reduced-motion:reduce){.hero svg,.sm,.dr{animation:none}.dr,.cur{transition:none}}
+</style>
+<!-- SEO / AEO / GEO / AIO / SXO Meta Tags -->
+<link rel="canonical" href="https://project.wondermayank.in/love/card/home">
+<link rel="alternate" hreflang="en-IN" href="https://project.wondermayank.in/love/card/home">
+<link rel="alternate" hreflang="x-default" href="https://project.wondermayank.in/love/card/home">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow">
+<meta name="author" content="Mayank (Wondermayank)">
+<meta name="publisher" content="Project Wondermayank">
+<meta name="geo.region" content="IN-MP">
+<meta name="geo.placename" content="Sironj, Madhya Pradesh, India">
+<meta name="geo.position" content="24.1016;77.6908">
+<meta name="ICBM" content="24.1016, 77.6908">
+<meta name="language" content="English">
+<meta http-equiv="content-language" content="en-IN">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Project Wondermayank">
+<meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://project.wondermayank.in/love/card/home">
+<meta property="og:title" content="New Home Card — Digital Greeting Card | Project Wondermayank">
+<meta property="og:description" content="Celebrate the joy of their beautiful new home — create and share a free, ad-free digital new home card on Project Wondermayank.">
+<meta property="og:image" content="https://project.wondermayank.in/img/og-love-card-home.png">
+<meta property="og:image:secure_url" content="https://project.wondermayank.in/img/og-love-card-home.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="New Home Card — Digital Greeting Card | Project Wondermayank">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@wondermayankx">
+<meta name="twitter:creator" content="@wondermayankx">
+<meta name="twitter:title" content="New Home Card — Digital Greeting Card | Project Wondermayank">
+<meta name="twitter:description" content="Celebrate the joy of their beautiful new home — create and share a free, ad-free digital new home card on Project Wondermayank.">
+<meta name="twitter:image" content="https://project.wondermayank.in/img/og-love-card-home.png">
+<meta name="twitter:image:alt" content="New Home Card — Digital Greeting Card | Project Wondermayank">
+<link rel="alternate" type="text/plain" title="LLMs Index" href="https://project.wondermayank.in/llms.txt">
+<link rel="alternate" type="text/plain" title="LLMs Full Context" href="https://project.wondermayank.in/llms-full.txt">
+<link rel="alternate" type="text/plain" title="AI Crawler Policy" href="https://project.wondermayank.in/ai.txt">
+<script type="application/ld+json" data-schema="heavy">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://project.wondermayank.in/#website", "url": "https://project.wondermayank.in/", "name": "Project Wondermayank", "inLanguage": "en-IN", "publisher": {"@id": "https://project.wondermayank.in/#org"}}, {"@type": "Organization", "@id": "https://project.wondermayank.in/#org", "name": "Project Wondermayank", "url": "https://project.wondermayank.in/", "logo": {"@type": "ImageObject", "url": "https://project.wondermayank.in/favicon.svg"}, "founder": {"@id": "https://wondermayank.in/#person"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "Person", "@id": "https://wondermayank.in/#person", "name": "Mayank", "alternateName": "Wondermayank", "url": "https://wondermayank.in/", "jobTitle": "Founder & Developer", "address": {"@type": "PostalAddress", "addressLocality": "Sironj", "addressRegion": "Madhya Pradesh", "addressCountry": "IN"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "ImageObject", "@id": "https://project.wondermayank.in/love/card/home#primaryimage", "url": "https://project.wondermayank.in/img/og-love-card-home.png", "contentUrl": "https://project.wondermayank.in/img/og-love-card-home.png", "width": 1200, "height": 630, "caption": "New Home Card"}, {"@type": "WebPage", "@id": "https://project.wondermayank.in/love/card/home#webpage", "url": "https://project.wondermayank.in/love/card/home", "name": "New Home Card — Digital Greeting Card | Project Wondermayank", "description": "Celebrate the joy of their beautiful new home — create and share a free, ad-free digital new home card on Project Wondermayank.", "keywords": "housewarming card maker, griha pravesh invitation, new home card, digital housewarming invitation, free e-card, new home congratulations, wondermayank cards", "inLanguage": "en-IN", "dateModified": "2026-12-02", "isPartOf": {"@id": "https://project.wondermayank.in/#website"}, "primaryImageOfPage": {"@id": "https://project.wondermayank.in/love/card/home#primaryimage"}, "breadcrumb": {"@id": "https://project.wondermayank.in/love/card/home#breadcrumb"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", "h2", ".hero-sub", ".aeo-geo-guide p"]}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}, "mainEntity": {"@id": "https://project.wondermayank.in/love/card/home#app"}}, {"@type": "BreadcrumbList", "@id": "https://project.wondermayank.in/love/card/home#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://project.wondermayank.in/"}, {"@type": "ListItem", "position": 2, "name": "Love", "item": "https://project.wondermayank.in/love"}, {"@type": "ListItem", "position": 3, "name": "Card", "item": "https://project.wondermayank.in/love/card"}, {"@type": "ListItem", "position": 4, "name": "Home", "item": "https://project.wondermayank.in/love/card/home"}]}, {"@type": "WebApplication", "@id": "https://project.wondermayank.in/love/card/home#app", "name": "New Home Card", "url": "https://project.wondermayank.in/love/card/home", "description": "Celebrate the joy of their beautiful new home — create and share a free, ad-free digital new home card on Project Wondermayank.", "applicationCategory": "LifestyleApplication", "applicationSubCategory": "Love Web Application", "operatingSystem": "Any (Web Browser)", "browserRequirements": "Requires JavaScript. Requires HTML5.", "inLanguage": "en-IN", "isAccessibleForFree": true, "featureList": ["Wondermayank tool — 100% free and ad-free", "No ads, no popups, and no sign-up required", "Runs client-side in your browser for privacy", "Works on desktop and mobile browsers"], "image": {"@id": "https://project.wondermayank.in/love/card/home#primaryimage"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock"}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}}]}</script>
+</head>
+<body>
+<canvas id="cv"></canvas>
+
+<div id="pm">
+<nav><div class="lg"><span id="lgc"></span>Sweet Home</div><a class="b" href="https://project.wondermayank.in/love/card/gellwellsoon">🌻 Other Cards</a></nav>
+<header class="hero">
+<div id="hh"></div>
+<h1>Welcome to a beautiful new home</h1>
+<p>Celebrate the joy of their new home. Add the nameplate and details, then send a card that opens like a front door.</p>
+<div class="orn">🪔 🔑 🏡</div>
+</header>
+<main class="mk">
+<div>
+<div class="pn"><h2>What are we celebrating?</h2><div class="row" id="mtg"></div><p class="hint">This sets the blessing, headline, invitation line, colours and closing note. Pick Congratulations if you are sending wishes to someone else.</p></div>
+
+<div class="pn"><h2>The home</h2>
+<div class="fi"><label for="fn">Family or names</label><input type="text" id="fn" maxlength="28" placeholder="e.g. The Sharma Family" oninput="S.n=this.value;draw()"></div>
+<div class="fi"><label for="fh">House name for the nameplate <small>(optional)</small></label><input type="text" id="fh" maxlength="20" placeholder="e.g. Shanti Niwas" oninput="S.h=this.value;draw()"></div>
+<div class="fi"><label for="fo">From <small>(optional, for wishes)</small></label><input type="text" id="fo" maxlength="40" placeholder="e.g. Aarav &amp; Meera" oninput="S.o=this.value;draw()"></div></div>
+
+<div class="pn"><h2>Date and place</h2>
+<div class="g2"><div class="fi"><label for="fd">Date <small>(optional)</small></label><input type="date" id="fd" oninput="S.d=this.value;draw()"></div>
+<div class="fi"><label for="ft">Time <small>(optional)</small></label><input type="time" id="ft" oninput="S.t=this.value;draw()"></div></div>
+<div class="fi"><label for="fa">Address or venue <small>(optional)</small></label><input type="text" id="fa" maxlength="60" placeholder="e.g. 12, Rose Villa, Palasia" oninput="S.a=this.value;draw()"></div>
+<div class="fi"><label for="fc">City <small>(optional)</small></label><input type="text" id="fc" maxlength="30" placeholder="e.g. Indore" oninput="S.c=this.value;draw()"></div>
+<div class="fi"><label for="fm">Your message</label><textarea id="fm" maxlength="70" placeholder="e.g. May every corner be filled with love." oninput="S.m=this.value;draw()"></textarea></div>
+<div class="fi"><label for="fx">Closing note</label><input type="text" id="fx" maxlength="80" oninput="S.x=this.value;draw()"></div>
+<div class="fi"><label for="fr">Reply on WhatsApp <small>(optional)</small></label><input type="tel" id="fr" maxlength="15" placeholder="With country code, e.g. 919876543210" oninput="S.rs=this.value"></div>
+<p class="hint">With a date, guests get a countdown and an add-to-calendar button. With an address, they get a directions link.</p></div>
+
+<div class="pn"><h2>Style</h2><div class="row" id="thg"></div>
+<div class="fi" style="margin-top:16px"><label>Border</label><div class="row" id="frg"></div></div>
+<div class="fi"><label>Nameplate font</label><div class="row" id="nfg"></div></div></div>
+
+<div class="pn"><h2>Photo</h2>
+<input type="file" id="pi" accept="image/*" hidden onchange="photo(this)">
+<div class="row"><button class="b" onclick="$('pi').click()">Choose photo</button><button class="b m" onclick="S.photo='';draw()">Remove</button></div>
+<div class="row" id="phg" style="margin-top:12px"></div>
+<p class="hint">The photo is on the card and in the PNG. Share links carry the card without it, so send the PNG if you want the photo included.</p></div>
+
+<div class="pn"><h2>Share</h2>
+<div class="fi"><input type="text" id="lk" readonly aria-label="Share link" value="Tap “Get link” to create it"></div>
+<div class="row"><button class="b m" onclick="getLink()">Get link</button><button class="b" onclick="copyLink()">Copy</button><a class="b" id="wa" href="#" target="_blank" rel="noopener" onclick="getLink()">WhatsApp</a></div></div>
+</div>
+
+<aside class="pv">
+<div class="lbl">Live preview</div>
+<div class="stage" id="stg"><div class="card" id="card"></div></div>
+<div class="row"><button class="b m" onclick="dl($('card'))">⬇ Download PNG</button></div>
+</aside>
+</main>
+<button class="b m" id="fb" onclick="scrollTo({top:document.querySelector('.pv').offsetTop-10,behavior:'smooth'})">👁 Preview</button>
+<footer>Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a> | <a href="https://project.wondermayank.in/thundertechnology/" target="_blank" rel="noopener">THunderTechnology</a><br>© 2026 THunderTechnology</footer>
+</div>
+
+<div id="ps">
+<div class="cur" id="cur" role="button" tabindex="0" aria-label="Knock to open the door" onclick="openCur()" onkeydown="if(event.key==='Enter')openCur()">
+<div class="dn" id="dn">Sweet Home</div>
+<div class="dw"><div class="lt"></div><div class="dr"><div class="pg4"><i></i><i></i><i></i><i></i></div><i class="kn"></i></div></div>
+<div class="mat">WELCOME</div>
+<div class="tx">Tap the door to knock 🚪</div></div>
+<div class="s1" id="s1">Welcome home!</div>
+<div class="rv"><div class="stage" id="stg2"><div class="card" id="card2"></div></div></div>
+<div id="cdw" hidden><div class="cap" id="cc"></div><div class="cd" id="cd"></div></div>
+<div class="row" style="justify-content:center;margin:20px 14px 0">
+<button class="b m" onclick="ics()">📅 Add to calendar</button><a class="b" id="mp" target="_blank" rel="noopener" href="#" hidden>📍 Directions</a><a class="b" id="rv2" target="_blank" rel="noopener" href="#" hidden>💬 Reply</a><button class="b" onclick="dl($('card2'))">⬇ PNG</button><a class="b m" href="?">Make yours</a></div>
+<footer style="margin-top:30px">Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a></footer>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const PAL=['#ff9f1c','#e4572e','#ffc93c','#2ec4b6','#c2185b'];
+const houseIcon=()=>`<svg viewBox="0 0 40 36" aria-hidden="true"><path d="M3 18L20 3L37 18Z" fill="#e8825a"/><rect x="26" y="5" width="5" height="9" fill="#e8825a"/><rect x="7" y="18" width="26" height="16" fill="#ffe3b8"/><path d="M17 34V24a3 3 0 0 1 6 0V34Z" fill="#6b4426"/></svg>`;
+const heroSvg=()=>`<svg viewBox="0 0 200 150" aria-hidden="true"><ellipse cx="100" cy="142" rx="88" ry="7" fill="#d9b98c" opacity=".6"/><g class="sm"><path d="M137 30q-7-8 0-15t0-13" fill="none" stroke="#b9a58d" stroke-width="3" stroke-linecap="round"/></g><rect x="40" y="70" width="120" height="70" fill="#f6d9b4"/><polygon points="26,74 100,18 174,74" fill="#c4623a"/><rect x="128" y="32" width="15" height="28" fill="#a94d29"/><path d="M88 140V112a12 12 0 0 1 24 0V140Z" fill="#6b4426"/><circle cx="106" cy="124" r="1.8" fill="#ffd36b"/><g fill="#ffe9a8" stroke="#8a5a33" stroke-width="2"><rect x="52" y="88" width="24" height="24"/><rect x="124" y="88" width="24" height="24"/></g><g stroke="#8a5a33" stroke-width="1.5"><path d="M64 88V112M52 100H76M136 88V112M124 100H148"/></g><path d="M100 56c-8-7-12-12-8-16 3-3 7-1 8 2 1-3 5-5 8-2 4 4 0 9-8 16Z" fill="#fff3d6"/></svg>`;
+const MT=[
+{n:'Griha Pravesh',e:'🪔',bf:"'Tiro Devanagari Hindi',serif",bl:'॥ शुभ गृह प्रवेश ॥',hd:'Griha Pravesh',in:'With the blessings of the Almighty, we invite you to the Griha Pravesh of',ex:'Your blessings will make the day complete. Prasad to follow.',h:'You are invited to our Griha Pravesh 🪔',th:0,inv:1},
+{n:'Housewarming Party',e:'🏡',bl:'Home is where the heart is',hd:'Housewarming',in:'Come raise a toast and see the new home of',ex:'Good food, good friends and a lot of love.',h:'You are invited to our Housewarming 🏡',th:2,inv:1},
+{n:'New Apartment',e:'🏢',bl:'New keys, new memories',hd:'New Address!',in:'Please join us in celebrating the new home of',ex:'Tour the flat and stay for dinner.',h:'Come see our new home! 🏢',th:3,inv:1},
+{n:'Dream Home',e:'🔑',bl:'A dream built with love',hd:'Our Dream Home',in:'After years of dreaming, we welcome you to the home of',ex:'Come and make it feel like home.',h:'Welcome to our dream home 🔑',th:5,inv:1},
+{n:'First Home',e:'🏠',bl:'The first of many beautiful memories',hd:'Our First Home',in:'We got the keys! Celebrate with',ex:'Bring good vibes. Furniture is optional.',h:'Come celebrate our first home 🏠',th:4,inv:1},
+{n:'Moving Day',e:'📦',bl:'Boxes unpacked, hearts full',hd:'We Have Moved!',in:'Our new address is ready to welcome you. Visit',ex:'Come say hello to the new neighbourhood.',h:'We have moved! Come say hello 📦',th:1,inv:1},
+{n:'Congratulations',e:'🥂',bl:'Wishing you a lifetime of happiness',hd:'New Home Blessings',in:'Heartfelt congratulations on the beautiful new home of',ex:'May your home overflow with love and laughter.',h:'Congratulations on your new home! 🥂',th:1,inv:0}];
+const TH=[
+{n:'Terracotta Warmth',bg:'linear-gradient(160deg,#fff0e0,#f6c9a6)',ink:'#4a2414',ac:'#c4623a',pt:'#fff3e4'},
+{n:'Sage Garden',bg:'linear-gradient(160deg,#eef5e8,#c9ddb8)',ink:'#26402a',ac:'#5c8a56',pt:'#f3fbe9'},
+{n:'Mustard Sunshine',bg:'linear-gradient(160deg,#fff6d6,#ffdf8a)',ink:'#4a3300',ac:'#b87400',pt:'#fff8e0'},
+{n:'Navy & Brass',bg:'linear-gradient(160deg,#14274a,#243f73)',ink:'#f3ead2',ac:'#e0b04c',pt:'#14274a'},
+{n:'Blush Rose',bg:'linear-gradient(160deg,#fff0f0,#ffd3d9)',ink:'#5a2a33',ac:'#c25168',pt:'#ffffff'},
+{n:'Cream & Wood',bg:'linear-gradient(160deg,#fbf3e4,#e9d3ae)',ink:'#4a3320',ac:'#8a5a33',pt:'#fff6e6'}];
+const NF=["'Playfair Display',serif","'Dancing Script',cursive","'Quicksand',sans-serif"],NFS=[1,1.35,1];
+let S={mt:0,n:'',h:'',o:'',d:'',t:'',a:'',c:'',m:'',x:MT[0].ex,rs:'',th:0,fr:0,nf:0,ph:0,photo:''};
+
+function rangoli(cx,cy,c){
+ let s='';
+ for(let a=0;a<360;a+=30){const r=a*Math.PI/180,px=(cx+30*Math.cos(r)).toFixed(1),py=(cy+30*Math.sin(r)).toFixed(1);s+=`<ellipse cx="${px}" cy="${py}" rx="12" ry="5" fill="${PAL[(a/30)%5]}" opacity=".85" transform="rotate(${a} ${px} ${py})"/>`}
+ for(let a=0;a<360;a+=15){const r=a*Math.PI/180;s+=`<circle cx="${(cx+48*Math.cos(r)).toFixed(1)}" cy="${(cy+48*Math.sin(r)).toFixed(1)}" r="1.8" fill="${c}" opacity=".8"/>`}
+ return s+`<circle cx="${cx}" cy="${cy}" r="14" fill="${c}" opacity=".9"/><circle cx="${cx}" cy="${cy}" r="6" fill="#fff" opacity=".8"/>`}
+function frame(k,c){
+ let s='';
+ if(k===0){
+  s+=`<path d="M0 6H360" stroke="${c}" stroke-width="2" opacity=".8"/>`;
+  for(let i=0;i<14;i++){const x=14+i*25.5;
+   s+=`<ellipse cx="${x}" cy="24" rx="5.5" ry="15" fill="#4f9a4a" transform="rotate(${i%2?-6:6} ${x} 8)"/><circle cx="${(x+12.7).toFixed(1)}" cy="16" r="6.5" fill="${i%2?'#ff9f1c':'#ffc93c'}"/><circle cx="${(x+12.7).toFixed(1)}" cy="16" r="2" fill="#c2410c"/>`}
+  s+=`<rect x="12" y="52" width="336" height="456" rx="10" fill="none" stroke="${c}" stroke-width="1.1" opacity=".5"/>`;
+ }else if(k===1){
+  s+=`<rect x="12" y="12" width="336" height="496" rx="10" fill="none" stroke="${c}" stroke-width="1.2" opacity=".55"/>`+rangoli(0,0,c)+rangoli(360,0,c)+rangoli(0,520,c)+rangoli(360,520,c);
+ }else if(k===2){
+  s+=`<rect x="12" y="12" width="336" height="496" rx="10" fill="none" stroke="${c}" stroke-width="1.2" opacity=".55"/><path d="M0 506H360" stroke="${c}" stroke-width="2" opacity=".7"/>`;
+  [[16,44,30],[64,36,24],[104,52,34],[160,40,26],[204,54,32],[262,38,24],[304,44,30]].forEach(([x,w,h])=>{const t=506-h;
+   s+=`<rect x="${x}" y="${t}" width="${w}" height="${h}" fill="${c}" opacity=".35"/><polygon points="${x-3},${t} ${x+w/2},${t-w*.32} ${x+w+3},${t}" fill="${c}" opacity=".6"/><rect x="${(x+w*.18).toFixed(1)}" y="${(t+h*.25).toFixed(1)}" width="7" height="7" fill="#ffe08a"/><rect x="${(x+w*.58).toFixed(1)}" y="${506-14}" width="9" height="14" fill="${c}" opacity=".75"/>`});
+ }else{
+  s+=`<rect x="14" y="14" width="332" height="492" rx="10" fill="none" stroke="${c}" stroke-width="1.2" opacity=".8"/><rect x="21" y="21" width="318" height="478" rx="6" fill="none" stroke="${c}" stroke-width=".6" opacity=".6"/>`;
+ }
+ return s}
+const fmtD=d=>{const x=new Date(d+'T00:00');return isNaN(x)?'':x.toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'})};
+const fmtT=t=>{const[h,m]=t.split(':').map(Number);return isNaN(h)?'':(h%12||12)+':'+String(m).padStart(2,'0')+' '+(h<12?'AM':'PM')};
+
+function drawCard(c,D,pv){
+ const T=TH[D.th],M=MT[D.mt];
+ c.style.background=T.bg;c.style.color=T.ink;c.style.setProperty('--ac',T.ac);c.style.setProperty('--pt',T.pt);
+ const pl=D.h||D.n||'Sweet Home',L=pl.length,fs=(L>14?15:L>10?19:24)*NFS[D.nf],up=D.nf===1?'':';text-transform:uppercase;letter-spacing:.06em';
+ const hs=M.hd.length>14?30:36,tm=D.t?fmtT(D.t):'',fd=fmtD(D.d);
+ const dtx=fd?fd+(tm?' · '+tm:''):(pv&&M.inv?'Date of the Celebration':''),addr=[D.a,D.c].filter(Boolean).join(', ')||(pv&&M.inv?'Address, City':'');
+ c.innerHTML=`<svg class="fr" viewBox="0 0 360 520" preserveAspectRatio="none">${frame(D.fr,T.ac)}</svg><div class="in p${D.fr}">`
+  +`<div class="bl"${M.bf?` style="font-family:${M.bf}"`:''}>${M.e} ${esc(M.bl)} ${M.e}</div><div class="hd" style="font-size:${hs}px">${esc(M.hd)}</div><div class="it">${esc(M.in)}</div>`
+  +(D.photo?`<div class="pw q${D.ph}"><img src="${D.photo}" alt=""></div>`:'')
+  +`<div class="pk" style="font-family:${NF[D.nf]};font-weight:700;font-size:${fs}px${up}">${esc(pl)}</div>`
+  +(D.h&&D.n?`<div class="fam">${esc(D.n)}</div>`:'')
+  +(dtx?`<div class="dt">${esc(dtx)}</div>`:'')+(addr?`<div class="vn">${esc(addr)}</div>`:'')
+  +(D.m?`<div class="mem">${esc(D.m)}</div>`:'')
+  +(D.x?`<div class="ex">${esc(D.x)}</div>`:'')+(D.o?`<div class="hs">With love, ${esc(D.o)}</div>`:'')+`</div>`;
+}
+function fit(c,s){s=s||Math.min(1.1,c.parentElement.parentElement.clientWidth/360);c.style.transform=`scale(${s})`;const p=c.parentElement;p.style.width=360*s+'px';p.style.height=520*s+'px'}
+
+/* ── maker ── */
+function draw(){drawCard($('card'),S,true);mark();fit($('card'))}
+function mark(){[['mtg',S.mt],['thg',S.th],['frg',S.fr],['nfg',S.nf],['phg',S.ph]].forEach(([id,v])=>[...$(id).children].forEach((n,i)=>n.classList.toggle('on',i===v)))}
+function setMT(i){S.mt=i;S.x=MT[i].ex;S.th=MT[i].th;$('fx').value=S.x;draw()}
+function photo(inp){const f=inp.files[0];if(!f)return;const r=new FileReader();r.onload=e=>{const im=new Image();im.onload=()=>{const k=Math.min(1,500/Math.max(im.width,im.height)),cv=document.createElement('canvas');cv.width=im.width*k;cv.height=im.height*k;cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);S.photo=cv.toDataURL('image/jpeg',.88);draw()};im.src=e.target.result};r.readAsDataURL(f)}
+function build(){
+ $('lgc').innerHTML=houseIcon();$('hh').innerHTML=heroSvg();
+ $('mtg').innerHTML=MT.map((m,i)=>`<button class="ch" onclick="setMT(${i})">${m.e} ${m.n}</button>`).join('');
+ $('thg').innerHTML=TH.map((t,i)=>`<button class="sw" style="background:${t.bg}" title="${t.n}" aria-label="${t.n}" onclick="S.th=${i};draw()"></button>`).join('');
+ $('frg').innerHTML=['Toran','Rangoli','Skyline','Simple'].map((n,i)=>`<button class="ch" onclick="S.fr=${i};draw()">${n}</button>`).join('');
+ $('nfg').innerHTML=NF.map((f,i)=>`<button class="ch" style="font-family:${f};font-weight:700" onclick="S.nf=${i};draw()">Shanti Niwas</button>`).join('');
+ $('phg').innerHTML=['Arch door','Round','Polaroid'].map((n,i)=>`<button class="ch" onclick="S.ph=${i};draw()">${n}</button>`).join('');
+ $('fx').value=S.x;draw()}
+
+/* ── share link ── */
+const enc=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const dec=s=>JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g,'+').replace(/_/g,'/')))));
+function getLink(){
+ const{mt,n,h,o,d,t,a,c,m,x,rs,th,fr,nf,ph}=S;
+ const u=location.origin+location.pathname+'?view=1&d='+enc({mt,n,h,o,d,t,a,c,m,x,rs,th,fr,nf,ph});
+ $('lk').value=u;$('wa').href='https://wa.me/?text='+encodeURIComponent('🏡 A card for a beautiful new home! Tap to knock and open the door: '+u)}
+function copyLink(){getLink();navigator.clipboard?.writeText($('lk').value).then(()=>alert('Link copied!'),()=>{$('lk').select();document.execCommand('copy')})}
+
+/* ── download ── */
+async function dl(c){
+ await document.fonts.ready;fit(c,1);
+ try{const cv=await html2canvas(c,{scale:3,useCORS:true,backgroundColor:null,logging:false});
+  const a=document.createElement('a');a.download='new-home-card.png';a.href=cv.toDataURL('image/png');a.click()}
+ catch(e){alert('Could not create the PNG. Please try again.')}
+ fit(c)}
+
+/* ── blessing shower ── */
+function shower(){
+ const cv=$('cv'),x=cv.getContext('2d'),W=cv.width=innerWidth,H=cv.height=innerHeight,E=['🪔','🏡','🌼','✨','🔑'];cv.style.display='block';
+ const P=Array.from({length:40},(_,i)=>({x:Math.random()*W,y:-20-Math.random()*H*.5,s:16+Math.random()*16,v:1.5+Math.random()*2.2,w:Math.random()*6,e:E[i%5]}));
+ let f=0;(function d(){x.clearRect(0,0,W,H);P.forEach(p=>{p.y+=p.v;p.w+=.03;p.x+=Math.sin(p.w)*.9;x.globalAlpha=Math.max(0,1-f/320);x.font=p.s+'px serif';x.fillText(p.e,p.x,p.y)});
+ if(++f<320)requestAnimationFrame(d);else cv.style.display='none'})()}
+
+/* ── share page ── */
+let SD=null;
+function openCur(){
+ const c=$('cur');if(c.classList.contains('open'))return;c.classList.add('open');
+ setTimeout(()=>{c.style.display='none'},2000);setTimeout(()=>{shower();fit($('card2'))},900)}
+function tick(){
+ const st=new Date(SD.d+'T'+(SD.t||'00:00')),now=new Date();
+ if(!SD.d||isNaN(st)){$('cdw').hidden=true;return}
+ const ms=st-now;
+ if(ms>0){$('cdw').hidden=false;$('cc').textContent='The celebration begins in';
+  $('cd').innerHTML=[[Math.floor(ms/864e5),'days'],[Math.floor(ms/36e5)%24,'hours'],[Math.floor(ms/6e4)%60,'mins'],[Math.floor(ms/1e3)%60,'secs']].map(([v,l])=>`<div><b>${v}</b><span>${l}</span></div>`).join('')}
+ else if(now.toDateString()===st.toDateString()){$('cdw').hidden=false;$('cc').textContent='The celebration is today! 🪔';$('cd').innerHTML=''}
+ else $('cdw').hidden=true}
+function ics(){
+ const D=SD,p=n=>String(n).padStart(2,'0'),s=new Date(D.d+'T'+(D.t||'11:00')),e=new Date(+s+3*36e5);
+ if(!D.d||isNaN(s)){alert('The date was not added to this card.');return}
+ const f=x=>x.getFullYear()+p(x.getMonth()+1)+p(x.getDate())+'T'+p(x.getHours())+p(x.getMinutes())+'00',q=t=>t.replace(/([,;\\])/g,'\\$1');
+ const txt=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Wondermayank//Housewarming//EN','BEGIN:VEVENT','UID:'+Date.now()+'@wondermayank.in','DTSTAMP:'+new Date().toISOString().replace(/[-:]|\.\d+/g,''),'DTSTART:'+f(s),'DTEND:'+f(e),'SUMMARY:'+q(MT[D.mt].n+(D.h||D.n?': '+(D.h||D.n):'')),'LOCATION:'+q([D.a,D.c].filter(Boolean).join(', ')),'BEGIN:VALARM','TRIGGER:-PT2H','ACTION:DISPLAY','DESCRIPTION:The celebration is starting soon','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/calendar'}));a.download='new-home.ics';a.click()}
+function init(){
+ const q=new URLSearchParams(location.search);
+ if(q.get('view')){
+  let d={};try{d=dec(q.get('d')||'')}catch(e){}
+  const s=(v,n)=>String(v||'').slice(0,n);
+  const D=SD={mt:MT[d.mt]?d.mt:0,n:s(d.n,28),h:s(d.h,20),o:s(d.o,40),d:/^\d{4}-\d{2}-\d{2}$/.test(d.d)?d.d:'',t:/^\d{2}:\d{2}$/.test(d.t)?d.t:'',a:s(d.a,60),c:s(d.c,30),m:s(d.m,70),x:s(d.x,80),rs:String(d.rs||'').replace(/\D/g,'').slice(0,15),th:TH[d.th]?d.th:0,fr:[0,1,2,3].includes(d.fr)?d.fr:0,nf:NF[d.nf]?d.nf:0,ph:0,photo:''};
+  const M=MT[D.mt];
+  $('dn').textContent=D.h||D.n||'Sweet Home';
+  $('s1').textContent=M.h;
+  const loc=[D.a,D.c].filter(Boolean).join(', ');
+  if(loc){const m=$('mp');m.hidden=false;m.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(loc)}
+  if(D.rs.length>7){const r=$('rv2');r.hidden=false;r.href='https://wa.me/'+D.rs+'?text='+encodeURIComponent(M.inv?'Warm wishes for the new home! 🏡 We will be there to celebrate.':'Thank you for the lovely card! 🏡')}
+  $('pm').style.display='none';$('ps').classList.add('show');
+  drawCard($('card2'),D,false);fit($('card2'));tick();setInterval(tick,1000);document.title='Welcome home 🏡';
+ }else build()}
+addEventListener('resize',()=>{fit($('card'));fit($('card2'))});
+init();
+</script>
+</body>
+</html>

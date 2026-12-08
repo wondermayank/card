@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Graduation Card Maker — Free Convocation &amp; Graduation Party Invitations | Wondermayank</title>
+<meta name="description" content="Make a free digital graduation invitation: convocation, graduation party, result celebration or open house. Pick your degree, add honours, photo, date and venue, then share with a cap-toss reveal, countdown and map. No sign-up.">
+<meta name="keywords" content="graduation card maker, convocation invitation, graduation party invite, free e-invite, class 12 pass party card, B.Tech graduation card, wondermayank cards">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","@id":"https://project.wondermayank.in/love/card/graduation#app","name":"Graduation Card Maker","url":"https://project.wondermayank.in/love/card/graduation","description":"A free digital graduation invitation maker for convocations, graduation parties, result celebrations and open houses, with degree and honours, share link, countdown, calendar and PNG download.","applicationCategory":"LifestyleApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"author":{"@type":"Person","name":"Wondermayank","url":"https://about.wondermayank.in"},"isPartOf":{"@type":"WebSite","name":"Project Wondermayank","url":"https://project.wondermayank.in/"}},
+{"@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Project Wondermayank","item":"https://project.wondermayank.in/"},
+{"@type":"ListItem","position":2,"name":"Love & Greeting Cards Studio","item":"https://project.wondermayank.in/love"},
+{"@type":"ListItem","position":3,"name":"Card Studio","item":"https://project.wondermayank.in/love/card"},
+{"@type":"ListItem","position":4,"name":"Graduation Card Maker","item":"https://project.wondermayank.in/love/card/graduation"}]}]}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Inter:wght@500;600;700&family=Pinyon+Script&family=Bebas+Neue&display=swap" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<style>
+:root{--bg:#0b1230;--card:#151f4a;--fld:#0e173b;--line:#2c3a7c;--gold:#f5c542;--txt:#eef1ff;--mut:#a9b3e0}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:hidden}body{font-family:'Inter',system-ui,sans-serif;font-weight:500;font-size:15px;color:var(--txt);background:var(--bg) linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/100% 34px;min-height:100vh;overflow-x:hidden}
+button{font-family:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+[hidden]{display:none!important}
+.top{gap:10px;display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid var(--line);background:rgba(11,18,48,.85)}
+.brand{font-family:'Playfair Display',serif;font-weight:800;font-size:1.25rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:11px 18px;border-radius:10px;border:0;background:var(--gold);color:#101a3d;font-weight:700;font-size:.88rem;text-decoration:none}
+.btn:active{transform:scale(.97)}
+.btn.o{background:transparent;color:var(--txt);border:1.5px solid var(--line)}
+.hero{text-align:center;padding:30px 18px 6px}
+.hero h1{font-family:'Playfair Display',serif;font-weight:800;font-size:clamp(2rem,6.5vw,3.4rem);line-height:1.1}
+.hero h1 em{color:var(--gold);font-style:italic}
+.hero p{max-width:540px;margin:10px auto 0;color:var(--mut);line-height:1.5}
+.wrap{max-width:1080px;margin:0 auto;padding:22px 14px 90px;display:grid;grid-template-columns:minmax(0,1fr);gap:22px}.wrap>*{min-width:0}
+@media(min-width:900px){.wrap{grid-template-columns:minmax(0,1fr) 480px}.pv{position:sticky;top:14px;align-self:start;order:0!important}#fb{display:none!important}}
+.ed{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:12px;margin-bottom:14px;border-bottom:1px solid var(--line)}
+.tabs button{flex:none;padding:8px 14px;border-radius:8px;border:0;background:transparent;color:var(--mut);font-weight:600;font-size:.85rem}
+.tabs button.on{background:var(--gold);color:#101a3d}
+.pane{display:none}.pane.on{display:block}
+.pane h2{font-family:'Playfair Display',serif;font-size:1.15rem;margin-bottom:12px}
+.fi{margin-bottom:14px}.fi>label{display:block;font-size:.8rem;color:var(--mut);margin-bottom:5px;text-transform:uppercase;letter-spacing:.06em}
+input[type=text],input[type=date],input[type=time],input[type=tel]{width:100%;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;background:var(--fld);color:var(--txt);color-scheme:dark}
+input:focus{border-color:var(--gold);outline:none}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.ch{padding:8px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--fld);font-size:.85rem;font-weight:600;text-align:left}
+.ch.on{background:var(--gold);color:#101a3d;border-color:var(--gold)}
+.sw{width:44px;height:44px;border-radius:10px;border:2px solid var(--line)}
+.sw.on{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold)}
+.hint{font-size:.82rem;color:var(--mut);margin-top:8px;line-height:1.4}
+.nav2{display:flex;justify-content:space-between;margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
+.lbl{text-align:center;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-bottom:10px}
+.pv{order:-1}
+.stage{margin:0 auto;overflow:hidden;border-radius:6px;box-shadow:0 18px 44px rgba(0,0,0,.55)}
+.pv .row{justify-content:center;margin-top:16px}
+#fb{position:fixed;right:14px;bottom:14px;z-index:50;box-shadow:0 6px 20px rgba(0,0,0,.5)}
+/* CARD */
+.card{position:relative;overflow:hidden;transform-origin:0 0;font-family:'Playfair Display',serif;font-weight:600}
+.fr{position:absolute;inset:0;width:100%;height:100%}
+.in{position:relative;z-index:2;height:100%;display:flex;align-items:center;justify-content:center;text-align:center}
+.in.l0{flex-direction:row;gap:22px;padding:28px 38px}
+.in.l1{flex-direction:column;gap:5px;padding:34px 34px}
+.col{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.l0 .side{display:flex;flex-direction:column;align-items:center;gap:12px;flex:none}
+.l0 .tx{flex:1;min-width:0}
+.ph{object-fit:cover;border:3px solid var(--ac);background:rgba(255,255,255,.2)}
+.l0 .ph{width:116px;height:146px}.l1 .ph{width:112px;height:112px;margin:2px 0}
+.q0{border-radius:50%}.q1{border-radius:14px}.q2{border-radius:60px 60px 8px 8px}
+.ev{font-family:'Inter',sans-serif;font-weight:700;font-size:10.5px;letter-spacing:.28em;color:var(--ac)}
+.it{font-size:12px;line-height:1.35;font-style:italic;font-weight:600}
+.nm{line-height:1.05;color:var(--ac);margin:2px 0}
+.dg{font-size:15px;font-style:italic;line-height:1.2}
+.is{font-family:'Inter',sans-serif;font-weight:600;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;opacity:.9}
+.hn{display:inline-block;font-family:'Inter',sans-serif;font-weight:700;font-size:10px;letter-spacing:.14em;text-transform:uppercase;padding:3px 12px;border-radius:50px;background:var(--ac);color:var(--on);margin:3px 0}
+.dt{font-family:'Inter',sans-serif;font-weight:700;font-size:12.5px;margin-top:4px}
+.vn{font-family:'Inter',sans-serif;font-size:12px;line-height:1.3}
+.ex{font-size:12px;font-style:italic;line-height:1.3}.hs{font-family:'Inter',sans-serif;font-size:10.5px;opacity:.85}
+.sl{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:50%;background:var(--ac);color:var(--on);box-shadow:0 0 0 3px var(--ac),inset 0 0 0 3px rgba(255,255,255,.4);font-family:'Playfair Display',serif}
+.sl small{font-family:'Inter',sans-serif;font-weight:700;font-size:7px;letter-spacing:.14em}.sl b{font-weight:800;line-height:1}
+.l0 .sl{width:70px;height:70px}.l0 .sl b{font-size:19px}
+.sl.ps{position:absolute;top:30px;right:30px;width:58px;height:58px;z-index:3}.sl.ps b{font-size:16px}
+.yr{position:absolute;left:0;right:0;top:34px;text-align:center;font-family:'Bebas Neue',sans-serif;font-size:104px;line-height:1;color:var(--ac);opacity:.16;z-index:1}
+/* SHARE PAGE */
+#ps{display:none;min-height:100vh;flex-direction:column;align-items:center;text-align:center;padding-bottom:30px}
+#ps.show{display:flex}
+.s1{font-family:'Playfair Display',serif;font-weight:800;font-size:clamp(1.5rem,5.5vw,2.3rem);line-height:1.2;max-width:640px;margin:26px 16px 16px}
+.rv{width:min(560px,94vw)}
+.cd{display:flex;gap:10px;justify-content:center;margin:22px 0 4px}
+.cd div{min-width:66px;padding:10px 6px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+.cd b{display:block;font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--gold)}.cd span{font-size:.78rem;color:var(--mut)}
+.ov{position:fixed;inset:0;z-index:90;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;cursor:pointer;text-align:center;padding:20px;background:var(--cb);color:var(--cg)}
+.ov .cap{font-size:clamp(5rem,28vw,9rem);line-height:1;animation:bob 1.8s ease-in-out infinite;transition:transform 1.1s cubic-bezier(.3,.6,.4,1)}
+.ov .t1{font-family:'Playfair Display',serif;font-weight:800;font-size:clamp(1.6rem,7vw,2.6rem)}
+.ov .t2{font-size:.9rem;letter-spacing:.14em;text-transform:uppercase}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-14px) rotate(6deg)}}
+.ov.open{opacity:0;pointer-events:none;transition:opacity .7s .6s}
+.ov.open .cap{animation:none;transform:translateY(-110vh) rotate(900deg)}
+.ov.open .t1,.ov.open .t2{opacity:0;transition:opacity .3s}
+#cv{position:fixed;inset:0;pointer-events:none;z-index:99;display:none}
+footer{background:rgba(255,255,255,.04);border-top:1px solid var(--line);color:var(--mut);text-align:center;padding:22px 14px;font-size:.88rem;margin-top:auto;width:100%}
+footer a{color:var(--gold)}
+@media(prefers-reduced-motion:reduce){.ov .cap{animation:none;transition:none}.ov.open{transition:none}}
+</style>
+<!-- SEO / AEO / GEO / AIO / SXO Meta Tags -->
+<link rel="canonical" href="https://project.wondermayank.in/love/card/graduation">
+<link rel="alternate" hreflang="en-IN" href="https://project.wondermayank.in/love/card/graduation">
+<link rel="alternate" hreflang="x-default" href="https://project.wondermayank.in/love/card/graduation">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow">
+<meta name="author" content="Mayank (Wondermayank)">
+<meta name="publisher" content="Project Wondermayank">
+<meta name="geo.region" content="IN-MP">
+<meta name="geo.placename" content="Sironj, Madhya Pradesh, India">
+<meta name="geo.position" content="24.1016;77.6908">
+<meta name="ICBM" content="24.1016, 77.6908">
+<meta name="language" content="English">
+<meta http-equiv="content-language" content="en-IN">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Project Wondermayank">
+<meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://project.wondermayank.in/love/card/graduation">
+<meta property="og:title" content="Graduation Card Maker — Free Convocation &amp; Graduation Party Invitations | Wondermayank">
+<meta property="og:description" content="Make a free digital graduation invitation: convocation, graduation party, result celebration or open house. Pick your degree, add honours, photo, date and venue, then share with a cap-toss reveal, countdown and map. No sign-up.">
+<meta property="og:image" content="https://project.wondermayank.in/img/og-love-card-graduation.png">
+<meta property="og:image:secure_url" content="https://project.wondermayank.in/img/og-love-card-graduation.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Graduation Card Maker — Free Convocation &amp; Graduation Party Invitations | Wondermayank">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@wondermayankx">
+<meta name="twitter:creator" content="@wondermayankx">
+<meta name="twitter:title" content="Graduation Card Maker — Free Convocation &amp; Graduation Party Invitations | Wondermayank">
+<meta name="twitter:description" content="Make a free digital graduation invitation: convocation, graduation party, result celebration or open house. Pick your degree, add honours, photo, date and venue, then share with a cap-toss reveal, countdown and map. No sign-up.">
+<meta name="twitter:image" content="https://project.wondermayank.in/img/og-love-card-graduation.png">
+<meta name="twitter:image:alt" content="Graduation Card Maker — Free Convocation &amp; Graduation Party Invitations | Wondermayank">
+<link rel="alternate" type="text/plain" title="LLMs Index" href="https://project.wondermayank.in/llms.txt">
+<link rel="alternate" type="text/plain" title="LLMs Full Context" href="https://project.wondermayank.in/llms-full.txt">
+<link rel="alternate" type="text/plain" title="AI Crawler Policy" href="https://project.wondermayank.in/ai.txt">
+<script type="application/ld+json" data-schema="heavy">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://project.wondermayank.in/#website", "url": "https://project.wondermayank.in/", "name": "Project Wondermayank", "inLanguage": "en-IN", "publisher": {"@id": "https://project.wondermayank.in/#org"}}, {"@type": "Organization", "@id": "https://project.wondermayank.in/#org", "name": "Project Wondermayank", "url": "https://project.wondermayank.in/", "logo": {"@type": "ImageObject", "url": "https://project.wondermayank.in/favicon.svg"}, "founder": {"@id": "https://wondermayank.in/#person"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "Person", "@id": "https://wondermayank.in/#person", "name": "Mayank", "alternateName": "Wondermayank", "url": "https://wondermayank.in/", "jobTitle": "Founder & Developer", "address": {"@type": "PostalAddress", "addressLocality": "Sironj", "addressRegion": "Madhya Pradesh", "addressCountry": "IN"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "ImageObject", "@id": "https://project.wondermayank.in/love/card/graduation#primaryimage", "url": "https://project.wondermayank.in/img/og-love-card-graduation.png", "contentUrl": "https://project.wondermayank.in/img/og-love-card-graduation.png", "width": 1200, "height": 630, "caption": "Graduation Card Maker"}, {"@type": "WebPage", "@id": "https://project.wondermayank.in/love/card/graduation#webpage", "url": "https://project.wondermayank.in/love/card/graduation", "name": "Graduation Card Maker — Free Convocation & Graduation Party Invitations | Wondermayank", "description": "Make a free digital graduation invitation: convocation, graduation party, result celebration or open house. Pick your degree, add honours, photo, date and venue, then share with a cap-toss reveal, countdown and map. No sign-up.", "keywords": "graduation card maker, convocation invitation, graduation party invite, free e-invite, class 12 pass party card, B.Tech graduation card, wondermayank cards", "inLanguage": "en-IN", "dateModified": "2026-12-02", "isPartOf": {"@id": "https://project.wondermayank.in/#website"}, "primaryImageOfPage": {"@id": "https://project.wondermayank.in/love/card/graduation#primaryimage"}, "breadcrumb": {"@id": "https://project.wondermayank.in/love/card/graduation#breadcrumb"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", "h2", ".hero-sub", ".aeo-geo-guide p"]}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}, "mainEntity": {"@id": "https://project.wondermayank.in/love/card/graduation#app"}}, {"@type": "BreadcrumbList", "@id": "https://project.wondermayank.in/love/card/graduation#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://project.wondermayank.in/"}, {"@type": "ListItem", "position": 2, "name": "Love", "item": "https://project.wondermayank.in/love"}, {"@type": "ListItem", "position": 3, "name": "Card", "item": "https://project.wondermayank.in/love/card"}, {"@type": "ListItem", "position": 4, "name": "Graduation", "item": "https://project.wondermayank.in/love/card/graduation"}]}, {"@type": "WebApplication", "@id": "https://project.wondermayank.in/love/card/graduation#app", "name": "Graduation Card Maker", "url": "https://project.wondermayank.in/love/card/graduation", "description": "Make a free digital graduation invitation: convocation, graduation party, result celebration or open house. Pick your degree, add honours, photo, date and venue, then share with a cap-toss reveal, countdown and map. No sign-up.", "applicationCategory": "LifestyleApplication", "applicationSubCategory": "Love Web Application", "operatingSystem": "Any (Web Browser)", "browserRequirements": "Requires JavaScript. Requires HTML5.", "inLanguage": "en-IN", "isAccessibleForFree": true, "featureList": ["Wondermayank tool — 100% free and ad-free", "No ads, no popups, and no sign-up required", "Runs client-side in your browser for privacy", "Works on desktop and mobile browsers"], "image": {"@id": "https://project.wondermayank.in/love/card/graduation#primaryimage"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock"}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}}]}</script>
+</head>
+<body>
+<canvas id="cv"></canvas>
+
+<div id="pm">
+<nav class="top"><div class="brand">🎓 Graduation Cards</div><a class="btn o" href="https://project.wondermayank.in/love/card/gellwellsoon">🌻 Other Cards</a></nav>
+<header class="hero">
+<h1>Celebrate the <em>big day</em></h1>
+<p>Pick the celebration, add the degree and honours, and send an invitation that opens with a cap toss.</p>
+</header>
+<main class="wrap">
+<div class="ed">
+<div class="tabs" id="tabs" role="tablist"></div>
+
+<section class="pane" id="p0">
+<h2>Celebration</h2>
+<div class="fi"><label>Type</label><div class="row" id="etg"></div></div>
+<div class="fi"><label>Level</label><div class="row" id="lvg"></div><p class="hint">Level fills in a degree name you can edit on the next tab.</p></div>
+<div class="fi"><label>Card shape</label><div class="row" id="lyg"></div></div>
+<div class="nav2"><span></span><button class="btn" onclick="tab(1)">Next →</button></div>
+</section>
+
+<section class="pane" id="p1">
+<h2>The graduate</h2>
+<div class="fi"><label for="fn">Graduate’s name</label><input type="text" id="fn" maxlength="28" placeholder="Aarav Sharma" oninput="S.n=this.value;draw()"></div>
+<div class="fi"><label for="fdg">Degree / course</label><input type="text" id="fdg" maxlength="44" oninput="S.deg=this.value;draw()"></div>
+<div class="fi"><label for="fi">School / college</label><input type="text" id="fi" maxlength="50" placeholder="e.g. Holkar Science College" oninput="S.ins=this.value;draw()"></div>
+<div class="fi"><label for="fy">Batch year</label><input type="text" id="fy" maxlength="4" inputmode="numeric" placeholder="2026" oninput="S.yr=this.value.replace(/\D/g,'');draw()"></div>
+<div class="fi"><label>Honour</label><div class="row" id="hng"></div></div>
+<div class="fi"><label for="fx">Closing note</label><input type="text" id="fx" maxlength="90" oninput="S.x=this.value;draw()"></div>
+<div class="fi"><label for="fh">Hosted by</label><input type="text" id="fh" maxlength="50" placeholder="e.g. Sharma family" oninput="S.hs=this.value;draw()"></div>
+<div class="nav2"><button class="btn o" onclick="tab(0)">← Back</button><button class="btn" onclick="tab(2)">Next →</button></div>
+</section>
+
+<section class="pane" id="p2">
+<h2>When &amp; where</h2>
+<div class="g2"><div class="fi"><label for="fd">Date</label><input type="date" id="fd" oninput="S.d=this.value;draw()"></div>
+<div class="fi"><label for="ft">Time</label><input type="time" id="ft" oninput="S.t=this.value;draw()"></div></div>
+<div class="fi"><label for="fv">Venue</label><input type="text" id="fv" maxlength="60" placeholder="e.g. Rajwada Banquet Hall" oninput="S.v=this.value;draw()"></div>
+<div class="fi"><label for="fc">City</label><input type="text" id="fc" maxlength="40" placeholder="e.g. Indore" oninput="S.c=this.value;draw()"></div>
+<div class="fi"><label for="fr">WhatsApp number <small>(optional)</small></label><input type="tel" id="fr" maxlength="15" placeholder="With country code, e.g. 919876543210" oninput="S.rs=this.value"></div>
+<p class="hint">Guests get a countdown, an add-to-calendar button, a map link and a one-tap WhatsApp reply.</p>
+<div class="nav2"><button class="btn o" onclick="tab(1)">← Back</button><button class="btn" onclick="tab(3)">Next →</button></div>
+</section>
+
+<section class="pane" id="p3">
+<h2>Style</h2>
+<div class="fi"><label>Colours</label><div class="row" id="thg"></div></div>
+<div class="fi"><label>Border</label><div class="row" id="frg"></div></div>
+<div class="fi"><label>Name font</label><div class="row" id="nfg"></div></div>
+<div class="fi"><label>Gold seal with batch year</label><div class="row" id="slg"></div></div>
+<div class="fi"><label>Graduate photo</label>
+<input type="file" id="pi" accept="image/*" hidden onchange="photo(this)">
+<div class="row"><button class="btn" onclick="$('pi').click()">Choose photo</button><button class="btn o" onclick="S.photo='';draw()">Remove</button></div>
+<div class="row" id="phg" style="margin-top:10px"></div>
+<p class="hint">The photo is on the card and in the PNG. Share links carry the card without it, so send the PNG if you want the photo included.</p></div>
+<div class="nav2"><button class="btn o" onclick="tab(2)">← Back</button><button class="btn" onclick="tab(4)">Next →</button></div>
+</section>
+
+<section class="pane" id="p4">
+<h2>Share</h2>
+<div class="fi"><input type="text" id="lk" readonly aria-label="Share link" value="Tap “Get link” to create it"></div>
+<div class="row"><button class="btn" onclick="getLink()">Get link</button><button class="btn o" onclick="copyLink()">Copy</button><a class="btn o" id="wa" href="#" target="_blank" rel="noopener" onclick="getLink()">WhatsApp</a></div>
+<div class="nav2"><button class="btn o" onclick="tab(3)">← Back</button><button class="btn" onclick="dl($('card'))">⬇ Download PNG</button></div>
+</section>
+</div>
+
+<aside class="pv">
+<div class="lbl">Live preview</div>
+<div class="stage" id="stg"><div class="card" id="card"></div></div>
+<div class="row"><button class="btn" onclick="dl($('card'))">⬇ Download PNG</button></div>
+</aside>
+</main>
+<button class="btn" id="fb" onclick="scrollTo({top:document.querySelector('.pv').offsetTop-10,behavior:'smooth'})">👁 Preview</button>
+<footer>Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a> | <a href="https://project.wondermayank.in/thundertechnology/" target="_blank" rel="noopener">THunderTechnology</a><br>© 2026 THunderTechnology</footer>
+</div>
+
+<div id="ps">
+<div class="ov" id="ov" role="button" tabindex="0" aria-label="Open the invitation" onclick="openOv()" onkeydown="if(event.key==='Enter'||event.key===' ')openOv()">
+<div class="cap">🎓</div><div class="t1" id="t1">Congratulations!</div><div class="t2">Tap to toss the cap</div></div>
+<div class="s1" id="s1">You are invited</div>
+<div class="rv"><div class="stage" id="stg2"><div class="card" id="card2"></div></div></div>
+<div class="cd" id="cd" hidden><div><b id="c1">0</b><span>days</span></div><div><b id="c2">0</b><span>hours</span></div><div><b id="c3">0</b><span>mins</span></div><div><b id="c4">0</b><span>secs</span></div></div>
+<div class="row" style="justify-content:center;margin:20px 14px 0">
+<button class="btn" onclick="ics()">📅 Add to calendar</button><a class="btn o" id="mp" target="_blank" rel="noopener" href="#">📍 Map</a><a class="btn o" id="rv2" target="_blank" rel="noopener" href="#" hidden>💬 RSVP</a><button class="btn o" onclick="dl($('card2'))">⬇ PNG</button><a class="btn" href="?">Make yours</a></div>
+<footer style="margin-top:30px">Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a></footer>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ET=[
+{n:'Graduation Party',e:'🎉',ev:'GRADUATION PARTY',in:'Together with family and friends, we invite you to celebrate the graduation of',ex:'Music, food and lots of cheering — come as you are!',rl:'RSVP',sh:'You are invited to {n}’s Graduation Party'},
+{n:'Convocation',e:'🎓',ev:'CONVOCATION',in:'You are cordially invited to attend the convocation ceremony of',ex:'Please be seated 30 minutes before the ceremony begins.',rl:'RSVP',sh:'You are invited to the Convocation of {n}'},
+{n:'Result Celebration',e:'📜',ev:'SUCCESS PARTY',in:'With hearts full of pride, we invite you to celebrate the success of',ex:'Sweets and blessings for everyone who helped along the way.',rl:'Congratulate',sh:'Celebrate {n}’s success with us'},
+{n:'Open House',e:'🏡',ev:'OPEN HOUSE',in:'Drop in any time and help us celebrate the graduation of',ex:'Light refreshments will be served all afternoon.',rl:'RSVP',sh:'You are invited to {n}’s Open House'}];
+const LV=[
+{n:'Class 10',deg:'Secondary School (Class X)'},
+{n:'Class 12',deg:'Senior Secondary (Class XII)'},
+{n:'Bachelor’s',deg:'Bachelor’s Degree'},
+{n:'B.Tech',deg:'Bachelor of Technology'},
+{n:'MBBS',deg:'Doctor of Medicine (MBBS)'},
+{n:'Master’s',deg:'Master’s Degree'},
+{n:'Diploma / ITI',deg:'Diploma'},
+{n:'PhD',deg:'Doctor of Philosophy (PhD)'}];
+const HN=['No honour','With Distinction','Gold Medalist','First Class Honours','University Topper'];
+const TH=[
+{n:'Academic Navy',bg:'linear-gradient(160deg,#0f1b3d,#1f3270)',ink:'#f4efe0',ac:'#f5c542',on:'#101a3d'},
+{n:'Crimson & Gold',bg:'linear-gradient(160deg,#5a0f1e,#8c1d34)',ink:'#fbeccd',ac:'#f2c14e',on:'#4a0c19'},
+{n:'Forest',bg:'linear-gradient(160deg,#0d3326,#17594a)',ink:'#eef3e2',ac:'#e6c35c',on:'#0d3326'},
+{n:'Ivory Classic',bg:'linear-gradient(160deg,#fbf7ec,#efe6cf)',ink:'#2a2a3d',ac:'#9c7a1f',on:'#ffffff'},
+{n:'Royal Purple',bg:'linear-gradient(160deg,#2a1459,#4b2a91)',ink:'#f1eaff',ac:'#ffd166',on:'#2a1459'},
+{n:'Sky & White',bg:'linear-gradient(160deg,#e8f4ff,#ffffff)',ink:'#16345c',ac:'#1f6fd1',on:'#ffffff'}];
+const NF=[["'Pinyon Script',cursive",1],["'Playfair Display',serif",.78],["'Bebas Neue',sans-serif",1.12]];
+const DIM=[[520,360],[360,520]];
+const Y=String(new Date().getFullYear());
+let S={et:0,lv:2,ly:0,n:'',deg:LV[2].deg,ins:'',yr:Y,hn:0,x:ET[0].ex,d:'',t:'',v:'',c:'',hs:'',rs:'',th:0,fr:0,nf:0,ph:0,sl:0,photo:''};
+
+function frame(k,c,W,H){
+ let s='';
+ if(k===0){
+  s+=`<rect x="10" y="10" width="${W-20}" height="${H-20}" fill="none" stroke="${c}" stroke-width="1.6" opacity=".85"/><rect x="17" y="17" width="${W-34}" height="${H-34}" fill="none" stroke="${c}" stroke-width=".6" opacity=".6"/>`;
+  [[10,10,1,1],[W-10,10,-1,1],[10,H-10,1,-1],[W-10,H-10,-1,-1]].forEach(([x,y,a,b])=>s+=`<g transform="translate(${x},${y}) scale(${a},${b})" fill="none" stroke="${c}" stroke-width="1.2"><path d="M0 34Q0 0 34 0"/><path d="M0 20Q0 8 12 8Q20 8 20 0" opacity=".7"/><circle cx="13" cy="13" r="3" fill="${c}"/></g>`);
+ }else if(k===1){
+  s+=`<rect x="14" y="14" width="${W-28}" height="${H-28}" rx="8" fill="none" stroke="${c}" stroke-width="1.4" opacity=".8"/>`;
+ }else{
+  [[14,14,1,1],[W-14,14,-1,1],[14,H-14,1,-1],[W-14,H-14,-1,-1]].forEach(([x,y,a,b])=>s+=`<path transform="translate(${x},${y}) scale(${a},${b})" d="M0 38V0H38" fill="none" stroke="${c}" stroke-width="2.4" opacity=".9"/>`);
+ }
+ return s}
+const fmtD=d=>{const x=new Date(d+'T00:00');return isNaN(x)?'':x.toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'})};
+const fmtT=t=>{const[h,m]=t.split(':').map(Number);return isNaN(h)?'':(h%12||12)+':'+String(m).padStart(2,'0')+' '+(h<12?'AM':'PM')};
+
+function drawCard(c,D){
+ const T=TH[D.th],E=ET[D.et],[W,H]=DIM[D.ly],nm=D.n||'Graduate Name',L=nm.length,[nf,k]=NF[D.nf];
+ c.dataset.ly=D.ly;c.style.width=W+'px';c.style.height=H+'px';
+ c.style.background=T.bg;c.style.color=T.ink;c.style.setProperty('--ac',T.ac);c.style.setProperty('--on',T.on);
+ const base=D.ly?(L>16?34:L>12?42:52):(L>16?30:L>12?36:44),fs=Math.round(base*k);
+ const tm=D.t?fmtT(D.t):'';
+ const seal=D.sl===0?`<div class="sl${D.ly?' ps':''}">${D.yr?`<small>CLASS OF</small><b>${esc(D.yr)}</b>`:'<b>🎓</b>'}</div>`:'';
+ const ph=D.photo?`<img class="ph q${D.ph}" src="${D.photo}" alt="">`:'';
+ const tx=(D.ly?`<div class="ev">${E.e} ${E.ev}</div>`:`<div class="ev">${E.e} ${E.ev}</div>`)
+  +`<div class="it">${esc(E.in)}</div>`
+  +`<div class="nm" style="font-family:${nf};font-size:${fs}px">${esc(nm)}</div>`
+  +(D.deg?`<div class="dg">${esc(D.deg)}</div>`:'')
+  +(D.ins?`<div class="is">${esc(D.ins)}</div>`:'')
+  +(D.hn?`<div class="hn">${esc(HN[D.hn])}</div>`:'')
+  +`<div class="dt">${esc(fmtD(D.d)||'Your Event Date')}${tm?' · '+tm:''}</div>`
+  +`<div class="vn">${esc([D.v,D.c].filter(Boolean).join(', ')||'Venue, City')}</div>`
+  +(D.x?`<div class="ex">${esc(D.x)}</div>`:'')+(D.hs?`<div class="hs">Hosted by ${esc(D.hs)}</div>`:'');
+ let body;
+ if(D.ly===0){
+  body=`<div class="in l0">`+((ph||seal)?`<div class="side">${ph}${seal}</div>`:'')+`<div class="col tx">${tx}</div></div>`;
+ }else{
+  body=(D.yr?`<div class="yr">${esc(D.yr)}</div>`:'')+(seal?seal:'')+`<div class="in l1">${ph}${tx}</div>`;
+  body=body.replace('<div class="in l1">','<div class="in l1" style="padding-top:'+(D.photo?'30px':'46px')+'">');
+ }
+ c.innerHTML=`<svg class="fr" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">${frame(D.fr,T.ac,W,H)}</svg>`+body;
+}
+function fit(c,s){const[w,h]=DIM[+c.dataset.ly||0];s=s||Math.min(1.1,c.parentElement.parentElement.clientWidth/w);c.style.transform=`scale(${s})`;const p=c.parentElement;p.style.width=w*s+'px';p.style.height=h*s+'px'}
+
+/* ── maker ── */
+function draw(){drawCard($('card'),S);mark();fit($('card'))}
+function mark(){[['etg',S.et],['lvg',S.lv],['lyg',S.ly],['thg',S.th],['frg',S.fr],['nfg',S.nf],['slg',S.sl],['phg',S.ph],['hng',S.hn]].forEach(([id,v])=>[...$(id).children].forEach((n,i)=>n.classList.toggle('on',i===v)))}
+function setET(i){S.et=i;S.x=ET[i].ex;$('fx').value=S.x;draw()}
+function setLV(i){S.lv=i;S.deg=LV[i].deg;$('fdg').value=S.deg;draw()}
+function photo(inp){const f=inp.files[0];if(!f)return;const r=new FileReader();r.onload=e=>{const im=new Image();im.onload=()=>{const k=Math.min(1,500/Math.max(im.width,im.height)),cv=document.createElement('canvas');cv.width=im.width*k;cv.height=im.height*k;cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);S.photo=cv.toDataURL('image/jpeg',.88);draw()};im.src=e.target.result};r.readAsDataURL(f)}
+const TABS=['Celebration','Graduate','When & where','Style','Share'];
+function tab(i){TABS.forEach((_,j)=>{$('p'+j).classList.toggle('on',i===j);$('tb'+j).classList.toggle('on',i===j);$('tb'+j).setAttribute('aria-selected',i===j)})}
+function build(){
+ $('tabs').innerHTML=TABS.map((n,i)=>`<button id="tb${i}" role="tab" onclick="tab(${i})">${i+1}. ${esc(n)}</button>`).join('');
+ $('etg').innerHTML=ET.map((m,i)=>`<button class="ch" onclick="setET(${i})">${m.e} ${m.n}</button>`).join('');
+ $('lvg').innerHTML=LV.map((m,i)=>`<button class="ch" onclick="setLV(${i})">${m.n}</button>`).join('');
+ $('lyg').innerHTML=['📜 Certificate (wide)','🖼️ Poster (tall)'].map((n,i)=>`<button class="ch" onclick="S.ly=${i};draw()">${n}</button>`).join('');
+ $('thg').innerHTML=TH.map((t,i)=>`<button class="sw" style="background:${t.bg}" title="${t.n}" aria-label="${t.n}" onclick="S.th=${i};draw()"></button>`).join('');
+ $('frg').innerHTML=['Diploma','Simple','Corners'].map((n,i)=>`<button class="ch" onclick="S.fr=${i};draw()">${n}</button>`).join('');
+ $('nfg').innerHTML=NF.map(([f],i)=>`<button class="ch" style="font-family:${f};font-size:1.05rem" onclick="S.nf=${i};draw()">Aarav</button>`).join('');
+ $('slg').innerHTML=['Seal on','Seal off'].map((n,i)=>`<button class="ch" onclick="S.sl=${i};draw()">${n}</button>`).join('');
+ $('phg').innerHTML=['Oval','Rounded','Arch'].map((n,i)=>`<button class="ch" onclick="S.ph=${i};draw()">${n}</button>`).join('');
+ $('hng').innerHTML=HN.map((n,i)=>`<button class="ch" onclick="S.hn=${i};draw()">${n}</button>`).join('');
+ $('fdg').value=S.deg;$('fx').value=S.x;$('fy').value=S.yr;tab(0);draw()}
+
+/* ── share link ── */
+const enc=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const dec=s=>JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g,'+').replace(/_/g,'/')))));
+function getLink(){
+ const{et,ly,n,deg,ins,yr,hn,x,d,t,v,c,hs,rs,th,fr,nf,sl}=S;
+ const u=location.origin+location.pathname+'?view=1&d='+enc({et,ly,n,deg,ins,yr,hn,x,d,t,v,c,hs,rs,th,fr,nf,sl});
+ $('lk').value=u;$('wa').href='https://wa.me/?text='+encodeURIComponent('🎓 You are invited! Tap to open the graduation invitation: '+u)}
+function copyLink(){getLink();navigator.clipboard?.writeText($('lk').value).then(()=>alert('Link copied!'),()=>{$('lk').select();document.execCommand('copy')})}
+
+/* ── download ── */
+async function dl(c){
+ await document.fonts.ready;fit(c,1);
+ try{const cv=await html2canvas(c,{scale:3,useCORS:true,backgroundColor:null,logging:false});
+  const a=document.createElement('a');a.download='graduation-invitation.png';a.href=cv.toDataURL('image/png');a.click()}
+ catch(e){alert('Could not create the PNG. Please try again.')}
+ fit(c)}
+
+/* ── cap-toss confetti ── */
+function confetti(){
+ const cv=$('cv'),x=cv.getContext('2d'),W=cv.width=innerWidth,H=cv.height=innerHeight,C=['#f5c542','#ef476f','#06d6a0','#118ab2','#ffffff','#9b5de5'];cv.style.display='block';
+ const P=Array.from({length:110},(_,i)=>({x:W/2+(Math.random()-.5)*80,y:H*.55,vx:(Math.random()-.5)*15,vy:-(7+Math.random()*13),r:Math.random()*6,vr:(Math.random()-.5)*.4,w:6+Math.random()*7,h:4+Math.random()*6,c:C[i%C.length],e:i%9===0?'🎓':''}));
+ let f=0;(function d(){x.clearRect(0,0,W,H);P.forEach(p=>{p.vy+=.28;p.vx*=.992;p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;x.globalAlpha=Math.max(0,1-f/260);x.save();x.translate(p.x,p.y);x.rotate(p.r);
+  if(p.e){x.font='24px serif';x.fillText(p.e,-12,8)}else{x.fillStyle=p.c;x.fillRect(-p.w/2,-p.h/2,p.w,p.h)}x.restore()});
+ if(++f<260)requestAnimationFrame(d);else cv.style.display='none'})()}
+
+/* ── share page ── */
+let SD=null;
+function openOv(){
+ const o=$('ov');if(o.classList.contains('open'))return;o.classList.add('open');
+ setTimeout(confetti,350);setTimeout(()=>{o.style.display='none';fit($('card2'))},1500)}
+function tick(){
+ const ms=new Date(SD.d+'T'+(SD.t||'00:00'))-Date.now();
+ if(isNaN(ms)){$('cd').hidden=true;return}
+ $('cd').hidden=false;const m=Math.max(0,ms);
+ $('c1').textContent=Math.floor(m/864e5);$('c2').textContent=Math.floor(m/36e5)%24;$('c3').textContent=Math.floor(m/6e4)%60;$('c4').textContent=Math.floor(m/1e3)%60}
+function ics(){
+ const D=SD,p=n=>String(n).padStart(2,'0'),s=new Date(D.d+'T'+(D.t||'10:00')),e=new Date(+s+3*36e5);
+ if(isNaN(s)){alert('The date was not added to this invitation.');return}
+ const f=x=>x.getFullYear()+p(x.getMonth()+1)+p(x.getDate())+'T'+p(x.getHours())+p(x.getMinutes())+'00',q=t=>t.replace(/([,;\\])/g,'\\$1');
+ const txt=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Wondermayank//Graduation//EN','BEGIN:VEVENT','UID:'+Date.now()+'@wondermayank.in','DTSTAMP:'+new Date().toISOString().replace(/[-:]|\.\d+/g,''),'DTSTART:'+f(s),'DTEND:'+f(e),'SUMMARY:'+q(ET[D.et].n+': '+(D.n||'Graduate')),'LOCATION:'+q([D.v,D.c].filter(Boolean).join(', ')),'END:VEVENT','END:VCALENDAR'].join('\r\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/calendar'}));a.download='graduation.ics';a.click()}
+function init(){
+ const q=new URLSearchParams(location.search);
+ if(q.get('view')){
+  let d={};try{d=dec(q.get('d')||'')}catch(e){}
+  const s=(v,n)=>String(v||'').slice(0,n);
+  const D=SD={et:ET[d.et]?d.et:0,ly:d.ly===1?1:0,n:s(d.n,28),deg:s(d.deg,44),ins:s(d.ins,50),yr:String(d.yr||'').replace(/\D/g,'').slice(0,4),hn:HN[d.hn]?d.hn:0,x:s(d.x,90),d:/^\d{4}-\d{2}-\d{2}$/.test(d.d)?d.d:'',t:/^\d{2}:\d{2}$/.test(d.t)?d.t:'',v:s(d.v,60),c:s(d.c,40),hs:s(d.hs,50),rs:String(d.rs||'').replace(/\D/g,'').slice(0,15),th:TH[d.th]?d.th:0,fr:[0,1,2].includes(d.fr)?d.fr:0,nf:NF[d.nf]?d.nf:0,sl:d.sl===1?1:0,ph:0,photo:''};
+  const E=ET[D.et],T=TH[D.th],R=document.documentElement.style;R.setProperty('--cb',T.bg);R.setProperty('--cg',T.ac);
+  $('t1').textContent=D.n?'Congratulations, '+D.n.split(' ')[0]+'!':'Congratulations!';
+  $('s1').textContent=D.n?E.sh.replace('{n}',D.n):'You are invited';
+  $('mp').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([D.v,D.c].filter(Boolean).join(' ')||'graduation venue');
+  if(D.rs.length>7){const r=$('rv2');r.hidden=false;r.textContent='💬 '+E.rl;r.href='https://wa.me/'+D.rs+'?text='+encodeURIComponent(E.rl==='RSVP'?'We will be there to celebrate '+(D.n||'the graduate')+'! 🎓':'Congratulations '+(D.n||'')+'! So proud of you 🎓')}
+  $('pm').style.display='none';$('ps').classList.add('show');
+  drawCard($('card2'),D);fit($('card2'));tick();setInterval(tick,1000);document.title='You are invited 🎓';
+ }else build()}
+addEventListener('resize',()=>{fit($('card'));fit($('card2'))});
+init();
+</script>
+</body>
+</html>

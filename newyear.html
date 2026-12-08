@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>New Year Card Maker — Share Hopes, Resolutions and Fresh Beginnings | Wondermayank</title>
+<meta name="description" content="Make a free New Year card: pick a greeting, write warm wishes in English or Hinglish, add your resolutions and hopes for them, and share it as a midnight countdown that bursts into fireworks. No sign-up.">
+<meta name="keywords" content="new year card maker, happy new year wishes, new year resolutions card, new year e-card, midnight countdown card, fireworks card, free greeting card, wondermayank cards">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","@id":"https://project.wondermayank.in/love/card/newyear#app","name":"New Year Card Maker","url":"https://project.wondermayank.in/love/card/newyear","description":"A free New Year card maker with greeting card, midnight clock and resolutions notebook styles, festive icons, hopes for them, your resolutions, a best moment of the year, a days-to-go countdown, a share link that opens as a midnight countdown with fireworks, three warm reply options and PNG download.","applicationCategory":"LifestyleApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"author":{"@type":"Person","name":"Wondermayank","url":"https://about.wondermayank.in"},"isPartOf":{"@type":"WebSite","name":"Project Wondermayank","url":"https://project.wondermayank.in/"}},
+{"@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Project Wondermayank","item":"https://project.wondermayank.in/"},
+{"@type":"ListItem","position":2,"name":"Love & Greeting Cards Studio","item":"https://project.wondermayank.in/love"},
+{"@type":"ListItem","position":3,"name":"Card Studio","item":"https://project.wondermayank.in/love/card"},
+{"@type":"ListItem","position":4,"name":"New Year Card Maker","item":"https://project.wondermayank.in/love/card/newyear"}]}]}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=DM+Sans:wght@500;700&family=Dancing+Script:wght@700&family=Caveat:wght@500;700&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<style>
+:root{--cr:#fff4d6;--go:#f5c451;--nv:#0e1530;--pn:#161f4a;--bd:rgba(245,196,81,.35)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:hidden}
+body{font-family:'DM Sans',system-ui,sans-serif;font-weight:500;font-size:15px;color:var(--cr);background:radial-gradient(2.5px 2.5px at 20px 30px,rgba(245,196,81,.7),transparent),radial-gradient(2px 2px at 90px 110px,rgba(255,111,174,.6),transparent),radial-gradient(2px 2px at 150px 50px,rgba(122,240,192,.55),transparent),radial-gradient(1.5px 1.5px at 60px 160px,rgba(142,162,255,.6),transparent),linear-gradient(180deg,#0a0f2c,#141c4a 60%,#241552);background-size:190px 190px,190px 190px,190px 190px,190px 190px,auto;background-attachment:scroll,scroll,scroll,scroll,fixed;min-height:100vh;overflow-x:hidden}
+button{font-family:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--go);outline-offset:2px}
+[hidden]{display:none!important}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 22px}
+.brand{font-family:'Abril Fatface',serif;font-size:1.4rem;color:var(--go)}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:11px 22px;border:2px solid transparent;border-radius:50px;background:linear-gradient(135deg,#ffd978,#f5a623);color:var(--nv);font-weight:700;font-size:.92rem;text-decoration:none;box-shadow:0 8px 22px rgba(245,166,35,.35)}
+.bt:active{transform:scale(.96)}
+.bt.o{background:transparent;color:var(--cr);border-color:var(--bd);box-shadow:none}
+.hero{text-align:center;padding:30px 18px 8px}
+.hero h1{font-family:'Abril Fatface',serif;font-weight:400;font-size:clamp(2.2rem,7.5vw,3.8rem);line-height:1.1;color:var(--go)}
+.hero p{max-width:540px;margin:14px auto 0;line-height:1.6;opacity:.92}
+.wrap{max-width:1100px;margin:0 auto;padding:26px 14px 90px;display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+.wrap>*{min-width:0}
+@media(min-width:900px){.wrap{grid-template-columns:440px minmax(0,1fr)}.pv{position:sticky;top:14px;align-self:start}#fb{display:none!important}}
+.fm{display:flex;flex-direction:column;gap:20px}
+.pn{position:relative;background:var(--pn);border:1px solid var(--bd);border-radius:18px;padding:26px 20px 8px;box-shadow:0 10px 30px rgba(0,0,0,.4);overflow:hidden}
+.pn::before{content:'';position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,#f5c451,#ff6fae,#7af0c0,#8ea2ff,#f5c451)}
+.pn h2{font-family:'Abril Fatface',serif;font-weight:400;font-size:1.3rem;color:var(--go);margin-bottom:12px}
+.fi{margin-bottom:14px}.fi>label{display:block;font-size:.82rem;margin-bottom:5px;opacity:.8}
+input[type=text],input[type=tel],textarea{width:100%;padding:10px 14px;border:1.5px solid var(--bd);border-radius:12px;font:inherit;background:var(--nv);color:var(--cr)}
+input::placeholder,textarea::placeholder{color:var(--cr);opacity:.4}
+textarea{resize:vertical;min-height:90px;line-height:1.45}
+input:focus,textarea:focus{outline:none;border-color:var(--go);box-shadow:0 0 0 4px rgba(245,196,81,.2)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.cp{padding:8px 15px;border:1.5px solid var(--bd);border-radius:50px;background:transparent;color:var(--cr);font-weight:700;font-size:.86rem}
+.cp.on{background:linear-gradient(135deg,#ffd978,#f5a623);color:var(--nv);border-color:transparent}
+.sw{width:44px;height:44px;border-radius:50%;border:3px solid var(--cr);box-shadow:0 2px 8px rgba(0,0,0,.5)}
+.sw.on{box-shadow:0 0 0 3px var(--go)}
+.hint{font-size:.82rem;opacity:.7;margin:-4px 0 14px;line-height:1.45}
+.pr{margin-bottom:10px}
+.lbl{text-align:center;font-family:'Abril Fatface',serif;font-size:1.3rem;color:var(--go);margin-bottom:12px}
+.stage{margin:0 auto;overflow:hidden;border-radius:10px;box-shadow:0 16px 44px rgba(0,0,0,.6)}
+.pv .row{justify-content:center;margin-top:20px}
+#fb{position:fixed;right:14px;bottom:14px;z-index:50}
+/* card */
+.card{position:relative;overflow:hidden;transform-origin:0 0}
+.in{position:absolute;inset:0;padding:28px 26px 22px;display:flex;flex-direction:column;gap:6px;text-align:left}
+.in.c{align-items:center;text-align:center}
+.rm{font-family:'DM Sans',sans-serif;font-weight:700;font-size:12.5px;opacity:.85;line-height:1.3;font-style:normal}
+.hd{font-family:'Abril Fatface',serif;font-weight:400;font-style:normal;line-height:1.1}
+.msg{line-height:1.2}.sig{line-height:1.1}
+.tps{display:flex;flex-wrap:wrap;gap:6px}.c .tps{justify-content:center}
+.pl{display:inline-block;background:var(--ac);color:var(--pt);border-radius:50px;padding:3px 12px;font-family:'DM Sans',sans-serif;font-weight:700;font-size:12px;font-style:normal}
+.pp{font-family:'DM Sans',sans-serif;font-weight:700;font-size:11.5px;font-style:normal;padding:3px 11px;border:1.5px solid var(--ac);border-radius:50px;background:var(--bb)}
+.sm{font-family:'DM Sans',sans-serif;font-weight:500;font-size:12.5px;line-height:1.35;font-style:normal}.sm b{color:var(--ac);font-weight:700}
+.mi{display:flex;gap:8px;align-items:center;line-height:1.2;text-align:left}
+.bx{flex:0 0 14px;width:14px;height:14px;border:2px solid var(--ac);border-radius:3px}
+.tk{position:absolute;inset:18px;display:flex;background:repeating-linear-gradient(transparent 0 25px,rgba(128,128,128,.2) 25px 26px),var(--bb);border-radius:10px;overflow:hidden}
+.sp{flex:0 0 40px;display:flex;flex-direction:column;justify-content:space-around;align-items:center;border-right:2px solid var(--sk)}
+.ho{width:14px;height:14px;border-radius:50%;background:var(--b);border:2px solid rgba(0,0,0,.3)}
+.tb{flex:1;padding:12px 18px 10px;display:flex;flex-direction:column;gap:5px;min-width:0}
+/* share */
+#ps{display:none;min-height:100vh;flex-direction:column;align-items:center;text-align:center;padding-bottom:30px}
+#ps.show{display:flex}
+.s1{font-family:'Abril Fatface',serif;font-weight:400;font-size:clamp(1.8rem,6vw,2.8rem);line-height:1.15;color:var(--go);max-width:620px;margin:28px 16px 16px}
+.rv{width:min(560px,94vw)}
+.rp{max-width:560px;margin:24px 14px 0}
+.rp p{margin-bottom:12px;line-height:1.5}
+.ov{position:fixed;inset:0;z-index:90;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;padding:20px;text-align:center;color:var(--cr);background:radial-gradient(1.5px 1.5px at 12% 20%,#fff,transparent),radial-gradient(1px 1px at 30% 74%,#fff,transparent),radial-gradient(1.5px 1.5px at 46% 12%,#fff,transparent),radial-gradient(1px 1px at 66% 84%,#fff,transparent),radial-gradient(1.5px 1.5px at 80% 26%,#fff,transparent),radial-gradient(1px 1px at 92% 62%,#fff,transparent),linear-gradient(180deg,#070b22,#141c4a 75%,#2a1658)}
+.ov h2{font-family:'Abril Fatface',serif;font-weight:400;font-size:clamp(1.8rem,6.5vw,2.8rem);line-height:1.2;color:var(--go)}
+.ov p{font-size:.95rem;opacity:.85}
+.ov.go{opacity:0;pointer-events:none;transition:opacity .9s}
+.ck{background:rgba(255,255,255,.04);border:2px solid rgba(245,196,81,.6);border-radius:26px;padding:16px 36px;font-family:'Abril Fatface',serif;font-size:clamp(3.4rem,16vw,5.4rem);line-height:1;color:var(--go);text-shadow:0 0 26px rgba(245,196,81,.65);animation:pu 1.8s ease-in-out infinite}
+.on .ck{animation:none;box-shadow:0 0 40px rgba(245,196,81,.55)}
+@keyframes pu{50%{box-shadow:0 0 30px rgba(245,196,81,.5)}}
+#cv{position:fixed;inset:0;pointer-events:none;z-index:99;display:none}
+footer{text-align:center;padding:22px 14px;font-size:.9rem;margin-top:auto;width:100%;background:rgba(0,0,0,.3);border-top:1px solid var(--bd)}
+footer a{color:var(--go)}
+@media(prefers-reduced-motion:reduce){.ck{animation:none}.ov.go{transition:none}}
+</style>
+<!-- SEO / AEO / GEO / AIO / SXO Meta Tags -->
+<link rel="canonical" href="https://project.wondermayank.in/love/card/newyear">
+<link rel="alternate" hreflang="en-IN" href="https://project.wondermayank.in/love/card/newyear">
+<link rel="alternate" hreflang="x-default" href="https://project.wondermayank.in/love/card/newyear">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow">
+<meta name="author" content="Mayank (Wondermayank)">
+<meta name="publisher" content="Project Wondermayank">
+<meta name="geo.region" content="IN-MP">
+<meta name="geo.placename" content="Sironj, Madhya Pradesh, India">
+<meta name="geo.position" content="24.1016;77.6908">
+<meta name="ICBM" content="24.1016, 77.6908">
+<meta name="language" content="English">
+<meta http-equiv="content-language" content="en-IN">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Project Wondermayank">
+<meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://project.wondermayank.in/love/card/newyear">
+<meta property="og:title" content="New Year Card Maker — Share Hopes, Resolutions and Fresh Beginnings | Wondermayank">
+<meta property="og:description" content="Make a free New Year card: pick a greeting, write warm wishes in English or Hinglish, add your resolutions and hopes for them, and share it as a midnight countdown that bursts into fireworks. No sign-up.">
+<meta property="og:image" content="https://project.wondermayank.in/img/og-love-card-newyear.png">
+<meta property="og:image:secure_url" content="https://project.wondermayank.in/img/og-love-card-newyear.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="New Year Card Maker — Share Hopes, Resolutions and Fresh Beginnings | Wondermayank">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@wondermayankx">
+<meta name="twitter:creator" content="@wondermayankx">
+<meta name="twitter:title" content="New Year Card Maker — Share Hopes, Resolutions and Fresh Beginnings | Wondermayank">
+<meta name="twitter:description" content="Make a free New Year card: pick a greeting, write warm wishes in English or Hinglish, add your resolutions and hopes for them, and share it as a midnight countdown that bursts into fireworks. No sign-up.">
+<meta name="twitter:image" content="https://project.wondermayank.in/img/og-love-card-newyear.png">
+<meta name="twitter:image:alt" content="New Year Card Maker — Share Hopes, Resolutions and Fresh Beginnings | Wondermayank">
+<link rel="alternate" type="text/plain" title="LLMs Index" href="https://project.wondermayank.in/llms.txt">
+<link rel="alternate" type="text/plain" title="LLMs Full Context" href="https://project.wondermayank.in/llms-full.txt">
+<link rel="alternate" type="text/plain" title="AI Crawler Policy" href="https://project.wondermayank.in/ai.txt">
+<script type="application/ld+json" data-schema="heavy">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://project.wondermayank.in/#website", "url": "https://project.wondermayank.in/", "name": "Project Wondermayank", "inLanguage": "en-IN", "publisher": {"@id": "https://project.wondermayank.in/#org"}}, {"@type": "Organization", "@id": "https://project.wondermayank.in/#org", "name": "Project Wondermayank", "url": "https://project.wondermayank.in/", "logo": {"@type": "ImageObject", "url": "https://project.wondermayank.in/favicon.svg"}, "founder": {"@id": "https://wondermayank.in/#person"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "Person", "@id": "https://wondermayank.in/#person", "name": "Mayank", "alternateName": "Wondermayank", "url": "https://wondermayank.in/", "jobTitle": "Founder & Developer", "address": {"@type": "PostalAddress", "addressLocality": "Sironj", "addressRegion": "Madhya Pradesh", "addressCountry": "IN"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "ImageObject", "@id": "https://project.wondermayank.in/love/card/newyear#primaryimage", "url": "https://project.wondermayank.in/img/og-love-card-newyear.png", "contentUrl": "https://project.wondermayank.in/img/og-love-card-newyear.png", "width": 1200, "height": 630, "caption": "New Year Card Maker"}, {"@type": "WebPage", "@id": "https://project.wondermayank.in/love/card/newyear#webpage", "url": "https://project.wondermayank.in/love/card/newyear", "name": "New Year Card Maker — Share Hopes, Resolutions and Fresh Beginnings | Wondermayank", "description": "Make a free New Year card: pick a greeting, write warm wishes in English or Hinglish, add your resolutions and hopes for them, and share it as a midnight countdown that bursts into fireworks. No sign-up.", "keywords": "new year card maker, happy new year wishes, new year resolutions card, new year e-card, midnight countdown card, fireworks card, free greeting card, wondermayank cards", "inLanguage": "en-IN", "dateModified": "2026-12-02", "isPartOf": {"@id": "https://project.wondermayank.in/#website"}, "primaryImageOfPage": {"@id": "https://project.wondermayank.in/love/card/newyear#primaryimage"}, "breadcrumb": {"@id": "https://project.wondermayank.in/love/card/newyear#breadcrumb"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", "h2", ".hero-sub", ".aeo-geo-guide p"]}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}, "mainEntity": {"@id": "https://project.wondermayank.in/love/card/newyear#app"}}, {"@type": "BreadcrumbList", "@id": "https://project.wondermayank.in/love/card/newyear#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://project.wondermayank.in/"}, {"@type": "ListItem", "position": 2, "name": "Love", "item": "https://project.wondermayank.in/love"}, {"@type": "ListItem", "position": 3, "name": "Card", "item": "https://project.wondermayank.in/love/card"}, {"@type": "ListItem", "position": 4, "name": "Newyear", "item": "https://project.wondermayank.in/love/card/newyear"}]}, {"@type": "WebApplication", "@id": "https://project.wondermayank.in/love/card/newyear#app", "name": "New Year Card Maker", "url": "https://project.wondermayank.in/love/card/newyear", "description": "Make a free New Year card: pick a greeting, write warm wishes in English or Hinglish, add your resolutions and hopes for them, and share it as a midnight countdown that bursts into fireworks. No sign-up.", "applicationCategory": "LifestyleApplication", "applicationSubCategory": "Love Web Application", "operatingSystem": "Any (Web Browser)", "browserRequirements": "Requires JavaScript. Requires HTML5.", "inLanguage": "en-IN", "isAccessibleForFree": true, "featureList": ["Wondermayank tool — 100% free and ad-free", "No ads, no popups, and no sign-up required", "Runs client-side in your browser for privacy", "Works on desktop and mobile browsers"], "image": {"@id": "https://project.wondermayank.in/love/card/newyear#primaryimage"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock"}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}}]}</script>
+</head>
+<body>
+<canvas id="cv"></canvas>
+
+<div id="pm">
+<nav class="top"><div class="brand">🎆 New Year</div><a class="bt o" href="https://project.wondermayank.in/love/card">Other Cards</a></nav>
+<header class="hero">
+<h1>A fresh page, and a few good wishes</h1>
+<p>Write something warm, add your resolutions and your hopes for them. Send it as a countdown to midnight that bursts into fireworks, and they can answer on WhatsApp.</p>
+</header>
+<main class="wrap">
+<aside class="pv">
+<div class="lbl">Your card</div>
+<div class="stage" id="stg"><div class="card" id="card"></div></div>
+<div class="row"><button class="bt" onclick="dl($('card'))">⬇ Download PNG</button></div>
+</aside>
+
+<div class="fm">
+<section class="pn"><h2>Who is it for?</h2>
+<div class="fi"><div class="row" id="whg"></div></div>
+<div class="g2"><div class="fi"><label for="fto">Their name</label><input type="text" id="fto" maxlength="24" placeholder="Riya" oninput="S.to=this.value;draw()"></div>
+<div class="fi"><label for="ffr">Your name</label><input type="text" id="ffr" maxlength="24" placeholder="Mayank" oninput="S.fr=this.value;draw()"></div></div>
+<div class="fi"><label>Greeting</label><div class="row" id="grg"></div></div>
+<div class="fi"><label>Festive icon</label><div class="row" id="mog"></div></div></section>
+
+<section class="pn"><h2>Your words</h2>
+<div class="fi"><label>Tone</label><div class="row" id="tng"></div></div>
+<div class="fi"><label for="fx">Your message</label><textarea id="fx" maxlength="150" oninput="S.x=this.value;draw()"></textarea></div>
+<p class="hint">Choosing who and a tone fills this in. A line only the two of you would get is worth more than any template.</p>
+<div class="fi"><label>Handwriting</label><div class="row" id="nfg"></div></div></section>
+
+<section class="pn"><h2>My resolutions</h2>
+<div class="fi"><label>Tap an idea to add it</label><div class="row" id="mpg"></div></div>
+<div id="rts"></div>
+<p class="hint">Up to three. Small and specific resolutions are the ones that survive January.</p></section>
+
+<section class="pn"><h2>Hopes and highlights</h2>
+<div class="fi"><label>Hoping for you (pick up to 3)</label><div class="row" id="mig"></div></div>
+<div class="fi"><label for="fmm">Best moment of this year (optional)</label><input type="text" id="fmm" maxlength="40" placeholder="our trip to Goa" oninput="S.mm=this.value;draw()"></div>
+<div class="fi"><label>Countdown to New Year</label><div class="row" id="cdg"></div></div>
+<p class="hint">The best moment shows on the clock and notebook styles. The countdown refreshes daily on the card they open, and goes away after 1 January.</p></section>
+
+<section class="pn"><h2>Card style</h2>
+<div class="fi"><label>Format</label><div class="row" id="fmg"></div></div>
+<div class="fi"><label>Colours</label><div class="row" id="thg"></div></div></section>
+
+<section class="pn"><h2>Send it</h2>
+<div class="fi"><label for="frs">Your WhatsApp (so they can reply)</label><input type="tel" id="frs" maxlength="15" placeholder="With country code, e.g. 919876543210" oninput="S.rs=this.value"></div>
+<p class="hint">They can wish you back, offer to keep you on track, or plan a celebration.</p>
+<div class="fi"><input type="text" id="lk" readonly aria-label="Share link" value="Tap “Get link” to create it"></div>
+<div class="row" style="margin-bottom:14px"><button class="bt" onclick="getLink()">Get link</button><button class="bt o" onclick="copyLink()">Copy</button><a class="bt o" id="wa" href="#" target="_blank" rel="noopener" onclick="getLink()">WhatsApp</a></div></section>
+</div>
+</main>
+<button class="bt" id="fb" onclick="scrollTo({top:0,behavior:'smooth'})">🎆 Preview</button>
+<footer>Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a> | <a href="https://project.wondermayank.in/thundertechnology/" target="_blank" rel="noopener">THunderTechnology</a><br>© 2026 THunderTechnology</footer>
+</div>
+
+<div id="ps">
+<div class="ov" id="ov"><h2 id="oh">Someone is counting down with you</h2>
+<button class="ck" id="ckb" aria-label="Tap to reach midnight" onclick="midnight()"><span id="tm">11:59</span></button>
+<p>Tap to reach midnight</p></div>
+<div class="s1" id="s1">A new year wish for you</div>
+<div class="rv"><div class="stage" id="stg2"><div class="card" id="card2"></div></div></div>
+<div class="rp" id="rp" hidden><p>Send a wish back and start the year together.</p>
+<div class="row" style="justify-content:center"><a class="bt" id="r1" target="_blank" rel="noopener" href="#">🥂 Happy New Year</a><a class="bt" id="r2" target="_blank" rel="noopener" href="#">🎯 Let’s do it together</a><a class="bt" id="r3" target="_blank" rel="noopener" href="#">🎉 Let’s celebrate soon</a></div></div>
+<div class="row" style="justify-content:center;margin:20px 14px 0"><button class="bt o" onclick="dl($('card2'))">⬇ PNG</button><a class="bt o" href="?">Make one too</a></div>
+<footer style="margin-top:30px">Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a></footer>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const NY=()=>{const n=new Date();return n.getMonth()>=6?n.getFullYear()+1:n.getFullYear()};
+const WH=['Family','Friends','Partner','Colleague','Everyone'];
+const TN=['🥂 Cheerful','😄 Funny','🌱 Hopeful','🗣️ Hinglish'];
+const GR=['Happy New Year','Welcome '+NY(),'New Year, New Beginnings','Cheers to '+NY()];
+const MO=[['🎆','Fireworks'],['🥂','Cheers'],['🎉','Party'],['🕛','Midnight'],['✨','Sparkle'],['🎇','Sparklers']];
+const MS=[
+['Wishing you and our family a New Year filled with good health, happiness and plenty of reasons to celebrate together.','May this year bring you more cake, less stress, and a family WhatsApp group that finally learns how to mute itself.','I hope the new year brings you peace, strength and everything your heart has been quietly hoping for. I am always with you.','Naya saal aapke aur parivaar ke liye khushiyan, sehat aur sukoon laaye. Hamesha saath rahein, yahi dua hai.'],
+['Happy New Year! Thank you for being there through everything. Here is to more adventures, more laughs and more of us.','New year, same me, but with slightly better excuses. Thank you for putting up with me. Cheers to another year of chaos!','I hope this year is kinder to you than the last. You deserve every good thing coming your way. I am cheering for you.','Naya saal mubarak yaar! Purane saal ki yaadein saath le chalenge, aur naye saal mein dher saari masti karenge.'],
+['Happy New Year, my love! Thank you for making this year special. I cannot wait to see what we create together next.','My resolution is to love you even more, and to steal fewer of your fries. Let us see which one I keep. Happy New Year!','I hope this year gives us more time, more laughter and more quiet mornings together. Whatever comes, I choose you.','Naya saal mubarak, meri jaan! Tumhare saath har saal khaas lagta hai. Is saal bhi hum saath hasenge, saath badhenge.'],
+['Happy New Year! Thank you for a great year of teamwork. Wishing you success, good health and a wonderful year ahead.','Happy New Year! May your meetings be short, your deadlines be kind and your coffee never run out.','I hope the new year brings you growth, balance and good news. Thank you for being a great person to work with.','Aapko aur aapke parivaar ko Naya Saal mubarak! Is saal ke saath ke liye shukriya. Aage ka safar aur badhiya ho.'],
+['Happy New Year! May this year bring you joy, good health and many moments worth celebrating. Cheers to fresh beginnings.','Happy New Year! May your resolutions last longer than the first week of January. Mine usually last till Tuesday.','A new year is a fresh page. I hope yours is filled with good people, small joys and the courage to start again.','Aap sabko Naye Saal ki dher saari shubhkaamnayein! Naya saal nayi umeed, nayi khushiyan aur naye sapne laaye.']];
+const PRM=['Read more books','Exercise regularly','Call home more','Learn something new','Save a little each month','Sleep on time','Be kinder to myself'];
+const OFF=[{e:'💪',n:'Good health'},{e:'🌟',n:'Success'},{e:'😊',n:'Happiness'},{e:'❤️',n:'Love'},{e:'🕊️',n:'Peace'},{e:'🧳',n:'Adventure'}];
+const CDO=['⏳ Show countdown','Hide it'];
+const FM=['🎆 Greeting card','🕛 Midnight clock','📓 Resolutions'];
+const DIM=[[400,520],[400,520],[540,380]];
+const L1='rgba(255,255,255,.72)',D1='rgba(255,255,255,.1)';
+const TH=[
+{n:'Midnight',a:'#0e1530',b:'#1d2a5c',ink:'#fff4d6',ac:'#f5c451',sk:'#ff6fae',pt:'#0e1530',bb:D1},
+{n:'Champagne',a:'#fff8e1',b:'#f5deaa',ink:'#3a2a0c',ac:'#b8860b',sk:'#c2185b',pt:'#fff',bb:L1},
+{n:'Rose gold',a:'#ffe9e3',b:'#f7c6bc',ink:'#4a2230',ac:'#b76e79',sk:'#6a4c93',pt:'#fff',bb:L1},
+{n:'Aurora',a:'#0d2a3a',b:'#134e5e',ink:'#e6fff5',ac:'#7af0c0',sk:'#ffd166',pt:'#0d2a3a',bb:D1},
+{n:'Violet',a:'#2a1458',b:'#5b2a9c',ink:'#fdf1ff',ac:'#ffd166',sk:'#ff8ad8',pt:'#2a1458',bb:D1},
+{n:'Ivory',a:'#fbf8f1',b:'#e8e2d0',ink:'#1c2541',ac:'#c9a227',sk:'#1c2541',pt:'#fff',bb:L1}];
+const NF=[["'Dancing Script',cursive",.95,700,'normal'],["'Caveat',cursive",1.15,500,'normal'],["'Playfair Display',serif",.76,500,'italic']];
+let S={who:0,tn:0,fm:0,th:0,nf:0,gr:0,mo:0,to:'',fr:'',x:MS[0][0],rt:['','',''],mm:'',ms:[],cd:1,rs:''};
+
+function cdn(on){
+ if(!on)return'';
+ const n=new Date();n.setHours(0,0,0,0);
+ const y=NY(),d=Math.round((new Date(y,0,1)-n)/864e5);
+ if(d<0)return'';
+ return d===0?'It’s New Year’s Day! 🎆':d===1?'Tomorrow is a new year ✨':d+' days to '+y}
+
+const burst=(cx,cy,r,col)=>{let s='';for(let i=0;i<12;i++){const a=i*Math.PI/6,c=Math.cos(a),n=Math.sin(a);
+ s+=`<line x1="${(cx+c*r*.35).toFixed(1)}" y1="${(cy+n*r*.35).toFixed(1)}" x2="${(cx+c*r*.78).toFixed(1)}" y2="${(cy+n*r*.78).toFixed(1)}" stroke="${col}" stroke-width="2.4" stroke-linecap="round"/><circle cx="${(cx+c*r).toFixed(1)}" cy="${(cy+n*r).toFixed(1)}" r="2.4" fill="${col}"/>`}return s};
+const star=(x,y,s,col)=>`<path d="M${x} ${y-s}L${x+s*.3} ${y-s*.3}L${x+s} ${y}L${x+s*.3} ${y+s*.3}L${x} ${y+s}L${x-s*.3} ${y+s*.3}L${x-s} ${y}L${x-s*.3} ${y-s*.3}Z" fill="${col}"/>`;
+
+function clock(T){
+ let t='';for(let i=0;i<12;i++){const a=i*Math.PI/6,l=i%3===0?14:8;
+  t+=`<line x1="${(178+Math.sin(a)*54).toFixed(1)}" y1="${(70-Math.cos(a)*54).toFixed(1)}" x2="${(178+Math.sin(a)*(54-l)).toFixed(1)}" y2="${(70-Math.cos(a)*(54-l)).toFixed(1)}" stroke="${T.ink}" stroke-width="${i%3===0?3:1.6}" stroke-linecap="round"/>`}
+ return `<svg width="356" height="140" viewBox="0 0 356 140" style="flex:none"><circle cx="178" cy="70" r="64" fill="rgba(255,255,255,.14)" stroke="${T.ac}" stroke-width="5"/>${t}`
+  +`<line x1="178" y1="70" x2="178" y2="26" stroke="${T.ink}" stroke-width="4" stroke-linecap="round"/><line x1="178" y1="70" x2="178" y2="42" stroke="${T.sk}" stroke-width="6" stroke-linecap="round"/><circle cx="178" cy="70" r="6" fill="${T.ac}"/>`
+  +star(50,36,10,T.ac)+star(308,28,12,T.sk)+star(86,112,8,T.sk)+star(276,108,9,T.ac)+star(24,86,6,T.ink)+star(334,78,6,T.ink)+`</svg>`}
+
+function drawCard(c,D){
+ const T=TH[D.th],[W,H]=DIM[D.fm],[hf,k,fw,fst]=NF[D.nf],L=D.x.length,mo=MO[D.mo],gr=GR[D.gr],y=NY();
+ c.dataset.fm=D.fm;c.style.width=W+'px';c.style.height=H+'px';
+ ['ink','ac','sk','a','b','bb','pt'].forEach(n=>c.style.setProperty('--'+n,T[n]));
+ c.style.background=`linear-gradient(165deg,${T.a},${T.b})`;c.style.color=T.ink;c.style.fontFamily=hf;c.style.fontWeight=fw;c.style.fontStyle=fst;
+ const to=D.to||'',fr=D.fr||'',cd=cdn(D.cd),mi=D.ms.map(i=>OFF[i]),rt=D.rt.filter(Boolean).slice(0,3);
+ const pills=mi.length?`<div class="tps">`+mi.map(o=>`<span class="pp">${o.e} ${esc(o.n)}</span>`).join('')+`</div>`:'';
+ const cdp=cd?`<div class="tps"><span class="pl">${esc(cd)}</span></div>`:'';
+ const sig=fr?'— '+esc(fr):'';
+ const list=z=>rt.map(p=>`<div class="mi" style="font-size:${Math.round(z*k)}px"><i class="bx"></i><span>${esc(p)}</span></div>`).join('');
+ const hsz=Math.round((gr.length>18?25:34)*(fst==='italic'?1:1));
+ let h='';
+ if(D.fm===0){
+  const fs=Math.round((L>110?19:L>80?21:23)*k);
+  h=`<svg width="400" height="100" viewBox="0 0 400 100" style="position:absolute;left:0;top:10px">${burst(62,50,40,T.ac)}${burst(338,46,36,T.sk)}${burst(128,24,16,T.sk)}${burst(280,76,16,T.ac)}</svg>`
+   +`<div class="in c" style="padding:16px 28px 22px"><div style="font-size:54px;line-height:1;height:78px;display:grid;place-items:center">${mo[0]}</div>`
+   +`<div class="rm">Dear ${esc(to||'you')},</div><div class="hd" style="font-size:${hsz}px">${esc(gr)}</div>`
+   +`<div class="msg" style="font-size:${fs}px">${esc(D.x)}</div>`
+   +(rt.length?`<div class="rm">My resolutions</div>${list(17)}`:'')
+   +(mi.length?`<div class="rm">Hoping for you…</div>${pills}`:'')+cdp
+   +`<div class="sig" style="font-size:${Math.round(30*k)}px;margin-top:auto">${sig}</div></div>`;
+ }else if(D.fm===1){
+  const fs=Math.round((L>110?19:L>80?21:23)*k);
+  const who=[to?'For '+esc(to):'',fr?'From '+esc(fr):''].filter(Boolean).join(' · ');
+  h=`<div class="in c" style="padding:22px 22px 18px"><div class="hd" style="font-size:${hsz+2}px">${esc(gr)}</div>${clock(T)}`
+   +`<div class="msg" style="font-size:${fs}px">${esc(D.x)}</div>`
+   +(D.mm?`<div class="sm"><b>Best of ${y-1}</b> ${esc(D.mm)}</div>`:'')
+   +(rt.length?`<div class="sm"><b>Resolutions</b> ${rt.map(esc).join(' · ')}</div>`:'')
+   +pills+cdp
+   +`<div class="sig" style="font-size:${Math.round(26*k)}px;margin-top:auto">${who}</div></div>`;
+ }else{
+  const fs=Math.round((L>110?16:L>80?17:19)*k);
+  const items=rt.length?list(17):[0,1,2].map(()=>`<div class="mi" style="min-height:22px"><i class="bx"></i></div>`).join('');
+  h=`<div class="tk"><div class="sp"><i class="ho"></i><i class="ho"></i><i class="ho"></i><i class="ho"></i><i class="ho"></i></div>`
+   +`<div class="tb"><div class="rm">${to?'For '+esc(to):'A note'}${fr?' · from '+esc(fr):''}</div>`
+   +`<div class="hd" style="font-size:${Math.round(26)}px">My resolutions for ${y}</div>${items}`
+   +`<div class="msg" style="font-size:${fs}px;margin-top:4px">${esc(D.x)}</div>`
+   +(mi.length?`<div class="sm"><b>Hoping for you</b> ${mi.map(o=>o.e+' '+esc(o.n)).join(' · ')}</div>`:'')
+   +(D.mm?`<div class="sm"><b>Best of ${y-1}</b> ${esc(D.mm)}</div>`:'')
+   +(cd?`<div class="tps" style="margin-top:auto"><span class="pl">${esc(cd)}</span></div>`:'')+`</div></div>`;
+ }
+ c.innerHTML=h;
+}
+function fit(c,s){const[w,h]=DIM[+c.dataset.fm||0];
+ s=s||Math.min(1.1,c.parentElement.parentElement.clientWidth/w,(c.id==='card'&&innerWidth>=900)?(innerHeight-130)/h:9);
+ c.style.transform=`scale(${s})`;const p=c.parentElement;p.style.width=w*s+'px';p.style.height=h*s+'px'}
+
+/* maker */
+function draw(){drawCard($('card'),S);mark();fit($('card'))}
+function mark(){
+ [['whg',S.who],['tng',S.tn],['nfg',S.nf],['fmg',S.fm],['thg',S.th],['grg',S.gr],['mog',S.mo],['cdg',S.cd?0:1]].forEach(([id,v])=>[...$(id).children].forEach((n,i)=>n.classList.toggle('on',i===v)));
+ [...$('mig').children].forEach((n,i)=>n.classList.toggle('on',S.ms.includes(i)))}
+function setMsg(){S.x=MS[S.who][S.tn];$('fx').value=S.x}
+function setWho(i){S.who=i;setMsg();draw()}
+function setTn(i){S.tn=i;setMsg();draw()}
+function addRt(i){let k=S.rt.findIndex(p=>!p);if(k<0)k=2;S.rt[k]=PRM[i];$('rt'+k).value=PRM[i];draw()}
+function togMi(i){const j=S.ms.indexOf(i);if(j>=0)S.ms.splice(j,1);else{if(S.ms.length>=3){alert('Pick up to 3.');return}S.ms.push(i)}draw()}
+function build(){
+ $('whg').innerHTML=WH.map((n,i)=>`<button class="cp" onclick="setWho(${i})">${n}</button>`).join('');
+ $('tng').innerHTML=TN.map((n,i)=>`<button class="cp" onclick="setTn(${i})">${n}</button>`).join('');
+ $('grg').innerHTML=GR.map((n,i)=>`<button class="cp" onclick="S.gr=${i};draw()">${esc(n)}</button>`).join('');
+ $('mog').innerHTML=MO.map(([e,n],i)=>`<button class="cp" onclick="S.mo=${i};draw()">${e} ${n}</button>`).join('');
+ $('nfg').innerHTML=NF.map(([f,,w,st],i)=>`<button class="cp" style="font-family:${f};font-weight:${w};font-style:${st};font-size:1.15rem" onclick="S.nf=${i};draw()">Happy New Year</button>`).join('');
+ $('mpg').innerHTML=PRM.map((n,i)=>`<button class="cp" onclick="addRt(${i})">${n}</button>`).join('');
+ $('rts').innerHTML=S.rt.map((p,i)=>`<div class="pr"><input type="text" id="rt${i}" maxlength="30" placeholder="Resolution ${i+1}, e.g. Read more books" aria-label="Resolution ${i+1}" value="${esc(p)}" oninput="S.rt[${i}]=this.value;draw()"></div>`).join('');
+ $('mig').innerHTML=OFF.map((o,i)=>`<button class="cp" onclick="togMi(${i})">${o.e} ${o.n}</button>`).join('');
+ $('cdg').innerHTML=CDO.map((n,i)=>`<button class="cp" onclick="S.cd=${i===0?1:0};draw()">${n}</button>`).join('');
+ $('fmg').innerHTML=FM.map((n,i)=>`<button class="cp" onclick="S.fm=${i};draw()">${n}</button>`).join('');
+ $('thg').innerHTML=TH.map((t,i)=>`<button class="sw" style="background:linear-gradient(135deg,${t.a},${t.b})" title="${t.n}" aria-label="${t.n}" onclick="S.th=${i};draw()"></button>`).join('');
+ $('fx').value=S.x;draw()}
+
+/* share link */
+const enc=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const dec=s=>JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g,'+').replace(/_/g,'/')))));
+function getLink(){
+ const{who,fm,th,nf,gr,mo,to,fr,x,rt,mm,ms,cd,rs}=S;
+ const u=location.origin+location.pathname+'?view=1&d='+enc({who,fm,th,nf,gr,mo,to,fr,x,rt,mm,ms,cd,rs});
+ $('lk').value=u;$('wa').href='https://wa.me/?text='+encodeURIComponent('🎆 I have a little New Year wish for you. Tap to reach midnight: '+u)}
+function copyLink(){getLink();navigator.clipboard?.writeText($('lk').value).then(()=>alert('Link copied!'),()=>{$('lk').select();document.execCommand('copy')})}
+
+/* download */
+async function dl(c){
+ await document.fonts.ready;fit(c,1);
+ try{const cv=await html2canvas(c,{scale:3,useCORS:true,backgroundColor:null,logging:false});
+  const a=document.createElement('a');a.download='new-year-card.png';a.href=cv.toDataURL('image/png');a.click()}
+ catch(e){alert('Could not create the PNG. Please try again.')}
+ fit(c)}
+
+/* fireworks */
+function fw(){
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ const cv=$('cv'),x=cv.getContext('2d'),W=cv.width=innerWidth,H=cv.height=innerHeight,C=['#f5c451','#ff6fae','#7af0c0','#8ea2ff','#fff4d6'];cv.style.display='block';
+ const rk=[],ps=[];
+ const launch=()=>rk.push({x:W*(.15+Math.random()*.7),y:H,ty:H*(.15+Math.random()*.3),vy:-(9+Math.random()*3),c:C[Math.random()*5|0]});
+ [0,350,700,1050,1400].forEach(t=>setTimeout(launch,t));
+ let f=0;(function d(){x.clearRect(0,0,W,H);
+  for(let i=rk.length-1;i>=0;i--){const r=rk[i];r.y+=r.vy;x.globalAlpha=1;x.fillStyle=r.c;x.beginPath();x.arc(r.x,r.y,2.5,0,7);x.fill();
+   if(r.y<=r.ty){for(let j=0;j<64;j++){const a=Math.random()*6.283,s=1.5+Math.random()*4.5;ps.push({x:r.x,y:r.y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,l:80,c:r.c})}rk.splice(i,1)}}
+  for(let i=ps.length-1;i>=0;i--){const p=ps[i];p.x+=p.vx;p.y+=p.vy;p.vy+=.05;p.vx*=.985;p.l--;if(p.l<=0){ps.splice(i,1);continue}
+   x.globalAlpha=p.l/80;x.fillStyle=p.c;x.beginPath();x.arc(p.x,p.y,2.2,0,7);x.fill()}
+  if(++f<300)requestAnimationFrame(d);else cv.style.display='none'})()}
+
+/* share page */
+function midnight(){
+ const o=$('ov');if(o.classList.contains('on'))return;o.classList.add('on');
+ $('tm').textContent='12:00';fw();
+ setTimeout(()=>o.classList.add('go'),2200);setTimeout(()=>{o.style.display='none';fit($('card2'))},3100)}
+function init(){
+ const q=new URLSearchParams(location.search);
+ if(q.get('view')){
+  let d={};try{d=dec(q.get('d')||'')}catch(e){}
+  const s=(v,n)=>String(v||'').slice(0,n),ix=(v,a)=>Number.isInteger(v)&&v>=0&&v<a.length?v:0;
+  const D={who:ix(d.who,WH),fm:ix(d.fm,DIM),th:ix(d.th,TH),nf:ix(d.nf,NF),gr:ix(d.gr,GR),mo:ix(d.mo,MO),to:s(d.to,24),fr:s(d.fr,24),x:s(d.x,150),mm:s(d.mm,40),
+   rt:(Array.isArray(d.rt)?d.rt.slice(0,3):[]).map(p=>s(p,30)),
+   ms:[...new Set((Array.isArray(d.ms)?d.ms:[]).filter(i=>Number.isInteger(i)&&i>=0&&i<OFF.length))].slice(0,3),
+   cd:d.cd===0?0:1,rs:String(d.rs||'').replace(/\D/g,'').slice(0,15)};
+  $('oh').textContent=D.fr?D.fr+' is counting down with you':'Someone is counting down with you';
+  $('s1').textContent=D.fr?D.fr+' wishes you a happy '+NY():'A new year wish for you';
+  if(D.rs.length>7){
+   const hi='Hi'+(D.fr?' '+D.fr:'')+'! I got your card',u=t=>'https://wa.me/'+D.rs+'?text='+encodeURIComponent(t);
+   $('r1').href=u(hi+'. Happy New Year to you too! 🥂');
+   $('r2').href=u(hi+'. Let’s keep each other on track this year! 🎯');
+   $('r3').href=u(hi+'. Thank you! Let’s catch up and celebrate soon. 🎉');
+   $('rp').hidden=false}
+  $('pm').style.display='none';$('ps').classList.add('show');
+  drawCard($('card2'),D);fit($('card2'));document.title='A new year wish for you 🎆';
+  document.fonts.ready.then(()=>fit($('card2')));
+ }else build()}
+addEventListener('resize',()=>{fit($('card'));fit($('card2'))});
+init();
+</script>
+</body>
+</html>

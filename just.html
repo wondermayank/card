@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Just Because Card Maker — Send a Smile, No Reason Needed | Wondermayank</title>
+<meta name="description" content="Make a free “just because” card: pick a smiley, sunburst or speech-bubble style, write a cheerful note, add little treats, and share it as a face they cheer up with one tap. No sign-up, no reason needed.">
+<meta name="keywords" content="just because card maker, send a smile, cheer up card, random act of kindness card, just because message, free e-card, smile card, wondermayank cards">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","@id":"https://project.wondermayank.in/love/card/just#app","name":"Just Because Card Maker","url":"https://project.wondermayank.in/love/card/just","description":"A free just-because card maker with smiley, sunburst and speech-bubble styles, a reason line, little treats, a share link that opens as a face you cheer up with a tap, and PNG download.","applicationCategory":"LifestyleApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"author":{"@type":"Person","name":"Wondermayank","url":"https://about.wondermayank.in"},"isPartOf":{"@type":"WebSite","name":"Project Wondermayank","url":"https://project.wondermayank.in/"}},
+{"@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Project Wondermayank","item":"https://project.wondermayank.in/"},
+{"@type":"ListItem","position":2,"name":"Love & Greeting Cards Studio","item":"https://project.wondermayank.in/love"},
+{"@type":"ListItem","position":3,"name":"Card Studio","item":"https://project.wondermayank.in/love/card"},
+{"@type":"ListItem","position":4,"name":"Just Because Card Maker","item":"https://project.wondermayank.in/love/card/just"}]}]}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Caveat:wght@600;700&family=Gochi+Hand&display=swap" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<style>
+:root{--ink:#2b2417;--yl:#ffd93d;--co:#e8553a}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:hidden}
+body{font-family:'Fredoka',system-ui,sans-serif;font-weight:500;font-size:15px;color:var(--ink);background-color:var(--yl);background-image:radial-gradient(#ffe97a 3.5px,transparent 4px);background-size:30px 30px;min-height:100vh;overflow-x:hidden}
+button{font-family:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+[hidden]{display:none!important}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 22px}
+.brand{font-weight:700;font-size:1.4rem}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:10px 20px;border:2.5px solid var(--ink);border-radius:50px;background:var(--co);color:#fff;font-weight:600;font-size:.92rem;text-decoration:none;box-shadow:3px 3px 0 var(--ink)}
+.bt:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.bt.o{background:#fff;color:var(--ink)}
+.hero{text-align:center;padding:30px 18px 8px}
+.hero h1{font-weight:700;font-size:clamp(2.4rem,8vw,4.4rem);line-height:1.05}
+.hero p{max-width:500px;margin:14px auto 0;line-height:1.55}
+.wrap{max-width:1100px;margin:0 auto;padding:22px 14px 90px;display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+.wrap>*{min-width:0}
+@media(min-width:900px){.wrap{grid-template-columns:440px minmax(0,1fr)}.pv{position:sticky;top:14px;align-self:start}#fb{display:none!important}}
+.fm{display:flex;flex-direction:column;gap:18px}
+.pn{background:#fff;border:2.5px solid var(--ink);border-radius:22px;box-shadow:5px 5px 0 var(--ink);padding:20px 20px 8px}
+.pn h2{font-weight:600;font-size:1.25rem;margin-bottom:12px}
+.fi{margin-bottom:14px}.fi>label{display:block;font-size:.82rem;margin-bottom:5px;opacity:.8}
+input[type=text],input[type=tel],textarea{width:100%;padding:10px 14px;border:2px solid var(--ink);border-radius:14px;font:inherit;background:#fff;color:var(--ink)}
+textarea{resize:vertical;min-height:90px;line-height:1.45}
+input:focus,textarea:focus{outline:none;box-shadow:0 0 0 4px rgba(232,85,58,.3)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.cp{padding:7px 14px;border:2px solid var(--ink);border-radius:50px;background:#fff;font-weight:600;font-size:.86rem}
+.cp.on{background:var(--yl)}
+.sw{width:42px;height:42px;border-radius:50%;border:3px solid var(--ink)}
+.sw.on{box-shadow:0 0 0 3px #fff,0 0 0 6px var(--co)}
+.hint{font-size:.82rem;opacity:.75;margin:-4px 0 14px;line-height:1.45}
+.lbl{text-align:center;font-weight:700;font-size:1.2rem;margin-bottom:12px}
+.stage{margin:0 auto;overflow:hidden;border:3px solid var(--ink);border-radius:14px;box-shadow:6px 6px 0 var(--ink);background:#fff}
+.pv .row{justify-content:center;margin-top:22px}
+#fb{position:fixed;right:14px;bottom:14px;z-index:50}
+/* card */
+.card{position:relative;overflow:hidden;transform-origin:0 0}
+.in{position:absolute;inset:0;padding:22px;display:flex;flex-direction:column;gap:8px}
+.in.c{align-items:center;text-align:center}
+.hd{line-height:1.05}.msg{line-height:1.2}.sig{line-height:1.1}
+.ft{margin-top:auto;display:flex;flex-direction:column;align-items:center}
+.sm{font-family:'Fredoka',sans-serif;font-weight:600;font-size:12px;line-height:1.3}
+.bq{display:inline-block;background:#fff;color:var(--ink);border:2px solid var(--ink);border-radius:50px;padding:2px 14px;font-family:'Fredoka',sans-serif;font-weight:600;font-size:13px;transform:rotate(-2deg)}
+.rib{background:var(--ac);color:#fff;font-family:'Fredoka',sans-serif;font-weight:700;border:2.5px solid #2b2417;border-radius:12px;padding:3px 18px;transform:rotate(-3deg);box-shadow:3px 3px 0 #2b2417}
+.lab{background:#fff;color:#2b2417;border:2.5px solid #2b2417;border-radius:18px;padding:12px 16px;box-shadow:4px 4px 0 #2b2417;width:100%;text-align:left;display:flex;flex-direction:column;gap:6px}
+.lab.t{transform:rotate(-1.5deg)}
+.lab.sp{position:relative;flex:1;align-items:flex-start}
+.lab.sp::before{content:'';position:absolute;left:-12px;top:60px;width:20px;height:20px;background:#fff;border-left:2.5px solid #2b2417;border-bottom:2.5px solid #2b2417;transform:rotate(45deg)}
+.tps{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+.stk{width:36px;height:36px;border-radius:50%;background:#fff;border:2px solid #2b2417;display:grid;place-items:center;font-size:19px;line-height:1}
+/* share */
+#ps{display:none;min-height:100vh;flex-direction:column;align-items:center;text-align:center;padding-bottom:30px}
+#ps.show{display:flex}
+.s1{font-weight:700;font-size:clamp(1.8rem,6vw,2.8rem);line-height:1.15;max-width:620px;margin:28px 16px 16px}
+.rv{width:min(560px,94vw)}
+.ov{position:fixed;inset:0;z-index:90;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;background-color:var(--yl);background-image:radial-gradient(#ffe97a 3.5px,transparent 4px);background-size:30px 30px;padding:20px;text-align:center}
+.ov h2{font-weight:700;font-size:clamp(1.8rem,6vw,2.6rem)}
+.ov.go{opacity:0;pointer-events:none;transition:opacity .7s}
+.fc{background:none;border:0;padding:10px}
+.fc svg{display:block;width:min(240px,62vw);height:auto;animation:wb 2.6s ease-in-out infinite}
+@keyframes wb{50%{transform:translateY(-10px) rotate(-3deg)}}
+.m1,.ch{display:none}
+.on .m0{display:none}.on .m1,.on .ch{display:inline}
+.on .fc svg{animation:pop .6s}
+@keyframes pop{40%{transform:scale(1.25)}}
+#cv{position:fixed;inset:0;pointer-events:none;z-index:99;display:none}
+footer{text-align:center;padding:22px 14px;font-size:.9rem;margin-top:auto;width:100%;background:#fff;border-top:2.5px solid var(--ink)}
+footer a{color:#c8402a}
+@media(prefers-reduced-motion:reduce){.fc svg,.on .fc svg{animation:none}.ov.go{transition:none}}
+</style>
+<!-- SEO / AEO / GEO / AIO / SXO Meta Tags -->
+<link rel="canonical" href="https://project.wondermayank.in/love/card/just">
+<link rel="alternate" hreflang="en-IN" href="https://project.wondermayank.in/love/card/just">
+<link rel="alternate" hreflang="x-default" href="https://project.wondermayank.in/love/card/just">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow">
+<meta name="author" content="Mayank (Wondermayank)">
+<meta name="publisher" content="Project Wondermayank">
+<meta name="geo.region" content="IN-MP">
+<meta name="geo.placename" content="Sironj, Madhya Pradesh, India">
+<meta name="geo.position" content="24.1016;77.6908">
+<meta name="ICBM" content="24.1016, 77.6908">
+<meta name="language" content="English">
+<meta http-equiv="content-language" content="en-IN">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Project Wondermayank">
+<meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://project.wondermayank.in/love/card/just">
+<meta property="og:title" content="Just Because Card Maker — Send a Smile, No Reason Needed | Wondermayank">
+<meta property="og:description" content="Make a free “just because” card: pick a smiley, sunburst or speech-bubble style, write a cheerful note, add little treats, and share it as a face they cheer up with one tap. No sign-up, no reason needed.">
+<meta property="og:image" content="https://project.wondermayank.in/img/og-love-card-just.png">
+<meta property="og:image:secure_url" content="https://project.wondermayank.in/img/og-love-card-just.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Just Because Card Maker — Send a Smile, No Reason Needed | Wondermayank">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@wondermayankx">
+<meta name="twitter:creator" content="@wondermayankx">
+<meta name="twitter:title" content="Just Because Card Maker — Send a Smile, No Reason Needed | Wondermayank">
+<meta name="twitter:description" content="Make a free “just because” card: pick a smiley, sunburst or speech-bubble style, write a cheerful note, add little treats, and share it as a face they cheer up with one tap. No sign-up, no reason needed.">
+<meta name="twitter:image" content="https://project.wondermayank.in/img/og-love-card-just.png">
+<meta name="twitter:image:alt" content="Just Because Card Maker — Send a Smile, No Reason Needed | Wondermayank">
+<link rel="alternate" type="text/plain" title="LLMs Index" href="https://project.wondermayank.in/llms.txt">
+<link rel="alternate" type="text/plain" title="LLMs Full Context" href="https://project.wondermayank.in/llms-full.txt">
+<link rel="alternate" type="text/plain" title="AI Crawler Policy" href="https://project.wondermayank.in/ai.txt">
+<script type="application/ld+json" data-schema="heavy">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://project.wondermayank.in/#website", "url": "https://project.wondermayank.in/", "name": "Project Wondermayank", "inLanguage": "en-IN", "publisher": {"@id": "https://project.wondermayank.in/#org"}}, {"@type": "Organization", "@id": "https://project.wondermayank.in/#org", "name": "Project Wondermayank", "url": "https://project.wondermayank.in/", "logo": {"@type": "ImageObject", "url": "https://project.wondermayank.in/favicon.svg"}, "founder": {"@id": "https://wondermayank.in/#person"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "Person", "@id": "https://wondermayank.in/#person", "name": "Mayank", "alternateName": "Wondermayank", "url": "https://wondermayank.in/", "jobTitle": "Founder & Developer", "address": {"@type": "PostalAddress", "addressLocality": "Sironj", "addressRegion": "Madhya Pradesh", "addressCountry": "IN"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "ImageObject", "@id": "https://project.wondermayank.in/love/card/just#primaryimage", "url": "https://project.wondermayank.in/img/og-love-card-just.png", "contentUrl": "https://project.wondermayank.in/img/og-love-card-just.png", "width": 1200, "height": 630, "caption": "Just Because Card Maker"}, {"@type": "WebPage", "@id": "https://project.wondermayank.in/love/card/just#webpage", "url": "https://project.wondermayank.in/love/card/just", "name": "Just Because Card Maker — Send a Smile, No Reason Needed | Wondermayank", "description": "Make a free “just because” card: pick a smiley, sunburst or speech-bubble style, write a cheerful note, add little treats, and share it as a face they cheer up with one tap. No sign-up, no reason needed.", "keywords": "just because card maker, send a smile, cheer up card, random act of kindness card, just because message, free e-card, smile card, wondermayank cards", "inLanguage": "en-IN", "dateModified": "2026-12-02", "isPartOf": {"@id": "https://project.wondermayank.in/#website"}, "primaryImageOfPage": {"@id": "https://project.wondermayank.in/love/card/just#primaryimage"}, "breadcrumb": {"@id": "https://project.wondermayank.in/love/card/just#breadcrumb"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", "h2", ".hero-sub", ".aeo-geo-guide p"]}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}, "mainEntity": {"@id": "https://project.wondermayank.in/love/card/just#app"}}, {"@type": "BreadcrumbList", "@id": "https://project.wondermayank.in/love/card/just#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://project.wondermayank.in/"}, {"@type": "ListItem", "position": 2, "name": "Love", "item": "https://project.wondermayank.in/love"}, {"@type": "ListItem", "position": 3, "name": "Card", "item": "https://project.wondermayank.in/love/card"}, {"@type": "ListItem", "position": 4, "name": "Just", "item": "https://project.wondermayank.in/love/card/just"}]}, {"@type": "WebApplication", "@id": "https://project.wondermayank.in/love/card/just#app", "name": "Just Because Card Maker", "url": "https://project.wondermayank.in/love/card/just", "description": "Make a free “just because” card: pick a smiley, sunburst or speech-bubble style, write a cheerful note, add little treats, and share it as a face they cheer up with one tap. No sign-up, no reason needed.", "applicationCategory": "LifestyleApplication", "applicationSubCategory": "Love Web Application", "operatingSystem": "Any (Web Browser)", "browserRequirements": "Requires JavaScript. Requires HTML5.", "inLanguage": "en-IN", "isAccessibleForFree": true, "featureList": ["Wondermayank tool — 100% free and ad-free", "No ads, no popups, and no sign-up required", "Runs client-side in your browser for privacy", "Works on desktop and mobile browsers"], "image": {"@id": "https://project.wondermayank.in/love/card/just#primaryimage"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock"}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}}]}</script>
+</head>
+<body>
+<canvas id="cv"></canvas>
+
+<div id="pm">
+<nav class="top"><div class="brand">😊 Just Because</div><a class="bt o" href="https://project.wondermayank.in/love/card">Other Cards</a></nav>
+<header class="hero">
+<h1>Send a smile. No reason needed.</h1>
+<p>Pick a style, write something cheerful, add a treat or two, and send it as a face they cheer up with one tap.</p>
+</header>
+<main class="wrap">
+<aside class="pv">
+<div class="lbl">Your card</div>
+<div class="stage" id="stg"><div class="card" id="card"></div></div>
+<div class="row"><button class="bt" onclick="dl($('card'))">⬇ Download PNG</button></div>
+</aside>
+
+<div class="fm">
+<section class="pn"><h2>Who’s getting a smile?</h2>
+<div class="fi"><div class="row" id="whg"></div></div>
+<div class="g2"><div class="fi"><label for="fto">Their name</label><input type="text" id="fto" maxlength="24" placeholder="Riya" oninput="S.to=this.value;draw()"></div>
+<div class="fi"><label for="ffr">Your name</label><input type="text" id="ffr" maxlength="24" placeholder="Mayank" oninput="S.fr=this.value;draw()"></div></div></section>
+
+<section class="pn"><h2>Just because…</h2>
+<div class="fi"><label for="fbc">The reason (or no reason at all)</label><input type="text" id="fbc" maxlength="34" oninput="S.bc=this.value;draw()"></div>
+<div class="fi"><div class="row" id="bpg"></div></div>
+<div class="fi"><label>Tone</label><div class="row" id="tng"></div></div>
+<div class="fi"><label for="fx">Your message</label><textarea id="fx" maxlength="150" oninput="S.x=this.value;draw()"></textarea></div>
+<p class="hint">Choosing who and a tone fills this in. Make it yours.</p>
+<div class="fi"><label>Handwriting</label><div class="row" id="nfg"></div></div></section>
+
+<section class="pn"><h2>Little treats</h2>
+<div class="fi"><label>Sending you (pick up to 4)</label><div class="row" id="cig"></div></div>
+<div class="fi"><label for="fps">P.S. (optional)</label><input type="text" id="fps" maxlength="40" placeholder="You owe me chai" oninput="S.ps=this.value;draw()"></div></section>
+
+<section class="pn"><h2>Card style</h2>
+<div class="fi"><label>Format</label><div class="row" id="fmg"></div></div>
+<div class="fi"><label>Colours</label><div class="row" id="thg"></div></div></section>
+
+<section class="pn"><h2>Send it</h2>
+<div class="fi"><label for="frs">Your WhatsApp (so they can smile back)</label><input type="tel" id="frs" maxlength="15" placeholder="With country code, e.g. 919876543210" oninput="S.rs=this.value"></div>
+<div class="fi"><input type="text" id="lk" readonly aria-label="Share link" value="Tap “Get link” to create it"></div>
+<div class="row" style="margin-bottom:14px"><button class="bt" onclick="getLink()">Get link</button><button class="bt o" onclick="copyLink()">Copy</button><a class="bt o" id="wa" href="#" target="_blank" rel="noopener" onclick="getLink()">WhatsApp</a></div></section>
+</div>
+</main>
+<button class="bt" id="fb" onclick="scrollTo({top:0,behavior:'smooth'})">😊 Preview</button>
+<footer>Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a> | <a href="https://project.wondermayank.in/thundertechnology/" target="_blank" rel="noopener">THunderTechnology</a><br>© 2026 THunderTechnology</footer>
+</div>
+
+<div id="ps">
+<div class="ov" id="ov"><h2 id="oh">This face needs cheering up</h2>
+<button class="fc" id="fcb" aria-label="Tap the face to make it smile and open your card" onclick="smile()"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="90" fill="#ffd93d" stroke="#2b2417" stroke-width="6"/><ellipse cx="70" cy="82" rx="9" ry="14" fill="#2b2417"/><ellipse cx="130" cy="82" rx="9" ry="14" fill="#2b2417"/><g class="ch"><circle cx="48" cy="118" r="13" fill="#e8553a" opacity=".5"/><circle cx="152" cy="118" r="13" fill="#e8553a" opacity=".5"/></g><path class="m0" d="M72 138H128" stroke="#2b2417" stroke-width="7" stroke-linecap="round"/><path class="m1" d="M58 116Q100 184 142 116Z" fill="#fff" stroke="#2b2417" stroke-width="6" stroke-linejoin="round"/></svg></button>
+<p style="font-weight:600">Tap the face to make it smile</p></div>
+<div class="s1" id="s1">Someone sent you a smile</div>
+<div class="rv"><div class="stage" id="stg2"><div class="card" id="card2"></div></div></div>
+<div class="row" style="justify-content:center;margin:24px 14px 0">
+<a class="bt" id="rv2" target="_blank" rel="noopener" href="#" hidden>😊 Smile back</a><button class="bt o" onclick="dl($('card2'))">⬇ PNG</button><a class="bt o" href="?">Send one back</a></div>
+<footer style="margin-top:30px">Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a></footer>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const WH=['Best friend','Partner','Family','Colleague','Someone special'];
+const TN=['🌼 Sweet','🤪 Silly','😏 Cheeky','🗣️ Hinglish'];
+const MS=[
+['No reason, no occasion. I just wanted you to know you make my days better. Smile, it is from me!','This card has no purpose except to make you smile. If you are smiling, mission accomplished!','I was going to ask for a favour, but I will settle for annoying you with this smile first.','Bina kisi wajah ke, bas yeh batane aaya ki tu mere liye bahut khaas hai. Muskura de yaar!'],
+['No special day, just a little reminder that you make my ordinary days feel extraordinary.','Breaking news: you are adorable. More details at dinner. Smile now, please!','Warning: this card may cause blushing. Side effects include thinking about me all day.','Aaj koi khaas din nahi hai, bas tumhari muskaan yaad aa gayi. Tum hamesha hasna!'],
+['Nothing special today, I just wanted to say I love you and I am grateful for you.','Surprise! It is not your birthday and nobody is in trouble. Just here to make you smile!','You are my favourite family member. Do not tell the others, they will want a card too.','Koi wajah nahi, bas yaad aayi aapki. Aapki muskaan ghar ki roshni hai!'],
+['Just a little note to say thanks for being a great person to work with. Hope your day is bright.','This card has zero deadlines and zero action items. Just a smile, delivered on time!','Congratulations, you have reached the only message today that is not a meeting invite.','Bas yeh batana tha ki aapke saath kaam karna accha lagta hai. Aaj ka din mast jaaye!'],
+['I have no reason for this, except that you came to mind and made me smile. Pass it on!','You have been randomly selected for a free smile. No purchase, no catch, no reason!','I would tell you why you made me smile today, but it would go straight to your head.','Pata nahi kyun, bas tumhara khayal aaya aur muskurahat aa gayi. Tum bhi muskura do!']];
+const BP=['you’re awesome','you make me laugh','it’s a Tuesday','you deserve it','I love you','the sun is out','chai is better with you','I felt like it'];
+const CI=[{e:'😊',n:'A big smile'},{e:'🌞',n:'Sunshine'},{e:'🍫',n:'Chocolate'},{e:'🤗',n:'A hug'},{e:'☕',n:'Chai'},{e:'🎈',n:'Balloons'},{e:'🌈',n:'Good vibes'},{e:'🍕',n:'Pizza'}];
+const FM=['😊 Smiley','☀️ Sunburst','💬 Speech bubble'];
+const DIM=[[400,520],[400,520],[540,380]];
+const TH=[
+{n:'Sunny',a:'#fff7c9',b:'#ffe98a',ink:'#3a2e1f',ac:'#ee5a3c'},
+{n:'Peach',a:'#ffe9dc',b:'#ffc3a8',ink:'#4a2a28',ac:'#d9442e'},
+{n:'Mint',a:'#e4fbee',b:'#a8ecc9',ink:'#1f4a3c',ac:'#e0661f'},
+{n:'Sky',a:'#e2f4ff',b:'#a9dbff',ink:'#1d3a5c',ac:'#e0405a'},
+{n:'Bubblegum',a:'#ffe6f3',b:'#ffbcdc',ink:'#5a2146',ac:'#6c4cf0'},
+{n:'Lilac',a:'#efe8ff',b:'#cfbcff',ink:'#3b2a6b',ac:'#f06a1f'}];
+const NF=[["'Caveat',cursive",1,700],["'Gochi Hand',cursive",.85,400],["'Fredoka',sans-serif",.8,500]];
+let S={who:0,tn:0,fm:0,th:0,nf:0,to:'',fr:'',x:MS[0][0],bc:'you’re awesome',ps:'',ci:[0,2],rs:''};
+
+const face=(T,s)=>`<svg width="${s}" height="${s}" viewBox="0 0 200 200"><circle cx="100" cy="100" r="90" fill="#ffd93d" stroke="#2b2417" stroke-width="6"/><ellipse cx="70" cy="82" rx="9" ry="14" fill="#2b2417"/><ellipse cx="130" cy="82" rx="9" ry="14" fill="#2b2417"/><circle cx="48" cy="118" r="13" fill="${T.ac}" opacity=".5"/><circle cx="152" cy="118" r="13" fill="${T.ac}" opacity=".5"/><path d="M58 116Q100 184 142 116Z" fill="#fff" stroke="#2b2417" stroke-width="6" stroke-linejoin="round"/></svg>`;
+function rays(){let p='';const N=16,cx=200,cy=140,R=700,f=a=>`${(cx+R*Math.cos(a)).toFixed(1)} ${(cy+R*Math.sin(a)).toFixed(1)}`;
+ for(let i=0;i<N;i+=2){p+=`<path d="M${cx} ${cy}L${f(i*2*Math.PI/N)}L${f((i+1)*2*Math.PI/N)}Z" fill="#fff" opacity=".4"/>`}
+ return `<svg width="400" height="520" viewBox="0 0 400 520" style="position:absolute;left:0;top:0">${p}</svg>`}
+
+function drawCard(c,D){
+ const T=TH[D.th],[W,H]=DIM[D.fm],[hf,k,fw]=NF[D.nf],L=D.x.length;
+ c.dataset.fm=D.fm;c.style.width=W+'px';c.style.height=H+'px';
+ ['ink','ac','a','b'].forEach(n=>c.style.setProperty('--'+n,T[n]));
+ c.style.background=`linear-gradient(160deg,${T.a},${T.b})`;c.style.color=T.ink;c.style.fontFamily=hf;c.style.fontWeight=fw;
+ const to=D.to||'',fr=D.fr||'',bc=D.bc||'',hey=to?`Hey ${esc(to)}!`:'Hey you!';
+ const stk=D.ci.length?`<div class="tps">`+D.ci.map((i,j)=>`<span class="stk" title="${CI[i].n}" style="transform:rotate(${j%2?5:-5}deg)">${CI[i].e}</span>`).join('')+`</div>`:'';
+ const pq=bc?`<div><span class="bq">${esc(bc)}</span></div>`:'';
+ const ps=D.ps?`<div class="sm">P.S. ${esc(D.ps)}</div>`:'';
+ const sig=fr?'— '+esc(fr):'';
+ let h='';
+ if(D.fm===0){
+  const fs=Math.round((L>110?22:L>80?24:26)*k);
+  h=`<div class="in c">${face(T,84)}<div class="hd" style="font-size:${Math.round(46*k)}px">Just because</div>${pq}`
+   +`<div style="font-size:${Math.round(26*k)}px;line-height:1.1">${hey}</div><div class="msg" style="font-size:${fs}px">${esc(D.x)}</div>${ps}`
+   +`<div class="ft">${stk}<div class="sig" style="font-size:${Math.round(30*k)}px;margin-top:6px">${sig}</div></div></div>`;
+ }else if(D.fm===1){
+  const fs=Math.round((L>110?21:L>80?23:25)*k);
+  h=rays()+`<div class="in c">${face(T,90)}<div class="rib" style="font-size:${Math.round(28*k)}px">Just because</div>`
+   +`<div class="lab t">${pq}<div style="font-size:${Math.round(24*k)}px;line-height:1.1">${hey}</div><div class="msg" style="font-size:${fs}px">${esc(D.x)}</div>${ps}<div class="sig" style="font-size:${Math.round(28*k)}px;text-align:right">${sig}</div></div>`
+   +`<div class="ft">${stk}</div></div>`;
+ }else{
+  const fs=Math.round((L>110?20:L>80?22:24)*k);
+  h=`<div class="in" style="flex-direction:row;align-items:center;gap:24px"><div style="flex:0 0 150px;display:flex;flex-direction:column;align-items:center;gap:12px">${face(T,150)}${stk}</div>`
+   +`<div class="lab sp"><div class="hd" style="font-size:${Math.round(34*k)}px">Just because</div>${pq}<div style="font-size:${Math.round(24*k)}px;line-height:1.1">${hey}</div>`
+   +`<div class="msg" style="font-size:${fs}px">${esc(D.x)}</div>${ps}<div class="sig" style="font-size:${Math.round(28*k)}px;align-self:flex-end">${sig}</div></div></div>`;
+ }
+ c.innerHTML=h;
+}
+function fit(c,s){const[w,h]=DIM[+c.dataset.fm||0];
+ s=s||Math.min(1.1,c.parentElement.parentElement.clientWidth/w,(c.id==='card'&&innerWidth>=900)?(innerHeight-130)/h:9);
+ c.style.transform=`scale(${s})`;const p=c.parentElement;p.style.width=w*s+'px';p.style.height=h*s+'px'}
+
+/* maker */
+function draw(){drawCard($('card'),S);mark();fit($('card'))}
+function mark(){
+ [['whg',S.who],['tng',S.tn],['nfg',S.nf],['fmg',S.fm],['thg',S.th]].forEach(([id,v])=>[...$(id).children].forEach((n,i)=>n.classList.toggle('on',i===v)));
+ [...$('cig').children].forEach((n,i)=>n.classList.toggle('on',S.ci.includes(i)))}
+function setMsg(){S.x=MS[S.who][S.tn];$('fx').value=S.x}
+function setWho(i){S.who=i;setMsg();draw()}
+function setTn(i){S.tn=i;setMsg();draw()}
+function setBc(i){S.bc=BP[i];$('fbc').value=BP[i];draw()}
+function togCI(i){const j=S.ci.indexOf(i);if(j>=0)S.ci.splice(j,1);else{if(S.ci.length>=4){alert('Pick up to 4.');return}S.ci.push(i)}draw()}
+function build(){
+ $('whg').innerHTML=WH.map((n,i)=>`<button class="cp" onclick="setWho(${i})">${n}</button>`).join('');
+ $('tng').innerHTML=TN.map((n,i)=>`<button class="cp" onclick="setTn(${i})">${n}</button>`).join('');
+ $('nfg').innerHTML=NF.map(([f,,w],i)=>`<button class="cp" style="font-family:${f};font-weight:${w};font-size:1.05rem" onclick="S.nf=${i};draw()">Just because</button>`).join('');
+ $('bpg').innerHTML=BP.map((n,i)=>`<button class="cp" onclick="setBc(${i})">${n}</button>`).join('');
+ $('cig').innerHTML=CI.map((o,i)=>`<button class="cp" onclick="togCI(${i})">${o.e} ${o.n}</button>`).join('');
+ $('fmg').innerHTML=FM.map((n,i)=>`<button class="cp" onclick="S.fm=${i};draw()">${n}</button>`).join('');
+ $('thg').innerHTML=TH.map((t,i)=>`<button class="sw" style="background:linear-gradient(135deg,${t.a},${t.b})" title="${t.n}" aria-label="${t.n}" onclick="S.th=${i};draw()"></button>`).join('');
+ $('fx').value=S.x;$('fbc').value=S.bc;draw()}
+
+/* share link */
+const enc=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const dec=s=>JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g,'+').replace(/_/g,'/')))));
+function getLink(){
+ const{who,fm,th,nf,to,fr,x,bc,ps,ci,rs}=S;
+ const u=location.origin+location.pathname+'?view=1&d='+enc({who,fm,th,nf,to,fr,x,bc,ps,ci,rs});
+ $('lk').value=u;$('wa').href='https://wa.me/?text='+encodeURIComponent('😊 No reason, no occasion, just a smile for you. Tap the face to open it: '+u)}
+function copyLink(){getLink();navigator.clipboard?.writeText($('lk').value).then(()=>alert('Link copied!'),()=>{$('lk').select();document.execCommand('copy')})}
+
+/* download */
+async function dl(c){
+ await document.fonts.ready;fit(c,1);
+ try{const cv=await html2canvas(c,{scale:3,useCORS:true,backgroundColor:null,logging:false});
+  const a=document.createElement('a');a.download='just-because-card.png';a.href=cv.toDataURL('image/png');a.click()}
+ catch(e){alert('Could not create the PNG. Please try again.')}
+ fit(c)}
+
+/* confetti */
+function rise(){
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ const cv=$('cv'),x=cv.getContext('2d'),W=cv.width=innerWidth,H=cv.height=innerHeight,E=['😊','✨','🌞','🎈','💛'];cv.style.display='block';
+ const P=Array.from({length:34},(_,i)=>({x:Math.random()*W,y:H+20+Math.random()*H*.5,s:16+Math.random()*18,v:1.4+Math.random()*2.2,w:Math.random()*6,e:E[i%5]}));
+ let f=0;(function d(){x.clearRect(0,0,W,H);P.forEach(p=>{p.y-=p.v;p.w+=.05;p.x+=Math.sin(p.w)*1;x.globalAlpha=Math.max(0,1-f/300);x.font=p.s+'px serif';x.fillText(p.e,p.x,p.y)});
+ if(++f<300)requestAnimationFrame(d);else cv.style.display='none'})()}
+
+/* share page */
+function smile(){
+ const o=$('ov');if(o.classList.contains('on'))return;o.classList.add('on');
+ setTimeout(rise,200);setTimeout(()=>o.classList.add('go'),1300);setTimeout(()=>{o.style.display='none';fit($('card2'))},2100)}
+function init(){
+ const q=new URLSearchParams(location.search);
+ if(q.get('view')){
+  let d={};try{d=dec(q.get('d')||'')}catch(e){}
+  const s=(v,n)=>String(v||'').slice(0,n),ix=(v,a)=>Number.isInteger(v)&&v>=0&&v<a.length?v:0;
+  const D={who:ix(d.who,WH),fm:ix(d.fm,DIM),th:ix(d.th,TH),nf:ix(d.nf,NF),to:s(d.to,24),fr:s(d.fr,24),x:s(d.x,150),bc:s(d.bc,34),ps:s(d.ps,40),
+   ci:[...new Set((Array.isArray(d.ci)?d.ci:[]).filter(i=>Number.isInteger(i)&&i>=0&&i<CI.length))].slice(0,4),
+   rs:String(d.rs||'').replace(/\D/g,'').slice(0,15)};
+  $('oh').textContent=D.fr?D.fr+' sent you something':'This face needs cheering up';
+  $('s1').textContent=D.fr?D.fr+' sent you a smile 😊':'Someone sent you a smile 😊';
+  if(D.rs.length>7){const r=$('rv2');r.hidden=false;r.href='https://wa.me/'+D.rs+'?text='+encodeURIComponent('😊 Got your card'+(D.fr?', '+D.fr:'')+'! You made my day.')}
+  $('pm').style.display='none';$('ps').classList.add('show');
+  drawCard($('card2'),D);fit($('card2'));document.title='A smile for you 😊';
+  document.fonts.ready.then(()=>fit($('card2')));
+ }else build()}
+addEventListener('resize',()=>{fit($('card'));fit($('card2'))});
+init();
+</script>
+</body>
+</html>

@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Celebrating You — Digital Greeting Card | Project Wondermayank</title>
+<meta name="description" content="Mark any joyful occasion worth celebrating — create and share a free, ad-free digital celebrating you on Project Wondermayank.">
+<meta name="keywords" content="congratulations card maker, free ecard, digital congratulations card, graduation card, new job card, wondermayank cards">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","@id":"https://project.wondermayank.in/love/card/celebrating#app","name":"Congratulations Card Maker","url":"https://project.wondermayank.in/love/card/celebrating","description":"A free congratulations card maker with themes, fonts, stickers, photo upload, share link and PNG download.","applicationCategory":"LifestyleApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"author":{"@type":"Person","name":"Wondermayank","url":"https://about.wondermayank.in"},"isPartOf":{"@type":"WebSite","name":"Project Wondermayank","url":"https://project.wondermayank.in/"}},
+{"@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Project Wondermayank","item":"https://project.wondermayank.in/"},
+{"@type":"ListItem","position":2,"name":"Love & Greeting Cards Studio","item":"https://project.wondermayank.in/love"},
+{"@type":"ListItem","position":3,"name":"Card Studio","item":"https://project.wondermayank.in/love/card"},
+{"@type":"ListItem","position":4,"name":"Congratulations Card Maker","item":"https://project.wondermayank.in/love/card/celebrating"}]}]}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Lobster&family=Bangers&family=Fredoka:wght@400;600&family=Playfair+Display:ital,wght@1,700&family=Caveat:wght@600&display=swap" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<style>
+:root{--ink:#24103d;--pink:#ff4f8b;--yel:#ffc533;--blu:#4d7cff;--bg:#fff6e2}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Fredoka',sans-serif;background:var(--bg);color:var(--ink);min-height:100vh;overflow-x:hidden}
+button{font-family:inherit;color:inherit;cursor:pointer}
+nav{display:flex;justify-content:space-between;align-items:center;padding:12px 18px;background:var(--yel);border-bottom:3px solid var(--ink)}
+.lg{font-family:'Bangers',cursive;font-size:1.7rem;letter-spacing:.04em}
+.lg span{color:var(--pink);-webkit-text-stroke:1px var(--ink)}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:10px 16px;background:#fff;border:3px solid var(--ink);border-radius:14px;box-shadow:3px 3px 0 var(--ink);font-weight:600;font-size:.92rem;text-decoration:none;transition:.12s}
+.b:active{transform:translate(3px,3px);box-shadow:0 0 0 var(--ink)}
+.b.p{background:var(--pink);color:#fff}.b.k{background:var(--ink);color:#fff;box-shadow:3px 3px 0 var(--pink)}.b.g{background:#25d366}
+.hero{padding:34px 18px 8px;text-align:center}
+.hero h1{font-family:'Pacifico',cursive;font-size:clamp(2rem,6.5vw,3.6rem);line-height:1.2;font-weight:400}
+.hero p{max-width:520px;margin:10px auto 0;line-height:1.5;opacity:.8}
+.mk{max-width:1100px;margin:0 auto;padding:22px 14px 90px;display:grid;gap:22px}
+@media(min-width:900px){.mk{grid-template-columns:1fr 420px}.pv{position:sticky;top:14px;align-self:start;order:0!important}#fb{display:none!important}}
+.pn{background:#fff;border:3px solid var(--ink);border-radius:22px;box-shadow:6px 6px 0 var(--ink);padding:18px;margin-bottom:22px}
+.pn h2{font-size:1.15rem;margin-bottom:12px}
+.fi{margin-bottom:12px}.fi label{display:block;font-size:.85rem;font-weight:600;margin-bottom:5px}
+input[type=text],textarea{width:100%;padding:10px 12px;border:3px solid var(--ink);border-radius:12px;font:inherit;background:#fffdf7;outline:none}
+input[type=text]:focus,textarea:focus{box-shadow:0 0 0 3px var(--yel)}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.ch{padding:6px 12px;border:2.5px solid var(--ink);border-radius:50px;background:#fff;font-size:.88rem}
+.ch.on{background:var(--yel);box-shadow:2px 2px 0 var(--ink)}
+.sw{width:54px;height:40px;border:3px solid var(--ink);border-radius:12px}
+.sw.on{box-shadow:0 0 0 3px var(--yel),0 0 0 6px var(--ink)}
+.sg{display:grid;gap:8px}.sg button{text-align:left;padding:9px 12px;border:2.5px dashed var(--ink);border-radius:12px;background:#fffdf7;font-size:.85rem;line-height:1.35}
+.sk{font-size:1.5rem;width:46px;height:46px;border:2.5px solid var(--ink);border-radius:12px;background:#fff;line-height:1}
+.sk:active{background:var(--yel)}
+.tb{margin-top:12px;padding-top:12px;border-top:3px dotted var(--ink)}
+.hint{font-size:.8rem;opacity:.7;margin-top:6px}
+.lbl{text-align:center;font-weight:600;margin-bottom:10px}
+.pv{order:-1}
+.stage{margin:0 auto;overflow:hidden;border:3px solid var(--ink);border-radius:20px;box-shadow:6px 6px 0 var(--ink);width:360px;height:450px}
+.pv .row{justify-content:center;margin-top:18px}
+#fb{position:fixed;right:14px;bottom:14px;z-index:50}
+/* CARD (fixed 360x450, scaled with JS) */
+.card{width:360px;height:450px;position:relative;overflow:hidden;transform-origin:0 0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:26px 28px;text-align:center}
+.cf{position:absolute;inset:0;width:100%;height:100%}
+.card>*:not(.cf):not(.stk){position:relative;z-index:2}
+.rib{background:var(--ac);color:var(--rt);font-weight:600;font-size:12px;letter-spacing:.1em;padding:5px 14px;border-radius:30px;transform:rotate(-3deg)}
+.hd{color:var(--ac);line-height:1.1;text-shadow:2px 2px 0 rgba(0,0,0,.14)}
+.nm{font-size:26px;line-height:1.15}
+.ms{font-size:15px;line-height:1.4;max-height:6.3em;overflow:hidden;white-space:pre-wrap}
+.fr{font-size:13px;opacity:.8}.fr::before{content:'— '}
+.ph{width:92px;height:92px;object-fit:cover;border:4px solid var(--ac)}
+.p0{border-radius:50%}.p1{border-radius:22px}.p2{border-radius:60% 40% 55% 45%/50% 60% 40% 50%}
+.p3{border:6px solid #fff;border-bottom-width:18px;border-radius:3px;transform:rotate(-5deg);box-shadow:0 4px 10px rgba(0,0,0,.3)}
+.stk{position:absolute;z-index:6;line-height:1;cursor:grab;user-select:none;touch-action:none;padding:3px;border-radius:8px}
+.stk.sel{outline:2px dashed #fff;box-shadow:0 0 0 2px rgba(0,0,0,.5)}
+.x .stk{outline:none!important;box-shadow:none!important}
+/* SHARE PAGE */
+#ps{display:none;min-height:100vh;flex-direction:column;align-items:center;text-align:center;padding-bottom:30px}
+#ps.show{display:flex}
+.s1{font-family:'Pacifico',cursive;font-size:1.5rem;margin:30px 14px 4px}
+.s2{opacity:.75;margin:0 14px}
+.gift{font-size:9rem;cursor:pointer;line-height:1;margin:24px 0 6px;animation:wob 1.4s ease-in-out infinite}
+.gift.go{animation:pop .65s forwards}
+@keyframes wob{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg) scale(1.06)}}
+@keyframes pop{to{transform:scale(1.9) rotate(12deg);opacity:0}}
+.rv{width:min(400px,92vw);margin-top:18px;opacity:0;transform:translateY(30px) scale(.8);transition:.6s cubic-bezier(.3,1.6,.5,1);pointer-events:none}
+.rv:not(.show){height:0;overflow:hidden;margin:0}
+.rv.show{opacity:1;transform:none;pointer-events:auto}
+#cv{position:fixed;inset:0;pointer-events:none;z-index:99;display:none}
+footer{background:var(--ink);color:#d9cbf5;text-align:center;padding:22px 14px;font-size:.85rem;margin-top:auto;width:100%}
+footer a{color:var(--yel)}
+@media(prefers-reduced-motion:reduce){.gift{animation:none}}
+</style>
+<!-- SEO / AEO / GEO / AIO / SXO Meta Tags -->
+<link rel="canonical" href="https://project.wondermayank.in/love/card/celebrating">
+<link rel="alternate" hreflang="en-IN" href="https://project.wondermayank.in/love/card/celebrating">
+<link rel="alternate" hreflang="x-default" href="https://project.wondermayank.in/love/card/celebrating">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow">
+<meta name="author" content="Mayank (Wondermayank)">
+<meta name="publisher" content="Project Wondermayank">
+<meta name="geo.region" content="IN-MP">
+<meta name="geo.placename" content="Sironj, Madhya Pradesh, India">
+<meta name="geo.position" content="24.1016;77.6908">
+<meta name="ICBM" content="24.1016, 77.6908">
+<meta name="language" content="English">
+<meta http-equiv="content-language" content="en-IN">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Project Wondermayank">
+<meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://project.wondermayank.in/love/card/celebrating">
+<meta property="og:title" content="Celebrating You — Digital Greeting Card | Project Wondermayank">
+<meta property="og:description" content="Mark any joyful occasion worth celebrating — create and share a free, ad-free digital celebrating you on Project Wondermayank.">
+<meta property="og:image" content="https://project.wondermayank.in/img/og-love-card-celebrating.png">
+<meta property="og:image:secure_url" content="https://project.wondermayank.in/img/og-love-card-celebrating.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Celebrating You — Digital Greeting Card | Project Wondermayank">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@wondermayankx">
+<meta name="twitter:creator" content="@wondermayankx">
+<meta name="twitter:title" content="Celebrating You — Digital Greeting Card | Project Wondermayank">
+<meta name="twitter:description" content="Mark any joyful occasion worth celebrating — create and share a free, ad-free digital celebrating you on Project Wondermayank.">
+<meta name="twitter:image" content="https://project.wondermayank.in/img/og-love-card-celebrating.png">
+<meta name="twitter:image:alt" content="Celebrating You — Digital Greeting Card | Project Wondermayank">
+<link rel="alternate" type="text/plain" title="LLMs Index" href="https://project.wondermayank.in/llms.txt">
+<link rel="alternate" type="text/plain" title="LLMs Full Context" href="https://project.wondermayank.in/llms-full.txt">
+<link rel="alternate" type="text/plain" title="AI Crawler Policy" href="https://project.wondermayank.in/ai.txt">
+<script type="application/ld+json" data-schema="heavy">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://project.wondermayank.in/#website", "url": "https://project.wondermayank.in/", "name": "Project Wondermayank", "inLanguage": "en-IN", "publisher": {"@id": "https://project.wondermayank.in/#org"}}, {"@type": "Organization", "@id": "https://project.wondermayank.in/#org", "name": "Project Wondermayank", "url": "https://project.wondermayank.in/", "logo": {"@type": "ImageObject", "url": "https://project.wondermayank.in/favicon.svg"}, "founder": {"@id": "https://wondermayank.in/#person"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "Person", "@id": "https://wondermayank.in/#person", "name": "Mayank", "alternateName": "Wondermayank", "url": "https://wondermayank.in/", "jobTitle": "Founder & Developer", "address": {"@type": "PostalAddress", "addressLocality": "Sironj", "addressRegion": "Madhya Pradesh", "addressCountry": "IN"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "ImageObject", "@id": "https://project.wondermayank.in/love/card/celebrating#primaryimage", "url": "https://project.wondermayank.in/img/og-love-card-celebrating.png", "contentUrl": "https://project.wondermayank.in/img/og-love-card-celebrating.png", "width": 1200, "height": 630, "caption": "Celebrating You"}, {"@type": "WebPage", "@id": "https://project.wondermayank.in/love/card/celebrating#webpage", "url": "https://project.wondermayank.in/love/card/celebrating", "name": "Celebrating You — Digital Greeting Card | Project Wondermayank", "description": "Mark any joyful occasion worth celebrating — create and share a free, ad-free digital celebrating you on Project Wondermayank.", "keywords": "congratulations card maker, free ecard, digital congratulations card, graduation card, new job card, wondermayank cards", "inLanguage": "en-IN", "dateModified": "2026-12-02", "isPartOf": {"@id": "https://project.wondermayank.in/#website"}, "primaryImageOfPage": {"@id": "https://project.wondermayank.in/love/card/celebrating#primaryimage"}, "breadcrumb": {"@id": "https://project.wondermayank.in/love/card/celebrating#breadcrumb"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", "h2", ".hero-sub", ".aeo-geo-guide p"]}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}, "mainEntity": {"@id": "https://project.wondermayank.in/love/card/celebrating#app"}}, {"@type": "BreadcrumbList", "@id": "https://project.wondermayank.in/love/card/celebrating#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://project.wondermayank.in/"}, {"@type": "ListItem", "position": 2, "name": "Love", "item": "https://project.wondermayank.in/love"}, {"@type": "ListItem", "position": 3, "name": "Card", "item": "https://project.wondermayank.in/love/card"}, {"@type": "ListItem", "position": 4, "name": "Celebrating", "item": "https://project.wondermayank.in/love/card/celebrating"}]}, {"@type": "WebApplication", "@id": "https://project.wondermayank.in/love/card/celebrating#app", "name": "Celebrating You", "url": "https://project.wondermayank.in/love/card/celebrating", "description": "Mark any joyful occasion worth celebrating — create and share a free, ad-free digital celebrating you on Project Wondermayank.", "applicationCategory": "LifestyleApplication", "applicationSubCategory": "Love Web Application", "operatingSystem": "Any (Web Browser)", "browserRequirements": "Requires JavaScript. Requires HTML5.", "inLanguage": "en-IN", "isAccessibleForFree": true, "featureList": ["Wondermayank tool — 100% free and ad-free", "No ads, no popups, and no sign-up required", "Runs client-side in your browser for privacy", "Works on desktop and mobile browsers"], "image": {"@id": "https://project.wondermayank.in/love/card/celebrating#primaryimage"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock"}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}}]}</script>
+</head>
+<body>
+<canvas id="cv"></canvas>
+
+<div id="pm">
+<nav><div class="lg">congrats<span>card</span></div><a class="b" href="https://project.wondermayank.in/love/card/thankyou">💌 Thank You Cards</a></nav>
+<header class="hero">
+<h1>Make someone’s big day louder</h1>
+<p>Pick a theme, fonts and stickers, drag them where you want, then send it on WhatsApp or save a 1080×1350 PNG.</p>
+</header>
+<main class="mk">
+<div>
+<div class="pn"><h2>🎯 What are you celebrating?</h2><div class="row" id="oc"></div></div>
+
+<div class="pn"><h2>✍️ Words</h2>
+<div class="fi"><label for="fh">Headline</label><input type="text" id="fh" maxlength="30" oninput="S.h=this.value;draw()"></div>
+<div class="fi"><label for="ft">To</label><input type="text" id="ft" maxlength="40" placeholder="e.g. Riya, Team Alpha, Papa" oninput="S.t=this.value;draw()"></div>
+<div class="fi"><label for="fm">Message</label><textarea id="fm" rows="4" maxlength="220" placeholder="Write from the heart, or tap an idea below" oninput="S.m=this.value;draw()"></textarea></div>
+<div class="sg" id="sg"></div>
+<div class="fi" style="margin-top:12px"><label for="ff">From</label><input type="text" id="ff" maxlength="40" placeholder="Your name" oninput="S.f=this.value;draw()"></div>
+</div>
+
+<div class="pn"><h2>🎨 Theme</h2><div class="row" id="thg"></div>
+<div class="tb"><div class="fi"><label>Headline font</label><div class="row" id="hfg"></div></div>
+<div class="fi"><label>Message font</label><div class="row" id="mfg"></div></div></div></div>
+
+<div class="pn"><h2>🎉 Stickers</h2><div class="row" id="skg"></div>
+<div class="tb"><div class="row">
+<button class="b" onclick="adj('s',-8)" aria-label="Smaller">➖</button><button class="b" onclick="adj('s',8)" aria-label="Bigger">➕</button><button class="b" onclick="adj('r',20)" aria-label="Rotate">↻</button><button class="b" onclick="del()" aria-label="Delete">🗑</button><button class="b" onclick="S.st=[];sel=-1;draw()">Clear all</button></div>
+<p class="hint">Tap a sticker to add it, then drag it on the card. Tap one on the card to resize, rotate or delete it.</p></div></div>
+
+<div class="pn"><h2>📸 Photo</h2>
+<input type="file" id="pi" accept="image/*" hidden onchange="photo(this)">
+<div class="row"><button class="b" onclick="$('pi').click()">Choose photo</button><button class="b" onclick="S.photo='';draw()">Remove</button></div>
+<div class="tb"><div class="row" id="phg"></div></div>
+<p class="hint">The photo shows on the card and in the PNG. Share links carry the card without the photo, so send the PNG if you want the photo included.</p></div>
+
+<div class="pn"><h2>🔗 Share</h2>
+<div class="fi"><input type="text" id="lk" readonly aria-label="Share link" value="Tap “Get link” to create it"></div>
+<div class="row"><button class="b p" onclick="getLink()">Get link</button><button class="b" onclick="copyLink()">Copy</button><a class="b g" id="wa" href="#" target="_blank" rel="noopener" onclick="waGo(this)">WhatsApp</a></div>
+<p class="hint">The person who opens the link taps a gift box to reveal your card.</p></div>
+</div>
+
+<aside class="pv">
+<div class="lbl">Live preview</div>
+<div class="stage" id="stg"><div class="card" id="card"></div></div>
+<div class="row"><button class="b k" onclick="dl(card)">⬇ Download PNG</button><button class="b" onclick="boom()">🎊 Celebrate</button></div>
+</aside>
+</main>
+<button class="b k" id="fb" onclick="scrollTo({top:document.querySelector('.pv').offsetTop-10,behavior:'smooth'})">👁 Preview</button>
+<footer><div>Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a> | <a href="https://project.wondermayank.in/thundertechnology/" target="_blank" rel="noopener">THunderTechnology</a></div><div style="opacity:.5;font-size:.75rem;margin-top:4px">© 2026 THunderTechnology</div></footer>
+</div>
+
+<div id="ps">
+<nav style="width:100%"><div class="lg">congrats<span>card</span></div><a class="b p" href="?">✨ Make yours free</a></nav>
+<div class="s1" id="s1">A surprise for you</div>
+<div class="s2" id="s2">Tap the gift to open it</div>
+<div class="gift" id="gift" role="button" tabindex="0" aria-label="Open gift" onclick="openGift()" onkeydown="if(event.key==='Enter')openGift()">🎁</div>
+<div class="rv" id="rv">
+<div class="stage" id="stg2"><div class="card" id="card2"></div></div>
+<div class="row" style="justify-content:center;margin-top:18px"><button class="b k" onclick="dl(card2)">⬇ Download PNG</button><button class="b" onclick="boom()">🎊 Again</button></div>
+</div>
+<footer>Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a></footer>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const OC=[
+['Exam Cleared','📝','You Did It!',['All those late nights paid off, {n}. So proud of you!','Cleared with flying colours! Hard work always wins, {n}.','A big result and an even bigger future. Congratulations, {n}!']],
+['Graduation','🎓','Congratulations, Graduate!',['You earned every bit of this, {n}. The world is waiting!','From classrooms to career: go shine, {n}!','Degree done. Dreams next. Cheering for you, {n}!']],
+['New Job','💼','New Job, New Journey!',['They picked a star, {n}. Go show them why!','Wishing you a great first day and many wins ahead, {n}.','Big step, bright future. So happy for you, {n}!']],
+['Promotion','🚀','Well Deserved!',['Hard work noticed, {n}. Onwards and upwards!','The title finally matches the talent, {n}. Congrats!','You made it look easy, {n}. Proud to know you!']],
+['Wedding','💍','Happy Wedding!',['Wishing {n} a lifetime of love, laughter and chai together.','May every day of your marriage feel like today, {n}.','Two hearts, one beautiful journey. Congratulations, {n}!']],
+['New Baby','👶','Welcome, Little One!',['A tiny new star joins the family. Love to you, {n}!','Sleepless nights, endless smiles. Congratulations, {n}!','Your family just got sweeter, {n}. So happy for you!']],
+['New Home','🏡','Home Sweet Home!',['New keys, new memories. Congratulations, {n}!','May your new home overflow with joy, {n}.','Wishing you peace, warmth and happy gatherings, {n}.']],
+['Big Win','🏆','Champion!',['You trained for this, {n}. The win is all yours!','Gold-medal effort, {n}. Absolutely thrilled for you!','Proof that dedication works. Congratulations, {n}!']]];
+const TH=[
+{n:'Pop',bg:'linear-gradient(160deg,#ffe066,#ff9ecb)',ink:'#2a1240',ac:'#e0185e',rt:'#fff',cf:['#fff','#4d7cff','#e0185e','#2a1240','#00b894']},
+{n:'Gold',bg:'linear-gradient(160deg,#17110a,#3b2a10)',ink:'#f6e7c1',ac:'#ffc83d',rt:'#17110a',cf:['#ffc83d','#fff3c4','#b8860b','#f6e7c1','#ff9f1c']},
+{n:'Neon',bg:'linear-gradient(160deg,#0b1030,#3a0ca3)',ink:'#fff',ac:'#4cf2ff',rt:'#0b1030',cf:['#4cf2ff','#ff3df2','#c8ff3d','#fff','#7b5cff']},
+{n:'Sky',bg:'linear-gradient(160deg,#e6f3ff,#a9d0ff)',ink:'#14284b',ac:'#2563ff',rt:'#fff',cf:['#2563ff','#fff','#ffc533','#ff6b9d','#14284b']},
+{n:'Sunset',bg:'linear-gradient(160deg,#ff9a3c,#c2185b 60%,#4a148c)',ink:'#fff4e6',ac:'#ffe14d',rt:'#4a148c',cf:['#ffe14d','#fff','#ff9a3c','#ff6fb5','#4a148c']},
+{n:'Mint',bg:'linear-gradient(160deg,#e9fff4,#8be8c0)',ink:'#0f3d2e',ac:'#00875a',rt:'#fff',cf:['#00875a','#fff','#ffc533','#ff6b6b','#0f3d2e']}];
+const HF=["'Pacifico',cursive","'Lobster',cursive","'Bangers',cursive","'Fredoka',sans-serif","'Playfair Display',serif","'Caveat',cursive"];
+const MF=["'Fredoka',sans-serif","'Caveat',cursive","'Playfair Display',serif"];
+const SH=['Circle','Rounded','Blob','Polaroid'];
+const SK='🎉🎊🥳🏆🎓🏅⭐🌟✨💫🎈🎁💐🌸🍾🥂🎂🍰🔥👏🙌💪❤️💛🦄🚀👑💎🌈🎶🍀'.match(/\p{Extended_Pictographic}\uFE0F?/gu);
+let S={o:0,h:OC[0][2],t:'',m:'',f:'',th:0,hf:0,mf:0,ph:0,photo:'',st:[]},sel=-1;
+
+function rng(a){return()=>{a=(a+0x6D2B79F5)|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function drawCard(c,D,edit){
+ const T=TH[D.th],O=OC[D.o],r=rng(D.th*7+3);
+ c.style.background=T.bg;c.style.color=T.ink;c.style.setProperty('--ac',T.ac);c.style.setProperty('--rt',T.rt);
+ let cf='';
+ for(let i=0;i<36;i++){const x=r()*350|0,y=r()*440|0,w=6+(r()*8|0),h=3+(r()*3|0);cf+=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="1" fill="${T.cf[i%5]}" opacity=".85" transform="rotate(${r()*360|0} ${x} ${y})"/>`}
+ const h=D.h||'Congratulations!',fs=h.length>20?28:h.length>13?36:44;
+ c.innerHTML=`<svg class="cf" viewBox="0 0 360 450">${cf}</svg><div class="rib">${O[1]} ${esc(O[0])}</div>`
+  +(D.photo?`<img class="ph p${D.ph}" src="${D.photo}" alt="">`:'')
+  +`<div class="hd" style="font-family:${HF[D.hf]};font-size:${fs}px">${esc(h)}</div>`
+  +`<div class="nm" style="font-family:${HF[D.hf]}">${esc(D.t||'Someone Special')}</div>`
+  +`<div class="ms" style="font-family:${MF[D.mf]}">${esc(D.m||'Your hard work and heart have paid off. Celebrating you today!')}</div>`
+  +`<div class="fr">${esc(D.f||'Your Name')}</div>`;
+ D.st.forEach((a,i)=>{
+  const d=document.createElement('div');d.className='stk'+(edit&&i===sel?' sel':'');d.textContent=a.e;
+  d.style.fontSize=a.s+'px';d.style.transform=`translate(-50%,-50%) rotate(${a.r}deg)`;
+  const pos=()=>{d.style.left=a.x+'px';d.style.top=a.y+'px'};pos();
+  if(edit)d.onpointerdown=ev=>{ev.preventDefault();sel=i;c.querySelectorAll('.stk').forEach(n=>n.classList.toggle('sel',n===d));d.setPointerCapture(ev.pointerId);
+   const R=c.getBoundingClientRect(),k=R.width/360;
+   d.onpointermove=m=>{a.x=Math.max(0,Math.min(360,(m.clientX-R.left)/k));a.y=Math.max(0,Math.min(450,(m.clientY-R.top)/k));pos()};
+   d.onpointerup=()=>{d.onpointermove=null}};
+  c.appendChild(d)});
+}
+function fit(c,s){s=s||Math.min(1.1,c.parentElement.parentElement.clientWidth/360);c.style.transform=`scale(${s})`;const p=c.parentElement;p.style.width=360*s+'px';p.style.height=450*s+'px'}
+
+/* ── maker ── */
+function draw(){drawCard($('card'),S,true);mark();fit($('card'))}
+function mark(){[['oc',S.o],['thg',S.th],['hfg',S.hf],['mfg',S.mf],['phg',S.ph]].forEach(([id,v])=>[...$(id).children].forEach((n,i)=>n.classList.toggle('on',i===v)))}
+function setO(i){S.o=i;S.h=OC[i][2];$('fh').value=S.h;sug();draw()}
+function sug(){$('sg').innerHTML=OC[S.o][3].map((m,i)=>`<button onclick="useS(${i})">${esc(m.replace('{n}','you'))}</button>`).join('')}
+function useS(i){const n=S.t.trim()||'you';S.m=OC[S.o][3][i].replace('{n}',n);$('fm').value=S.m;draw()}
+function adj(k,d){const a=S.st[sel];if(!a)return;a[k]=k==='s'?Math.max(20,Math.min(140,a.s+d)):(a.r+d)%360;draw()}
+function del(){if(sel<0)return;S.st.splice(sel,1);sel=-1;draw()}
+function addS(e){if(S.st.length>=40)return;S.st.push({e,x:60+Math.random()*240,y:60+Math.random()*330,s:48,r:Math.round(Math.random()*40-20)});sel=S.st.length-1;draw()}
+function photo(inp){const f=inp.files[0];if(!f)return;const r=new FileReader();r.onload=e=>{const im=new Image();im.onload=()=>{const k=Math.min(1,500/Math.max(im.width,im.height)),cv=document.createElement('canvas');cv.width=im.width*k;cv.height=im.height*k;cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);S.photo=cv.toDataURL('image/jpeg',.88);draw()};im.src=e.target.result};r.readAsDataURL(f)}
+function build(){
+ $('oc').innerHTML=OC.map((o,i)=>`<button class="ch" onclick="setO(${i})">${o[1]} ${esc(o[0])}</button>`).join('');
+ $('thg').innerHTML=TH.map((t,i)=>`<button class="sw" style="background:${t.bg}" title="${t.n}" aria-label="${t.n} theme" onclick="S.th=${i};draw()"></button>`).join('');
+ $('hfg').innerHTML=HF.map((f,i)=>`<button class="ch" style="font-family:${f}" onclick="S.hf=${i};draw()">Wonder</button>`).join('');
+ $('mfg').innerHTML=MF.map((f,i)=>`<button class="ch" style="font-family:${f}" onclick="S.mf=${i};draw()">Message</button>`).join('');
+ $('phg').innerHTML=SH.map((s,i)=>`<button class="ch" onclick="S.ph=${i};draw()">${s}</button>`).join('');
+ $('skg').innerHTML=SK.map(e=>`<button class="sk" onclick="addS('${e}')">${e}</button>`).join('');
+ $('fh').value=S.h;sug();draw();
+ document.addEventListener('pointerdown',e=>{if(!e.target.closest('.stk,.tb,.b')&&sel>-1){sel=-1;document.querySelectorAll('#card .stk.sel').forEach(n=>n.classList.remove('sel'))}});
+}
+
+/* ── share link ── */
+const enc=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const dec=s=>JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g,'+').replace(/_/g,'/')))));
+function mkLink(){return location.origin+location.pathname+'?view=1&d='+enc({o:S.o,h:S.h,t:S.t,m:S.m,f:S.f,th:S.th,hf:S.hf,mf:S.mf,st:S.st.map(a=>[a.e,a.x|0,a.y|0,a.s,a.r|0])})}
+function getLink(){$('lk').value=mkLink();$('wa').href='https://wa.me/?text='+encodeURIComponent('🎉 I made a congratulations card for you! Tap the gift to open it: '+$('lk').value)}
+function copyLink(){getLink();navigator.clipboard?.writeText($('lk').value).then(()=>alert('Link copied!'),()=>{$('lk').select();document.execCommand('copy')})}
+function waGo(a){getLink();a.href='https://wa.me/?text='+encodeURIComponent('🎉 I made a congratulations card for you! Tap the gift to open it: '+$('lk').value)}
+
+/* ── download ── */
+async function dl(c){
+ await document.fonts.ready;fit(c,1);c.classList.add('x');
+ try{const cv=await html2canvas(c,{scale:3,useCORS:true,backgroundColor:null,logging:false});
+  const a=document.createElement('a');a.download='congratulations-card.png';a.href=cv.toDataURL('image/png');a.click()}
+ catch(e){alert('Could not create the PNG. Please try again.')}
+ c.classList.remove('x');fit(c)}
+
+/* ── confetti ── */
+let CC=TH[0].cf;
+function boom(n=140){const cv=$('cv'),x=cv.getContext('2d');cv.width=innerWidth;cv.height=innerHeight;cv.style.display='block';
+ const P=[];for(let i=0;i<n;i++){const a=-Math.PI/2+(Math.random()-.5)*2.4,v=6+Math.random()*11;P.push({x:cv.width/2,y:cv.height*.6,vx:Math.cos(a)*v,vy:Math.sin(a)*v,w:6+Math.random()*7,h:3+Math.random()*4,r:Math.random()*6,vr:(Math.random()-.5)*.4,c:CC[i%CC.length]})}
+ let f=0;(function d(){x.clearRect(0,0,cv.width,cv.height);P.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.25;p.vx*=.99;p.r+=p.vr;x.save();x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=p.c;x.globalAlpha=Math.max(0,1-f/200);x.fillRect(-p.w/2,-p.h/2,p.w,p.h);x.restore()});
+ if(++f<200)requestAnimationFrame(d);else cv.style.display='none'})()}
+
+/* ── share page ── */
+function openGift(){const g=$('gift');if(g.classList.contains('go'))return;g.classList.add('go');$('s2').style.visibility='hidden';
+ setTimeout(()=>{g.style.display='none';$('rv').classList.add('show');fit($('card2'));boom(170)},650)}
+function init(){
+ const q=new URLSearchParams(location.search);
+ if(q.get('view')){
+  let d={};try{d=dec(q.get('d')||'')}catch(e){}
+  const D={o:OC[d.o]?d.o:0,h:String(d.h||'').slice(0,30),t:String(d.t||'').slice(0,40),m:String(d.m||'').slice(0,220),f:String(d.f||'').slice(0,40),th:TH[d.th]?d.th:0,hf:HF[d.hf]?d.hf:0,mf:MF[d.mf]?d.mf:0,ph:0,photo:'',
+   st:(Array.isArray(d.st)?d.st:[]).slice(0,40).map(a=>({e:String(a[0]).slice(0,8),x:+a[1]||0,y:+a[2]||0,s:Math.max(20,Math.min(140,+a[3]||48)),r:+a[4]||0}))};
+  CC=TH[D.th].cf;$('pm').style.display='none';$('ps').classList.add('show');
+  $('s1').textContent=D.f?D.f+' sent you a surprise':'A surprise for you';
+  drawCard($('card2'),D,false);fit($('card2'));
+  document.title='A congratulations card for you 🎉';
+ }else build();
+}
+addEventListener('resize',()=>{fit($('card'));fit($('card2'))});
+init();
+</script>
+</body>
+</html>

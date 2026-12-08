@@ -3,20 +3,59 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>ThunderTechnology – Card Studio</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<title>Card Studio — Free Digital Greeting Cards for Every Occasion | Wondermayank</title>
+<meta name="description" content="Card Studio is a free digital greeting card maker — 300+ interactive wedding, anniversary & birthday invitations plus 35+ occasion cards and 15+ more coming soon. No sign-up needed.">
+<meta name="keywords" content="digital greeting cards, birthday card maker, anniversary card, wedding invitation maker, thank you card maker, valentine card maker, free ecard, card studio, card.wondermayank.in">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://card.wondermayank.in/#app",
+      "name": "Card Studio",
+      "url": "https://card.wondermayank.in/",
+      "description": "A free digital greeting card maker covering 300+ interactive wedding, anniversary & birthday invitations plus 35+ occasions and 15+ more coming soon.",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Any",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
+      "author": { "@type": "Person", "name": "Wondermayank", "url": "https://wondermayank.in/" },
+      "isPartOf": { "@type": "WebSite", "name": "Card Studio", "url": "https://card.wondermayank.in/" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Wondermayank", "item": "https://wondermayank.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Card Studio", "item": "https://card.wondermayank.in/" }
+      ]
+    }
+  ]
+}
+</script>
+
+<meta name="theme-color" content="#e3e8f0">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet"/>
 <style>
+  /* ── NEUMORPHISM TOKENS ── */
   :root {
-    --bg: #f5f4f2;
-    --card-bg: #ffffff;
-    --icon-bg: #f0ede8;
-    --text-dark: #1a1814;
-    --text-mid: #5a5550;
-    --text-soft: #9a948e;
-    --accent: #6a6cff;
-    --radius: 22px;
-    --shadow: 0 4px 24px rgba(0,0,0,0.07);
-    --shadow-hover: 0 12px 40px rgba(0,0,0,0.13);
+    color-scheme: light;
+    --bg: #e3e8f0;
+    --sh-d: #bcc4d3;
+    --sh-l: #ffffff;
+    --text-dark: #2b3040;
+    --text-mid: #434a5e;
+    --text-soft: #5b6278;
+    --accent: #5557e6;
+    --accent-2: #8a5cf0;
+    --radius: 26px;
+
+    --raise:    9px 9px 20px var(--sh-d), -9px -9px 20px var(--sh-l);
+    --raise-sm: 5px 5px 11px var(--sh-d), -5px -5px 11px var(--sh-l);
+    --raise-xs: 3px 3px 7px var(--sh-d), -3px -3px 7px var(--sh-l);
+    --inset:    inset 6px 6px 12px var(--sh-d), inset -6px -6px 12px var(--sh-l);
+    --inset-sm: inset 3px 3px 7px var(--sh-d), inset -3px -3px 7px var(--sh-l);
   }
 
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -28,78 +67,61 @@
     color: var(--text-dark);
   }
 
-  /* ── NOISE TEXTURE OVERLAY ── */
-  body::before {
-    content: '';
-    position: fixed; inset: 0;
-    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
-    pointer-events: none; z-index: 0; opacity: .5;
+  .ico { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+  .ico-fill { width: 1em; height: 1em; fill: currentColor; stroke: none; flex: none; }
+
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+  /* ── DESIGN TOKENS (from the ThunderStudy UI kit, light only) ── */
+  :root {
+    --canvas:#EEF3FF; --surface:#F8FAFF; --ink:#26324A; --muted:#6B6485;
+    --hairline:rgba(38,50,74,.08);
+    --primary:#70A1FC; --primary-active:#5D79B3; --primary-soft:#DCE8FF; --on-primary:#ffffff;
+    --clay-light:rgba(255,255,255,.9); --clay-dark:rgba(110,140,200,.45);
+    --radius-pill:999px; --radius-card:28px;
+    --e-lg:10px 10px 24px var(--clay-dark),-10px -10px 24px var(--clay-light);
+    --ease-out:cubic-bezier(.2,.8,.2,1);
   }
 
-  /* ── HEADER ── */
-  header {
-    position: relative; z-index: 2;
-    padding: 48px 60px 0;
-    display: flex; align-items: center; justify-content: space-between;
-    flex-wrap: wrap; gap: 16px;
-  }
-
-  .brand {
-    display: flex; align-items: center; gap: 14px;
-  }
-
-  .brand-icon {
-    width: 46px; height: 46px;
-    background: linear-gradient(135deg, #f7c948 0%, #ff7c2a 100%);
-    border-radius: 12px;
-    display: flex; align-items: center; justify-content: center;
-    font-size: 22px;
-    box-shadow: 0 4px 14px rgba(255,124,42,0.35);
-  }
-
-  .brand-name {
-    font-family: 'Playfair Display', serif;
-    font-size: 1.6rem;
-    font-weight: 700;
-    letter-spacing: -0.5px;
-    background: linear-gradient(135deg, #1a1814 30%, #6a6cff);
-    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-  }
-
-  .brand-tag {
-    font-size: 0.72rem;
-    font-weight: 500;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    color: var(--text-soft);
-  }
-
-  .header-cta {
-    display: flex; gap: 12px; align-items: center;
-  }
-
-  .btn {
-    padding: 10px 22px;
-    border-radius: 50px;
-    border: none; cursor: pointer;
-    font-family: 'DM Sans', sans-serif;
-    font-size: 0.875rem; font-weight: 500;
-    transition: all .2s ease;
-  }
-
-  .btn-outline {
-    background: transparent;
-    border: 1.5px solid #d8d4ce;
-    color: var(--text-mid);
-  }
-  .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
-
-  .btn-primary {
-    background: linear-gradient(135deg, #6a6cff 0%, #a06cf7 100%);
-    color: #fff;
-    box-shadow: 0 4px 14px rgba(106,108,255,.35);
-  }
-  .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 6px 20px rgba(106,108,255,.45); }
+  /* ── HEADER (UI kit) ── */
+  .nav, .mobile-menu { font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif; }
+  .nav{position:sticky;top:0;z-index:50;-webkit-backdrop-filter:blur(16px) saturate(1.5);backdrop-filter:blur(16px) saturate(1.5);background:color-mix(in srgb,var(--canvas) 80%,transparent);border-bottom:1px solid var(--hairline);box-shadow:0 8px 24px -16px var(--clay-dark);transition:transform .35s var(--ease-out)}
+  .nav.up{transform:translateY(-100%)}
+  .nav .wrap{max-width:1240px;margin:0 auto;padding:0 32px;display:flex;align-items:center;justify-content:space-between;height:76px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px;color:var(--ink);text-decoration:none}
+  .brand-text{display:flex;flex-direction:column;line-height:1.15}
+  .brand-name{color:var(--ink);font-size:17px;font-weight:700;letter-spacing:-.2px}
+  .brand-accent{color:var(--primary)}
+  .brand-by{color:var(--muted);font-size:11.5px;font-weight:400;letter-spacing:.1px}
+  .brand-mark{width:36px;height:36px;border-radius:12px;display:flex;align-items:center;justify-content:center}
+  .brand-mark img{width:32px;height:32px}
+  .nav-right{display:flex;align-items:center;gap:10px}
+  .nav-icons{display:flex;align-items:center;gap:inherit}
+  .nav-request,.ham-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:44px;height:44px;padding:0;border-radius:14px;background:var(--surface);color:var(--ink);font-size:14px;font-weight:600;white-space:nowrap;text-decoration:none;box-shadow:4px 4px 10px var(--clay-dark),-4px -4px 10px var(--clay-light);transition:transform .2s var(--ease-out),color .2s,box-shadow .2s,background .2s}
+  .ham-btn{border:none;cursor:pointer;font-family:inherit}
+  .nav-request:hover,.ham-btn:hover{color:var(--primary);transform:translateY(-2px)}
+  .nav-request:active,.ham-btn:active{transform:scale(.92)}
+  .nav-request:focus-visible,.ham-btn:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
+  .nav-request svg{width:17px;height:17px;flex-shrink:0}
+  .nav-request[aria-current="page"]{background:var(--primary-soft);color:var(--primary)}
+  .ham-icon path{transform-box:fill-box;transform-origin:center;transition:transform .25s ease,opacity .2s ease}
+  .ham-btn[aria-expanded="true"] .ham-top{transform:translateY(6px) rotate(45deg)}
+  .ham-btn[aria-expanded="true"] .ham-mid{opacity:0;transform:scaleX(0)}
+  .ham-btn[aria-expanded="true"] .ham-bot{transform:translateY(-6px) rotate(-45deg)}
+  .mobile-menu{display:flex;flex-direction:column;position:fixed;top:76px;left:0;right:0;z-index:49;background:var(--canvas);border-bottom:1px solid var(--hairline);padding:0 20px;max-height:0;overflow:hidden;transition:max-height .25s ease,padding .25s ease,visibility 0s}
+  .mobile-menu.open{max-height:80vh;overflow-y:auto;padding:8px 20px 20px}
+  .mobile-menu:not(.open){border-bottom-width:0;visibility:hidden;transition:max-height .25s ease,padding .25s ease,visibility 0s .25s}
+  .mobile-menu a{font-size:15px;font-weight:600;color:var(--ink);padding:14px 4px;border-bottom:1px solid var(--hairline);text-decoration:none}
+  .mobile-menu a:hover{color:var(--primary)}
+  .mobile-menu a:last-child{border-bottom:none}
+  .mm{display:none;align-items:center;gap:12px}
+  .mm svg{width:20px;height:20px;flex:none;color:var(--primary)}
+  @media(min-width:1024px){.nav-request{width:auto;padding:0 16px 0 14px}.nav-request::after{content:attr(title);font-size:14px;font-weight:700}.nav-request svg{width:18px;height:18px}}
+  @media(min-width:1100px){.mobile-menu{left:auto;right:20px;width:260px;border:1px solid var(--hairline);border-radius:var(--radius-card);box-shadow:var(--e-lg)}.mobile-menu:not(.open){border-color:transparent;box-shadow:none}}
+  @media(max-width:1023px){.nav-home,.nav-faq{display:none}.mm-home,.mm-faq{display:flex}}
+  @media(max-width:639px){.nav-contact{display:none}.mm-contact{display:flex}.nav .wrap{height:68px;padding:0 20px}.nav-right{gap:8px}.mobile-menu{top:68px}.brand-by{display:none}}
+  @media(max-width:520px){.brand-text{display:none}}
+  @media(max-width:359px){.nav-new{display:none}.mm-new{display:flex}.nav .wrap{padding:0 12px}}
 
   /* ── HERO ── */
   .hero {
@@ -109,509 +131,796 @@
   }
 
   .hero-eyebrow {
-    display: inline-block;
-    background: linear-gradient(90deg, #ffe8f0, #e8eaff);
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--bg);
+    box-shadow: var(--inset-sm);
     border-radius: 50px;
-    padding: 6px 18px;
-    font-size: 0.78rem;
-    font-weight: 500;
-    letter-spacing: 1.5px;
-    text-transform: uppercase;
+    padding: 9px 22px;
+    font-size: 0.82rem; font-weight: 500; letter-spacing: .5px;
     color: var(--accent);
-    margin-bottom: 18px;
+    margin-bottom: 24px;
   }
+  .hero-eyebrow .ico-fill { font-size: 14px; }
 
   .hero h1 {
     font-family: 'Playfair Display', serif;
     font-size: clamp(2rem, 4vw, 3.2rem);
-    font-weight: 700;
-    line-height: 1.18;
-    letter-spacing: -1px;
+    font-weight: 700; line-height: 1.18; letter-spacing: -1px;
     color: var(--text-dark);
-    max-width: 640px;
-    margin: 0 auto 16px;
+    max-width: 640px; margin: 0 auto 16px;
   }
 
   .hero p {
-    font-size: 1rem;
-    color: var(--text-soft);
-    max-width: 460px;
-    margin: 0 auto;
-    line-height: 1.65;
+    font-size: 1rem; color: var(--text-soft);
+    max-width: 460px; margin: 0 auto; line-height: 1.65;
   }
 
   /* ── SEARCH ── */
   .search-wrap {
     position: relative; z-index: 2;
-    max-width: 480px; margin: 32px auto 0;
+    max-width: 600px; margin: 36px auto 0;
     padding: 0 60px;
   }
-  .search-wrap input {
-    width: 100%; padding: 14px 48px 14px 20px;
-    border: 1.5px solid #e2ddd8;
-    border-radius: 50px;
-    background: #fff;
-    font-family: 'DM Sans', sans-serif;
-    font-size: 0.92rem;
+  .search-field { position: relative; }
+  .search-field input {
+    width: 100%; padding: 16px 52px 16px 24px;
+    border: none; border-radius: 50px;
+    background: var(--bg);
+    box-shadow: var(--inset);
+    font-family: 'DM Sans', sans-serif; font-size: 0.95rem;
     color: var(--text-dark);
     outline: none;
-    box-shadow: 0 2px 12px rgba(0,0,0,0.05);
-    transition: border-color .2s, box-shadow .2s;
+    transition: box-shadow .2s;
   }
-  .search-wrap input::placeholder { color: var(--text-soft); }
-  .search-wrap input:focus { border-color: var(--accent); box-shadow: 0 2px 16px rgba(106,108,255,.18); }
-  .search-wrap .search-icon {
-    position: absolute; right: 74px; top: 50%; transform: translateY(-50%);
-    color: var(--text-soft); font-size: 1rem; pointer-events: none;
+  .search-field input::placeholder { color: var(--text-soft); }
+  .search-field input:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .search-field .search-icon {
+    position: absolute; right: 22px; top: 50%; transform: translateY(-50%);
+    color: var(--text-soft); font-size: 1.15rem; pointer-events: none; display: flex;
   }
 
   /* ── SECTION TITLE ── */
   .section-label {
     position: relative; z-index: 2;
-    padding: 48px 60px 0;
+    padding: 52px 60px 0;
     display: flex; align-items: center; gap: 16px;
   }
   .section-label h2 {
     font-family: 'Playfair Display', serif;
-    font-size: 1.35rem; font-weight: 700;
-    color: var(--text-dark);
+    font-size: 1.35rem; font-weight: 700; color: var(--text-dark);
   }
   .section-label .pill {
-    background: #eeeaff; color: var(--accent);
-    border-radius: 50px; padding: 3px 11px;
-    font-size: 0.75rem; font-weight: 600;
+    background: var(--bg); box-shadow: var(--inset-sm);
+    color: var(--accent);
+    border-radius: 50px; padding: 5px 14px;
+    font-size: 0.78rem; font-weight: 600;
   }
 
   /* ── GRID ── */
   .grid {
     position: relative; z-index: 2;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-    gap: 20px;
-    padding: 24px 60px 80px;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 34px;
+    padding: 34px 60px 90px;
+    animation: gridIn .6s ease both;
   }
+  @keyframes gridIn { from { opacity: 0; } to { opacity: 1; } }
 
   /* ── CARD ── */
   .card {
-    background: var(--card-bg);
+    background: var(--bg);
     border-radius: var(--radius);
-    padding: 28px 22px 22px;
+    padding: 28px 22px 24px;
     display: flex; flex-direction: column; align-items: center;
     text-align: center;
     cursor: pointer;
-    transition: transform .28s cubic-bezier(.34,1.56,.64,1), box-shadow .28s ease;
-    box-shadow: var(--shadow);
-    position: relative; overflow: hidden;
-    border: 1.5px solid transparent;
-    background-clip: padding-box;
-    animation: fadeUp .5s ease both;
+    box-shadow: var(--raise);
+    transition: box-shadow .25s ease;
+    text-decoration: none;
   }
-
-  /* gradient border top line per card using pseudo */
-  .card::before {
-    content: '';
-    position: absolute; top: 0; left: 0; right: 0; height: 3px;
-    background: var(--card-accent, linear-gradient(90deg, #a8d8ff, #c4b5fd));
-    opacity: 0;
-    transition: opacity .25s;
-  }
-
-  .card:hover {
-    transform: translateY(-6px);
-    box-shadow: var(--shadow-hover);
-  }
-  .card:hover::before { opacity: 1; }
+  .card:hover { box-shadow: var(--raise-sm); }
+  .card:active { box-shadow: var(--inset); }
 
   .card-icon {
-    width: 90px; height: 90px;
-    border-radius: 20px;
-    background: var(--icon-bg);
+    width: 92px; height: 92px;
+    border-radius: 50%;
+    background: var(--bg);
+    box-shadow: var(--inset);
     display: flex; align-items: center; justify-content: center;
-    font-size: 2.8rem;
-    margin-bottom: 18px;
-    transition: transform .3s cubic-bezier(.34,1.56,.64,1);
+    font-size: 2.6rem;
+    margin-bottom: 22px;
+    transition: box-shadow .25s ease;
   }
-  .card:hover .card-icon { transform: scale(1.1) rotate(-3deg); }
-
-  a.card { text-decoration: none; }
+  .card-icon .ico { color: var(--ic, var(--accent)); stroke-width: 1.5; }
+  .card:hover .card-icon { box-shadow: var(--raise-sm); }
+  .card:active .card-icon { box-shadow: var(--inset-sm); }
 
   .card h3 {
     font-family: 'Playfair Display', serif;
     font-size: 1.2rem; font-weight: 700;
-    margin-bottom: 8px;
-    color: var(--text-dark);
+    margin-bottom: 8px; color: var(--text-dark);
   }
 
   .card p {
-    font-size: 0.82rem;
-    color: var(--text-soft);
-    line-height: 1.55;
-    flex: 1;
+    font-size: 0.85rem; color: var(--text-soft);
+    line-height: 1.55; flex: 1;
   }
 
   .card-arrow {
-    margin-top: 20px;
-    width: 34px; height: 34px;
+    margin-top: 22px;
+    width: 38px; height: 38px;
     border-radius: 50%;
-    background: #f0ede8;
+    background: var(--bg);
+    box-shadow: var(--raise-xs);
     display: flex; align-items: center; justify-content: center;
     color: var(--accent);
-    font-size: 0.95rem;
-    transition: background .2s, transform .2s;
+    font-size: 1rem;
+    transition: box-shadow .25s ease, background .2s ease, color .2s ease, transform .2s ease;
   }
-  .card:hover .card-arrow {
-    background: var(--accent);
+  /* > button turns blue on hover, keyboard focus and click */
+  .card:hover .card-arrow,
+  .card:focus-visible .card-arrow,
+  .card-arrow:hover {
+    background: var(--primary);
     color: #fff;
-    transform: translateX(3px);
+    box-shadow: 4px 4px 12px color-mix(in srgb, var(--primary) 50%, transparent);
+  }
+  .card:active .card-arrow,
+  .card-arrow:active {
+    background: var(--primary-active);
+    color: #fff;
+    transform: scale(.92);
+    box-shadow: 2px 2px 6px color-mix(in srgb, var(--primary-active) 50%, transparent);
   }
 
-  /* accent colors per card */
-  .c1  { --card-accent: linear-gradient(90deg,#ffd6a5,#ffadad); }
-  .c2  { --card-accent: linear-gradient(90deg,#fdffb6,#caffbf); }
-  .c3  { --card-accent: linear-gradient(90deg,#ffc6ff,#bdb2ff); }
-  .c4  { --card-accent: linear-gradient(90deg,#ff9a9e,#fad0c4); }
-  .c5  { --card-accent: linear-gradient(90deg,#a1c4fd,#c2e9fb); }
-  .c6  { --card-accent: linear-gradient(90deg,#d4fc79,#96e6a1); }
-  .c7  { --card-accent: linear-gradient(90deg,#f6d365,#fda085); }
-  .c8  { --card-accent: linear-gradient(90deg,#89f7fe,#66a6ff); }
-  .c9  { --card-accent: linear-gradient(90deg,#fddb92,#d1fdff); }
-  .c10 { --card-accent: linear-gradient(90deg,#a18cd1,#fbc2eb); }
-  .c11 { --card-accent: linear-gradient(90deg,#fccb90,#d57eeb); }
-  .c12 { --card-accent: linear-gradient(90deg,#e0c3fc,#8ec5fc); }
-  .c13 { --card-accent: linear-gradient(90deg,#f093fb,#f5576c); }
-  .c14 { --card-accent: linear-gradient(90deg,#4facfe,#00f2fe); }
-  .c15 { --card-accent: linear-gradient(90deg,#43e97b,#38f9d7); }
-  .c16 { --card-accent: linear-gradient(90deg,#fa709a,#fee140); }
-  .c17 { --card-accent: linear-gradient(90deg,#30cfd0,#667eea); }
-  .c18 { --card-accent: linear-gradient(90deg,#ff9a9e,#fecfef); }
-  .c19 { --card-accent: linear-gradient(90deg,#84fab0,#8fd3f4); }
-  .c20 { --card-accent: linear-gradient(90deg,#ffecd2,#fcb69f); }
-  .c21 { --card-accent: linear-gradient(90deg,#a1ffce,#faffd1); }
-  .c22 { --card-accent: linear-gradient(90deg,#f7971e,#ffd200); }
-  .c23 { --card-accent: linear-gradient(90deg,#bc4e9c,#f80759); }
-  .c24 { --card-accent: linear-gradient(90deg,#4481eb,#04befe); }
-  .c25 { --card-accent: linear-gradient(90deg,#0ba360,#3cba92); }
-  .c26 { --card-accent: linear-gradient(90deg,#e96c6c,#c850c0); }
-  .c27 { --card-accent: linear-gradient(90deg,#ee9ca7,#ffdde1); }
-  .c28 { --card-accent: linear-gradient(90deg,#2af598,#009efd); }
-  .c29 { --card-accent: linear-gradient(90deg,#fbd3e9,#bb1ccc); }
-  .c30 { --card-accent: linear-gradient(90deg,#ffeaa7,#dfe6e9); }
-  .c31 { --card-accent: linear-gradient(90deg,#fd79a8,#e17055); }
+  /* icon colour per card */
+  .c1  { --ic: #d9643a; } .c2  { --ic: #b7791f; } .c3  { --ic: #8e5cf0; } .c4  { --ic: #e0476f; }
+  .c5  { --ic: #b9821a; } .c6  { --ic: #a8693a; } .c7  { --ic: #cf6aa0; } .c8  { --ic: #2a95b8; }
+  .c9  { --ic: #5a63c9; } .c10 { --ic: #2f9e6a; } .c11 { --ic: #7a6ad8; } .c12 { --ic: #4f8fd6; }
+  .c13 { --ic: #6b7a94; } .c14 { --ic: #e0653d; } .c15 { --ic: #d6477d; } .c16 { --ic: #5a8f3d; }
+  .c17 { --ic: #2f86c9; } .c18 { --ic: #2f8f4f; } .c19 { --ic: #c0449a; } .c20 { --ic: #c8873a; }
+  .c21 { --ic: #d9631f; } .c22 { --ic: #8a6a3b; } .c23 { --ic: #6c63d6; } .c24 { --ic: #3d7fd0; }
+  .c25 { --ic: #d98a1f; } .c26 { --ic: #c4527f; } .c27 { --ic: #e0526b; } .c28 { --ic: #1f8a9e; }
+  .c29 { --ic: #b05ac4; } .c30 { --ic: #c2793a; } .c31 { --ic: #3f9a62; }
 
-  /* stagger animation */
-  @keyframes fadeUp {
-    from { opacity:0; transform: translateY(24px); }
-    to   { opacity:1; transform: translateY(0); }
-  }
-  .grid .card:nth-child(1)  { animation-delay: .05s }
-  .grid .card:nth-child(2)  { animation-delay: .10s }
-  .grid .card:nth-child(3)  { animation-delay: .15s }
-  .grid .card:nth-child(4)  { animation-delay: .20s }
-  .grid .card:nth-child(5)  { animation-delay: .25s }
-  .grid .card:nth-child(6)  { animation-delay: .30s }
-  .grid .card:nth-child(7)  { animation-delay: .35s }
-  .grid .card:nth-child(8)  { animation-delay: .40s }
-  .grid .card:nth-child(9)  { animation-delay: .45s }
-  .grid .card:nth-child(10) { animation-delay: .50s }
-  .grid .card:nth-child(n+11) { animation-delay: .55s }
-
-  /* ── FOOTER ── */
-  footer {
-    position: relative; z-index: 2;
-    text-align: center;
-    padding: 28px;
-    font-size: 0.78rem;
-    color: var(--text-soft);
-    border-top: 1px solid #e8e4de;
-  }
-  footer strong { color: var(--text-mid); }
-
-  /* ── AMBIENT BLOBS ── */
-  .blob {
-    position: fixed; border-radius: 50%;
-    pointer-events: none; z-index: 0;
-    filter: blur(90px); opacity: .18;
-  }
-  .blob-1 { width:420px; height:420px; background:#a06cf7; top:-80px; left:-100px; }
-  .blob-2 { width:360px; height:360px; background:#f7c948; bottom:0; right:-60px; }
-  .blob-3 { width:280px; height:280px; background:#6af7c8; top:40%; left:50%; }
+  /* ── FOOTER (UI kit) ── */
+footer.wmf{--f-surface:#F8FAFF;--f-canvas:#EEF3FF;--f-ink:#26324A;--f-body:#4F5D75;--f-muted:#6B6485;--f-hair:rgba(38,50,74,.08);--f-primary:#70A1FC;display:block;position:relative;float:none;clear:both;width:auto;max-width:none;margin:0;padding:64px 0 0;text-align:left;background:var(--f-surface);border:0;border-top:1px solid var(--f-hair);border-radius:0;overflow:visible;color:var(--f-muted);font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;font-weight:400;line-height:1.5;letter-spacing:normal;text-transform:none}
+footer.wmf,footer.wmf *,footer.wmf *::before,footer.wmf *::after{box-sizing:border-box}
+footer.wmf .wmf-wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+footer.wmf .wmf-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px 48px;padding:0 0 48px;margin:0}
+footer.wmf a{text-decoration:none;background:none;box-shadow:none}
+footer.wmf .wmf-brand{display:inline-flex;align-items:center;gap:12px;color:var(--f-ink)}
+footer.wmf .wmf-mark{width:44px;height:44px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:none;box-shadow:none}
+footer.wmf .wmf-mark img{width:36px;height:36px;display:block;max-width:none}
+footer.wmf .wmf-brand-text{display:flex;flex-direction:column;line-height:1.2}
+footer.wmf .wmf-brand-name{color:var(--f-ink);font-size:20px;font-weight:700}
+footer.wmf .wmf-accent{color:var(--f-primary)}
+footer.wmf .wmf-brand-by{color:var(--f-muted);font-size:13px;font-weight:400}
+footer.wmf .wmf-desc{margin:16px 0 0;max-width:300px;color:var(--f-muted);font-size:14px;font-weight:300;line-height:1.55}
+footer.wmf .wmf-mascot{display:inline-flex;align-items:center;gap:12px;margin-top:20px;padding:8px 14px 8px 8px;border:1px solid var(--f-hair);border-radius:18px;background:var(--f-canvas);color:var(--f-ink);transition:transform .2s ease,border-color .2s ease}
+footer.wmf .wmf-mascot:hover,footer.wmf .wmf-mascot:focus-visible{border-color:var(--f-primary);transform:translateY(-2px)}
+footer.wmf .wmf-mascot img{width:72px;height:auto;aspect-ratio:16/9;border-radius:10px;display:block;object-fit:cover;max-width:none}
+footer.wmf .wmf-mascot span{display:flex;flex-direction:column;line-height:1.25}
+footer.wmf .wmf-mascot b{font-size:14px;font-weight:700;color:var(--f-ink)}
+footer.wmf .wmf-mascot small{font-size:12px;color:var(--f-muted)}
+footer.wmf .wmf-social{display:flex;flex-direction:column;gap:14px;margin-top:24px}
+footer.wmf .wmf-social-label{margin-bottom:6px;color:var(--f-muted);font-size:12px;line-height:1.3}
+footer.wmf .wmf-social-row{display:flex;flex-wrap:wrap;gap:8px}
+footer.wmf .wmf-social-btn{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;border:1px solid var(--f-hair);background:var(--f-canvas);color:var(--f-ink);transition:transform .2s ease,color .2s ease,border-color .2s ease}
+footer.wmf .wmf-social-btn:hover,footer.wmf .wmf-social-btn:focus-visible{color:var(--f-primary);border-color:var(--f-primary);transform:translateY(-2px)}
+footer.wmf .wmf-social-btn:active{transform:scale(.95)}
+footer.wmf .wmf-social-btn svg{width:24px;height:24px;display:block}
+footer.wmf .wmf-title{margin:0 0 12px;padding:0;color:var(--f-ink);font-family:inherit;font-size:18px;font-weight:700;line-height:1.4;letter-spacing:normal;text-transform:none}
+footer.wmf .wmf-links{list-style:none;margin:0;padding:0}
+footer.wmf .wmf-links li{margin:0;padding:0;list-style:none}
+footer.wmf .wmf-links a,footer.wmf .wmf-legal a{display:inline-flex;align-items:center;min-height:44px;color:var(--f-body);font-size:15px;font-weight:400;line-height:1.4;transition:color .2s ease}
+footer.wmf .wmf-links a:hover,footer.wmf .wmf-links a:focus-visible,footer.wmf .wmf-legal a:hover,footer.wmf .wmf-legal a:focus-visible{color:var(--f-primary)}
+footer.wmf .wmf-bottom{border-top:1px solid var(--f-hair)}
+footer.wmf .wmf-bottom-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 24px;padding-top:14px;padding-bottom:14px}
+footer.wmf .wmf-copy{color:var(--f-muted);font-size:14px;line-height:1.43;letter-spacing:-.1px}
+footer.wmf .wmf-legal{display:flex;flex-wrap:wrap;gap:0 28px;margin-right:64px}
+@media(max-width:900px){footer.wmf .wmf-grid{grid-template-columns:repeat(3,1fr)}
+footer.wmf .wmf-brand-col{grid-column:1 / -1}
+}
+@media(max-width:640px){footer.wmf{padding-top:48px}
+footer.wmf .wmf-wrap{padding:0 20px}
+footer.wmf .wmf-grid{grid-template-columns:1fr;gap:28px;padding-bottom:32px}
+footer.wmf .wmf-bottom-inner{flex-direction:column;align-items:flex-start}
+footer.wmf .wmf-legal{margin-right:0}
+}
 
   /* ── RESPONSIVE ── */
   @media (max-width: 768px) {
-    header, .hero, .search-wrap, .section-label, .grid {
+    .hero, .search-wrap, .section-label, .grid {
       padding-left: 20px; padding-right: 20px;
     }
     .hero { padding-top: 36px; }
-    .grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 14px; }
-    .card { padding: 20px 16px 16px; }
-    .card-icon { width: 70px; height: 70px; font-size: 2.2rem; }
+    .grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 22px; padding-top: 28px; }
+    .card { padding: 20px 14px 18px; --radius: 22px; }
+    .card-icon { width: 72px; height: 72px; font-size: 2rem; margin-bottom: 16px; }
     .card h3 { font-size: 1rem; }
+    .card p { font-size: 0.8rem; }
+  }
+
+  /* ── FEATURED STUDIO (card.html) & COMING SOON ── */
+  .featured-wrap {
+    position: relative; z-index: 2;
+    max-width: 1120px; margin: 34px auto 0;
+    padding: 0 60px;
+  }
+  .featured-card {
+    display: flex; align-items: center; justify-content: space-between; gap: 24px;
+    background: var(--bg);
+    border-radius: var(--radius);
+    padding: 26px 30px;
+    box-shadow: var(--raise);
+    text-decoration: none;
+    transition: box-shadow .25s ease, transform .2s ease;
+    border: 1px solid rgba(85,87,230,.12);
+  }
+  .featured-card:hover { box-shadow: var(--raise-sm); transform: translateY(-2px); }
+  .featured-card:active { box-shadow: var(--inset); transform: none; }
+  .featured-left { display: flex; align-items: center; gap: 20px; text-align: left; }
+  .featured-icon {
+    width: 72px; height: 72px; flex: none;
+    border-radius: 22px;
+    background: var(--bg);
+    box-shadow: var(--inset);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 2rem; color: var(--accent);
+  }
+  .featured-badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 0.72rem; font-weight: 700; letter-spacing: .5px; text-transform: uppercase;
+    color: var(--accent); margin-bottom: 6px;
+  }
+  .featured-info h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.35rem; font-weight: 700; color: var(--text-dark); margin-bottom: 4px;
+  }
+  .featured-info p { font-size: 0.88rem; color: var(--text-soft); line-height: 1.5; max-width: 620px; }
+  .featured-cta {
+    flex: none;
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 12px 22px; border-radius: 50px;
+    background: var(--accent); color: #fff;
+    font-size: 0.88rem; font-weight: 600;
+    box-shadow: 4px 4px 12px rgba(85,87,230,.35);
+    transition: background .2s ease, transform .2s ease;
+  }
+  .featured-card:hover .featured-cta { background: var(--accent-2); }
+  .card-soon { cursor: default; border: 1.5px dashed rgba(85,87,230,.28); }
+  .card-soon:hover { box-shadow: var(--raise); }
+  .card-soon:active { box-shadow: var(--raise); }
+  @media (max-width: 768px) {
+    .featured-wrap { padding: 0 20px; }
+    .featured-card { flex-direction: column; align-items: flex-start; padding: 20px; }
+    .featured-left { align-items: flex-start; }
+    .featured-icon { width: 56px; height: 56px; font-size: 1.6rem; border-radius: 16px; }
+    .featured-cta { width: 100%; justify-content: center; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .grid { animation: none; }
+    .card, .card-icon, .card-arrow, .featured-card { transition: none; }
   }
 </style>
+<!-- SEO / AEO / GEO / AIO / SXO Meta Tags -->
+<link rel="canonical" href="https://card.wondermayank.in/">
+<link rel="alternate" hreflang="en-IN" href="https://card.wondermayank.in/">
+<link rel="alternate" hreflang="x-default" href="https://card.wondermayank.in/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow">
+<meta name="author" content="Mayank (Wondermayank)">
+<meta name="publisher" content="Wondermayank">
+<meta name="geo.region" content="IN-MP">
+<meta name="geo.placename" content="Sironj, Madhya Pradesh, India">
+<meta name="geo.position" content="24.1016;77.6908">
+<meta name="ICBM" content="24.1016, 77.6908">
+<meta name="language" content="English">
+<meta http-equiv="content-language" content="en-IN">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Card Studio — Wondermayank">
+<meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://card.wondermayank.in/">
+<meta property="og:title" content="Card Studio — Free Digital Greeting Cards for Every Occasion | Wondermayank">
+<meta property="og:description" content="Card Studio is a free digital greeting card maker — 300+ interactive wedding, anniversary & birthday invitations plus 35+ occasion cards and 15+ more coming soon.">
+<meta property="og:image" content="https://project.wondermayank.in/img/og-love-card.png">
+<meta property="og:image:secure_url" content="https://project.wondermayank.in/img/og-love-card.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Card Studio — Free Digital Greeting Cards for Every Occasion | Wondermayank">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@wondermayankx">
+<meta name="twitter:creator" content="@wondermayankx">
+<meta name="twitter:title" content="Card Studio — Free Digital Greeting Cards for Every Occasion | Wondermayank">
+<meta name="twitter:description" content="Card Studio is a free digital greeting card maker — 300+ interactive wedding, anniversary & birthday invitations plus 35+ occasion cards and 15+ more coming soon.">
+<meta name="twitter:image" content="https://project.wondermayank.in/img/og-love-card.png">
+<meta name="twitter:image:alt" content="Card Studio — Free Digital Greeting Cards for Every Occasion | Wondermayank">
+<link rel="alternate" type="text/plain" title="LLMs Index" href="https://project.wondermayank.in/llms.txt">
+<link rel="alternate" type="text/plain" title="LLMs Full Context" href="https://project.wondermayank.in/llms-full.txt">
+<link rel="alternate" type="text/plain" title="AI Crawler Policy" href="https://project.wondermayank.in/ai.txt">
+<script type="application/ld+json" data-schema="heavy">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://card.wondermayank.in/#website", "url": "https://card.wondermayank.in/", "name": "Card Studio — Wondermayank", "inLanguage": "en-IN", "publisher": {"@id": "https://card.wondermayank.in/#org"}}, {"@type": "Organization", "@id": "https://card.wondermayank.in/#org", "name": "Wondermayank", "url": "https://wondermayank.in/", "logo": {"@type": "ImageObject", "url": "https://card.wondermayank.in/favicon.svg"}, "founder": {"@id": "https://wondermayank.in/#person"}, "sameAs": ["https://github.com/wondermayank/card", "https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "Person", "@id": "https://wondermayank.in/#person", "name": "Mayank", "alternateName": "Wondermayank", "url": "https://wondermayank.in/", "jobTitle": "Founder & Developer", "address": {"@type": "PostalAddress", "addressLocality": "Sironj", "addressRegion": "Madhya Pradesh", "addressCountry": "IN"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "ImageObject", "@id": "https://card.wondermayank.in/#primaryimage", "url": "https://project.wondermayank.in/img/og-love-card.png", "contentUrl": "https://project.wondermayank.in/img/og-love-card.png", "width": 1200, "height": 630, "caption": "Card Studio"}, {"@type": "WebPage", "@id": "https://card.wondermayank.in/#webpage", "url": "https://card.wondermayank.in/", "name": "Card Studio — Free Digital Greeting Cards for Every Occasion | Wondermayank", "description": "Card Studio is a free digital greeting card maker — 300+ interactive wedding, anniversary & birthday invitations plus 35+ occasion cards and 15+ more coming soon.", "keywords": "digital greeting cards, birthday card maker, anniversary card, wedding invitation maker, thank you card maker, valentine card maker, free ecard, card studio", "inLanguage": "en-IN", "dateModified": "2026-12-08", "isPartOf": {"@id": "https://card.wondermayank.in/#website"}, "primaryImageOfPage": {"@id": "https://card.wondermayank.in/#primaryimage"}, "breadcrumb": {"@id": "https://card.wondermayank.in/#breadcrumb"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", "h2", ".hero-sub", ".aeo-geo-guide p"]}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://card.wondermayank.in/#org"}, "mainEntity": {"@id": "https://card.wondermayank.in/#app"}}, {"@type": "BreadcrumbList", "@id": "https://card.wondermayank.in/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://wondermayank.in/"}, {"@type": "ListItem", "position": 2, "name": "Card Studio", "item": "https://card.wondermayank.in/"}]}, {"@type": "WebApplication", "@id": "https://card.wondermayank.in/#app", "name": "Card Studio", "url": "https://card.wondermayank.in/", "description": "Card Studio is a free digital greeting card maker — 300+ interactive wedding, anniversary & birthday invitations plus 35+ occasion cards and 15+ more coming soon.", "applicationCategory": "LifestyleApplication", "applicationSubCategory": "Love Web Application", "operatingSystem": "Any (Web Browser)", "browserRequirements": "Requires JavaScript. Requires HTML5.", "inLanguage": "en-IN", "isAccessibleForFree": true, "featureList": ["Wondermayank tool — 100% free and ad-free", "300+ interactive Wedding, Anniversary & Birthday templates in card.html", "35+ occasion greeting card makers + 15+ more coming soon", "Runs client-side in your browser for privacy", "Works on desktop and mobile browsers"], "image": {"@id": "https://card.wondermayank.in/#primaryimage"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock"}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://card.wondermayank.in/#org"}}]}</script>
 </head>
 <body>
-
-<!-- ambient blobs -->
-<div class="blob blob-1"></div>
-<div class="blob blob-2"></div>
-<div class="blob blob-3"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<defs>
+<symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2.5l2 6.5 6.5 2-6.5 2-2 6.5-2-6.5-6.5-2 6.5-2z"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol>
+<symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+<symbol id="i-flower" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.4"/><circle cx="12" cy="11" r="2.4"/><circle cx="9" cy="8" r="2.4"/><circle cx="15" cy="8" r="2.4"/><circle cx="12" cy="8" r="1"/><path d="M12 13.5V21M12 18c-3 0-4-1.5-4-3 2.5 0 4 1 4 3zM12 17c3 0 4-1.5 4-3-2.5 0-4 1-4 3z"/></symbol>
+<symbol id="i-cake" viewBox="0 0 24 24"><rect x="4" y="12" width="16" height="8" rx="2"/><path d="M4 15.5c2 1.5 4-1.5 6 0s4-1.5 6 0c1.5 1 3 .8 4 0M12 12V9M12 3c1.5 1.5 1.5 3 0 3.5-1.5-.5-1.5-2 0-3.5zM8 12V10M16 12V10"/></symbol>
+<symbol id="i-ring" viewBox="0 0 24 24"><circle cx="12" cy="15" r="5.5"/><path d="M9 5.5 10.5 3.5h3L15 5.5 12 9z M9 5.5h6"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.5s-8-4.8-8-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 8 2.7c0 5.4-8 10.2-8 10.2z"/></symbol>
+<symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5v1.5A3 3 0 0 0 8 10.5M16 6h3v1.5a3 3 0 0 1-3 3M12 13v4M9.5 17h5M8 20h8"/></symbol>
+<symbol id="i-bear" viewBox="0 0 24 24"><circle cx="7" cy="5.5" r="2.2"/><circle cx="17" cy="5.5" r="2.2"/><circle cx="12" cy="10" r="5"/><circle cx="12" cy="12" r="1.7"/><path d="M10 9v.6M14 9v.6M7 20c0-3 2-4.7 5-4.7s5 1.7 5 4.7"/></symbol>
+<symbol id="i-dress" viewBox="0 0 24 24"><path d="M10 3h4l.8 6L19 21H5l4.2-12z M9.2 9h5.6"/></symbol>
+<symbol id="i-bottle" viewBox="0 0 24 24"><path d="M10.5 3h3v2h-3zM9 5h6v2H9z"/><rect x="8" y="7" width="8" height="14" rx="2"/><path d="M8 11.5h3M8 14.5h3M8 17.5h3"/></symbol>
+<symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5zM6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5M22 9v6"/></symbol>
+<symbol id="i-clover" viewBox="0 0 24 24"><circle cx="8.7" cy="8.7" r="3.3"/><circle cx="15.3" cy="8.7" r="3.3"/><circle cx="8.7" cy="15.3" r="3.3"/><circle cx="15.3" cy="15.3" r="3.3"/><path d="M12 12c0 4 1 7 4 9"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5zM18 3.5v3M16.5 5h3"/></symbol>
+<symbol id="i-thought" viewBox="0 0 24 24"><path d="M7 15a4 4 0 0 1-.4-8 5.5 5.5 0 0 1 10.6 1.3A3.6 3.6 0 0 1 17 15z"/><circle cx="8" cy="18.5" r="1.2"/><circle cx="5" cy="21" r=".8"/></symbol>
+<symbol id="i-candle" viewBox="0 0 24 24"><rect x="9" y="10" width="6" height="11" rx="1"/><path d="M12 3c2 2.5 2 4 0 5-2-1-2-2.5 0-5zM12 8v2"/></symbol>
+<symbol id="i-rainbow" viewBox="0 0 24 24"><path d="M3 18a9 9 0 0 1 18 0M6 18a6 6 0 0 1 12 0M9 18a3 3 0 0 1 6 0"/></symbol>
+<symbol id="i-letter" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 5.5L21 7"/><path d="M12 18s-2.5-1.5-2.5-3.2a1.4 1.4 0 0 1 2.5-.8 1.4 1.4 0 0 1 2.5.8c0 1.7-2.5 3.2-2.5 3.2z"/></symbol>
+<symbol id="i-olive" viewBox="0 0 24 24"><path d="M5 20c3-6 7-10 14-15M9 15c-3 0-4-2-4-4 3 0 4 2 4 4zM12 12c0-3 2-4.5 4-4.5 0 3-1.5 4.5-4 4.5zM14 17c-1-2.5 0-4.5 2.5-5.5.500 2.5-.500 4.5-2.5 5.5z"/></symbol>
+<symbol id="i-plane" viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-6.5 18-4-7-7-4z"/></symbol>
+<symbol id="i-tree" viewBox="0 0 24 24"><path d="M12 3l-4.5 6h2.5L6 14.5h3L4.5 20h15L15 14.5h3L14 9h2.5z M12 20v2.5"/></symbol>
+<symbol id="i-burst" viewBox="0 0 24 24"><circle cx="12" cy="11" r="1"/><path d="M12 3v4M12 15v4M4 11h4M16 11h4M6.3 5.3l2.8 2.8M14.9 13.9l2.8 2.8M17.7 5.3l-2.8 2.8M9.1 13.9l-2.8 2.8"/></symbol>
+<symbol id="i-egg" viewBox="0 0 24 24"><path d="M12 3c3.5 0 6 5.5 6 10a6 6 0 0 1-12 0c0-4.5 2.5-10 6-10zM6.5 13l2.5-2 3 2 3-2 2.5 2"/></symbol>
+<symbol id="i-pumpkin" viewBox="0 0 24 24"><ellipse cx="12" cy="14" rx="8" ry="6.5"/><path d="M12 7.5c-2.5 2.5-2.5 10.5 0 13M12 7.5c2.5 2.5 2.5 10.5 0 13M12 7.5V4c1 0 2 .5 2.5 1.5"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></symbol>
+<symbol id="i-hourglass" viewBox="0 0 24 24"><path d="M6 3h12M6 21h12M7 3c0 5 3 6 5 9-2 3-5 4-5 9M17 3c0 5-3 6-5 9 2 3 5 4 5 9"/></symbol>
+<symbol id="i-jar" viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="3" rx="1"/><path d="M8 6v1.5C5.5 9 5 10.5 5 12v6a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3v-6c0-1.5-.5-3-3-4.5V6M12 11.5l1 2.1 2.3.3-1.7 1.6.4 2.3-2-1.1-2 1.1.4-2.3-1.7-1.6 2.3-.3z"/></symbol>
+<symbol id="i-sunrise" viewBox="0 0 24 24"><path d="M3 18h18M7 18a5 5 0 0 1 10 0M12 7v2M5.5 10.5l1.4 1.4M18.5 10.5l-1.4 1.4M3 14h2M19 14h2M7 21.5h10"/></symbol>
+<symbol id="i-cat" viewBox="0 0 24 24"><path d="M4 4l4 3a8 8 0 0 1 8 0l4-3v9a8 8 0 0 1-16 0z"/><path d="M9 11v1.2M15 11v1.2M11 15h2M12 15v1c-.5.8-1.2 1-2 .800M12 16c.5.8 1.2 1 2 .800"/></symbol>
+<symbol id="i-balloon" viewBox="0 0 24 24"><ellipse cx="12" cy="9" rx="6" ry="7"/><path d="M12 16l-1.2 2h2.4zM12 18c-1 1.5 1 2.5 0 4"/></symbol>
+<symbol id="i-ship" viewBox="0 0 24 24"><path d="M3 14h18l-2.5 6h-13zM7 14V9h10v5M10 9V5h4v4M3 22.5c1.5-1 3-1 4.5 0s3 1 4.5 0 3-1 4.5 0 3 1 4.5 0" /><path d="M3 22.5"/></symbol>
+<symbol id="i-house" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 9.5V20h14V9.5M10 20v-6h4v6"/></symbol>
+<symbol id="i-friends" viewBox="0 0 24 24"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2.5 20c0-3.5 2.5-6 5.5-6s5.5 2.5 5.5 6M13.5 14.3c.7-.2 1.5-.3 2.5-.3 3 0 5.5 2.5 5.5 6"/></symbol>
+<symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4c-8 0-15 3-15 11 0 2 .4 3.5 1 5 1 .2 2 .3 3 .3C16 20.3 20 14 20 4zM6 19C9 14 12 11 16 9"/></symbol>
+</defs>
+</svg>
 
 <!-- HEADER -->
-<header>
-  <div class="brand">
-    <div class="brand-icon">⚡</div>
-    <div>
-      <div class="brand-name">ThunderTechnology</div>
-      <div class="brand-tag">Card Studio</div>
-    </div>
-  </div>
-
+<header class="nav">
+<div class="wrap">
+<a aria-label="Card Studio by Wondermayank" class="brand" href="https://card.wondermayank.in/">
+<span class="brand-mark">
+<img alt="Card Studio logo" height="32" src="favicon.svg" width="32"/>
+</span>
+<span class="brand-text">
+<span class="brand-name">Card<span class="brand-accent">Studio</span></span>
+<span class="brand-by">by Wondermayank</span>
+</span>
+</a>
+<div class="nav-right">
+<!-- CONTACT / THEME / MOCK TEST -->
+<nav aria-label="Main navigation" class="nav-icons">
+<a aria-label="Home" class="nav-request nav-home" href="https://card.wondermayank.in/" title="Home"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"></path><path d="M5 10v10h14V10"></path><path d="M10 20v-6h4v6"></path></svg></a>
+<a aria-label="FAQ" class="nav-request nav-faq" href="https://wondermayank.in/faq" title="FAQ"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"></path></svg></a>
+<a aria-label="New" class="nav-request nav-new" href="https://wondermayank.in/new" title="New"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"></path><path d="M19 15.5v4M17 17.5h4"></path></svg></a>
+</nav>
+<a aria-label="Contact" class="nav-request nav-contact" href="https://wondermayank.in/contact" title="Contact" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"></path><path d="M14 3v5h5"></path><path d="M12 12v6M9 15h6"></path></svg></a>
+<button aria-controls="mobileMenu" aria-expanded="false" aria-label="Menu" class="ham-btn" id="hamBtn">
+<svg aria-hidden="true" class="ham-icon" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="20"><path class="ham-top" d="M3 6h18"></path><path class="ham-mid" d="M3 12h18"></path><path class="ham-bot" d="M3 18h18"></path></svg>
+</button>
+</div>
+</div>
 </header>
+
+<div class="mobile-menu" id="mobileMenu">
+<a class="mm mm-home" href="https://card.wondermayank.in/"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v10h14V10"/></svg><span>Home</span></a>
+<a class="mm mm-faq" href="https://wondermayank.in/faq"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/></svg><span>FAQ</span></a>
+<a class="mm mm-new" href="https://wondermayank.in/new"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg><span>New</span></a>
+<a class="mm mm-contact" href="https://wondermayank.in/contact"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 8 8 6 8-6"/></svg><span>Contact</span></a>
+<a href="https://github.com/wondermayank/card" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+<a href="https://wondermayank.in/about">About</a>
+</div>
+
 
 <!-- HERO -->
 <div class="hero">
-  <div class="hero-eyebrow">✦ Cards for every moment</div>
+  <div class="hero-eyebrow"><svg class="ico-fill" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spark"/></svg> 300+ Interactive Templates &middot; 35+ Occasions &middot; 15+ More Coming Soon</div>
   <h1>Send the perfect card, every time</h1>
   <p>Beautiful, heartfelt cards crafted with care — for celebrations, gratitude, love, and everything in between.</p>
 </div>
 
 <!-- SEARCH -->
 <div class="search-wrap">
-  <input type="text" placeholder="Search card categories…" id="searchInput" oninput="filterCards()"/>
-  <span class="search-icon">🔍</span>
+  <div class="search-field">
+    <input type="text" placeholder="Search card categories…" id="searchInput" aria-label="Search card categories" oninput="filterCards()"/>
+    <span class="search-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg></span>
+  </div>
+</div>
+
+<!-- FEATURED INTERACTIVE STUDIO (card.html) -->
+<div class="featured-wrap">
+  <a href="card.html" class="featured-card">
+    <div class="featured-left">
+      <div class="featured-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-letter"/></svg></div>
+      <div class="featured-info">
+        <div class="featured-badge"><svg class="ico-fill" style="font-size:12px" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spark"/></svg> Interactive 3D Studio &middot; card.html</div>
+        <h2>300+ Wedding, Anniversary &amp; Birthday Invitations</h2>
+        <p>Pick a style, type your names, upload a photo, customize 3D falling petals &amp; wax seal, and download your invitation as a single self-contained HTML file.</p>
+      </div>
+    </div>
+    <span class="featured-cta">Open Studio <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></span>
+  </a>
 </div>
 
 <!-- SECTION LABEL -->
 <div class="section-label">
   <h2>All Categories</h2>
-  <span class="pill" id="countPill">31</span>
+  <span class="pill" id="countPill">36</span>
+  <span class="pill">15+ More Coming Soon</span>
 </div>
 
 <!-- GRID -->
 <div class="grid" id="cardGrid">
 
-  <a href="https://wondermayank.github.io/card/thankyou" class="card c1">
-    <div class="card-icon">💐</div>
+  <a href="card.html" class="card c3">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-letter"/></svg></div>
+    <h3>Interactive Card Studio</h3>
+    <p>300 animated Wedding, Anniversary &amp; Birthday cards in one studio</p>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
+  </a>
+
+  <a href="thankyou.html" class="card c1">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-flower"/></svg></div>
     <h3>Thank You</h3>
     <p>Express gratitude with heartfelt messages</p>
-    <div class="card-arrow">›</div>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
   </a>
 
-  <a href="https://wondermayank.github.io/card/birthday" class="card c2">
-    <div class="card-icon">🎂</div>
+  <a href="birthday.html" class="card c2">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-cake"/></svg></div>
     <h3>Birthday</h3>
     <p>Celebrate special birthdays with personalized cards</p>
-    <div class="card-arrow">›</div>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
   </a>
 
-  <a href="https://wondermayank.github.io/card/anniversary" class="card c3">
-    <div class="card-icon">💍</div>
+  <a href="anniversary.html" class="card c3">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ring"/></svg></div>
     <h3>Anniversary</h3>
     <p>Celebrate love and milestones together</p>
-    <div class="card-arrow">›</div>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
   </a>
 
-  <a href="valentine" class="card c4">
-    <div class="card-icon">💝</div>
+  <a href="valentine.html" class="card c4">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-heart"/></svg></div>
     <h3>Valentine</h3>
     <p>Express your love with heartfelt Valentine cards</p>
-    <div class="card-arrow">›</div>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
   </a>
 
-  <a href="https://wondermayank.github.io/card/congratulations" class="card c5">
-    <div class="card-icon">🏆</div>
+  <a href="congratulations.html" class="card c5">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-trophy"/></svg></div>
     <h3>Congratulations</h3>
     <p>Celebrate achievements and milestones</p>
-    <div class="card-arrow">›</div>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
   </a>
 
-  <a href="https://wondermayank.github.io/card/gellwellsoon" class="card c6">
-    <div class="card-icon">🧸</div>
+  <a href="gellwellsoon.html" class="card c6">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-bear"/></svg></div>
     <h3>Get Well Soon</h3>
     <p>Send healing wishes and support</p>
-    <div class="card-arrow">›</div>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
   </a>
 
-  <a href="https://wondermayank.github.io/card/wedding" class="card c7">
-    <div class="card-icon">👰</div>
+  <a href="wedding.html" class="card c7">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-dress"/></svg></div>
     <h3>Wedding</h3>
     <p>Invite guests to celebrate your special day</p>
-    <div class="card-arrow">›</div>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
   </a>
 
-  <a href="https://wondermayank.github.io/card/newbaby" class="card c8">
-    <div class="card-icon">🍼</div>
+  <a href="weddingv2.html" class="card c7">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ring"/></svg></div>
+    <h3>Wedding Invitation v2</h3>
+    <p>Enhanced multi-theme digital wedding invitation creator</p>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
+  </a>
+
+  <a href="newbaby.html" class="card c8">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-bottle"/></svg></div>
     <h3>New Baby</h3>
     <p>Welcome new life with joy and love</p>
-    <div class="card-arrow">›</div>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
   </a>
 
-  <a href="https://wondermayank.github.io/card/graduation" class="card c9">
-    <div class="card-icon">🎓</div>
+  <a href="graduation.html" class="card c9">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-cap"/></svg></div>
     <h3>Graduation</h3>
     <p>Honor academic achievements and new beginnings</p>
-    <div class="card-arrow">›</div>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
   </a>
 
-  <a href="https://wondermayank.github.io/card/cheer" class="card c10">
-    <div class="card-icon">🍀</div>
+  <a href="cheer.html" class="card c10">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-clover"/></svg></div>
     <h3>Good Luck</h3>
     <p>Send encouragement and cheer them on</p>
-    <div class="card-arrow">›</div>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
   </a>
 
-  <a href="https://wondermayank.github.io/card/care" class="card c11">
-    <div class="card-icon">🌙</div>
+  <a href="care.html" class="card c11">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-moon"/></svg></div>
     <h3>Missing You</h3>
     <p>Share memories and let them know you care</p>
-    <div class="card-arrow">›</div>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
   </a>
 
-  <a href="https://wondermayank.github.io/card/thoughts" class="card c12">
-    <div class="card-icon">💭</div>
+  <a href="thoughts.html" class="card c12">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-thought"/></svg></div>
     <h3>Thinking of You</h3>
     <p>Let them know they're always in your thoughts</p>
-    <div class="card-arrow">›</div>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
   </a>
 
-  <a href="https://wondermayank.github.io/card/times" class="card c13">
-    <div class="card-icon">🕊️</div>
+  <a href="times.html" class="card c13">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-candle"/></svg></div>
     <h3>Sympathy</h3>
     <p>Offer comfort and support during difficult times</p>
-    <div class="card-arrow">›</div>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
   </a>
 
-  <a href="https://wondermayank.github.io/card/just" class="card c14">
-    <div class="card-icon">🌈</div>
+  <a href="just.html" class="card c14">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-rainbow"/></svg></div>
     <h3>Just Because</h3>
     <p>Send a smile just because — no reason needed</p>
-    <div class="card-arrow">›</div>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
   </a>
 
-  <a href="https://wondermayank.github.io/card/first" class="card c15">
-    <div class="card-icon">💌</div>
+  <a href="first.html" class="card c15">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-letter"/></svg></div>
     <h3>Crush Ask Out</h3>
     <p>Make the first move with creative, charming cards</p>
-    <div class="card-arrow">›</div>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
   </a>
 
-  <a href="https://wondermayank.github.io/card/sorry" class="card c16">
-    <div class="card-icon">🙏</div>
+  <a href="sorry.html" class="card c16">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-olive"/></svg></div>
     <h3>Apology</h3>
     <p>Say sorry with thoughtful, sincere messages</p>
-    <div class="card-arrow">›</div>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
   </a>
 
-  <a href="https://wondermayank.github.io/card/long" class="card c17">
-    <div class="card-icon">✈️</div>
+  <a href="long.html" class="card c17">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plane"/></svg></div>
     <h3>Long Distance</h3>
     <p>Stay connected and warm across the miles</p>
-    <div class="card-arrow">›</div>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
   </a>
 
-  <a href="https://wondermayank.github.io/card/christmas" class="card c18">
-    <div class="card-icon">🎄</div>
+  <a href="christmas.html" class="card c18">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tree"/></svg></div>
     <h3>Christmas</h3>
     <p>Spread holiday cheer with festive wishes</p>
-    <div class="card-arrow">›</div>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
   </a>
 
-  <a href="https://wondermayank.github.io/card/newyear" class="card c19">
-    <div class="card-icon">🎆</div>
+  <a href="newyear.html" class="card c19">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-burst"/></svg></div>
     <h3>New Year</h3>
     <p>Share hopes, resolutions and fresh beginnings</p>
-    <div class="card-arrow">›</div>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
   </a>
 
-  <a href="https://wondermayank.github.io/card/easter" class="card c20">
-    <div class="card-icon">🐣</div>
+  <a href="easter.html" class="card c20">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-egg"/></svg></div>
     <h3>Easter</h3>
     <p>Send joyful Easter blessings and greetings</p>
-    <div class="card-arrow">›</div>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
   </a>
 
-  <a href="https://wondermayank.github.io/card/halloween" class="card c21">
-    <div class="card-icon">🎃</div>
+  <a href="halloween.html" class="card c21">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pumpkin"/></svg></div>
     <h3>Halloween</h3>
     <p>Send spooky, fun Halloween wishes</p>
-    <div class="card-arrow">›</div>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
   </a>
 
-  <a href="https://wondermayank.github.io/card/formal" class="card c22">
-    <div class="card-icon">📜</div>
+  <a href="formal.html" class="card c22">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-doc"/></svg></div>
     <h3>Formal Invite</h3>
     <p>Professional invitations for special events</p>
-    <div class="card-arrow">›</div>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
   </a>
 
-  <a href="https://wondermayank.github.io/card/precious" class="card c23">
-    <div class="card-icon">⏳</div>
+  <a href="precious.html" class="card c23">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-hourglass"/></svg></div>
     <h3>Time Capsule</h3>
     <p>Preserve precious memories for the future</p>
-    <div class="card-arrow">›</div>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
   </a>
 
-  <a href="https://wondermayank.github.io/card/ways" class="card c24">
-    <div class="card-icon">🫙</div>
+  <a href="ways.html" class="card c24">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-jar"/></svg></div>
     <h3>Wish Jar</h3>
     <p>Share wishes and dreams in creative ways</p>
-    <div class="card-arrow">›</div>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
   </a>
 
-  <a href="https://wondermayank.github.io/card/career" class="card c25">
-    <div class="card-icon">🌅</div>
+  <a href="career.html" class="card c25">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sunrise"/></svg></div>
     <h3>Retirement</h3>
     <p>Celebrate a lifetime of career achievements</p>
-    <div class="card-arrow">›</div>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
   </a>
 
-  <a href="https://wondermayank.github.io/card/memories" class="card c26">
-    <div class="card-icon">🐱</div>
+  <a href="memories.html" class="card c26">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-cat"/></svg></div>
     <h3>Cat Lovers</h3>
     <p>Celebrate the joy of feline friendship and memories</p>
-    <div class="card-arrow">›</div>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
   </a>
 
-  <a href="https://wondermayank.github.io/card/celebrating" class="card c27">
-    <div class="card-icon">🎈</div>
-    <h3>Balloon Celebration</h3>
+  <a href="celebrating.html" class="card c27">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-balloon"/></svg></div>
+    <h3>Celebrating Moments</h3>
     <p>Mark any joyful occasion worth celebrating</p>
-    <div class="card-arrow">›</div>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
   </a>
 
-  <a href="https://wondermayank.github.io/card/journey" class="card c28">
-    <div class="card-icon">🚢</div>
+  <a href="balloon-celebration.html" class="card c27">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-balloon"/></svg></div>
+    <h3>Balloon Celebration</h3>
+    <p>Festive floating balloon celebration cards</p>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
+  </a>
+
+  <a href="journey.html" class="card c28">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ship"/></svg></div>
+    <h3>Journey Ahead</h3>
+    <p>Send warm wishes for new adventures and travels</p>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
+  </a>
+
+  <a href="bon-voyage.html" class="card c28">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plane"/></svg></div>
     <h3>Bon Voyage</h3>
-    <p>Wish them a safe and wonderful journey ahead</p>
-    <div class="card-arrow">›</div>
+    <p>Wish them a safe and wonderful trip ahead</p>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
   </a>
 
-  <a href="https://wondermayank.github.io/card/home" class="card c29">
-    <div class="card-icon">🏡</div>
+  <a href="home.html" class="card c29">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-house"/></svg></div>
+    <h3>New Home</h3>
+    <p>Warm wishes for a bright new chapter at home</p>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
+  </a>
+
+  <a href="housewarming.html" class="card c29">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-house"/></svg></div>
     <h3>Housewarming</h3>
-    <p>Celebrate the joy of their beautiful new home</p>
-    <div class="card-arrow">›</div>
+    <p>Celebrate Griha Pravesh &amp; their beautiful new home</p>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
   </a>
 
-  <a href="https://wondermayank.github.io/card/bestie" class="card c30">
-    <div class="card-icon">👯</div>
+  <a href="bestie.html" class="card c30">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-friends"/></svg></div>
     <h3>Friendship (Bestie)</h3>
     <p>Celebrate your one-of-a-kind special bond</p>
-    <div class="card-arrow">›</div>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
   </a>
 
-  <a href="https://wondermayank.github.io/card/self" class="card c31">
-    <div class="card-icon">🌿</div>
+  <a href="self.html" class="card c31">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-leaf"/></svg></div>
     <h3>Self-Care Reminder</h3>
     <p>Remind someone to slow down and take care</p>
-    <div class="card-arrow">›</div>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
+  </a>
+
+  <a href="https://github.com/wondermayank/card" target="_blank" rel="noopener noreferrer" class="card card-soon c3">
+    <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spark"/></svg></div>
+    <h3>15+ More Coming Soon</h3>
+    <p>New festivals, invitations &amp; interactive card themes are on the way — star on GitHub!</p>
+    <div class="card-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></div>
   </a>
 
 </div>
 
 <!-- FOOTER -->
-<footer>
-  Crafted with ⚡ by <strong>ThunderTechnology</strong> &nbsp;·&nbsp; All rights reserved © 2025
+<footer class="wmf">
+<svg aria-hidden="true" focusable="false" height="0" style="position:absolute" width="0">
+<defs>
+<symbol id="i-instagram" viewBox="0 0 2500 2500"><defs><radialGradient id="ig-grad-a" cx="332.14" cy="2511.81" r="3263.54" gradientUnits="userSpaceOnUse"><stop offset=".09" stop-color="#fa8f21"/><stop offset=".78" stop-color="#d82d7e"/></radialGradient><radialGradient id="ig-grad-b" cx="1516.14" cy="2623.81" r="2572.12" gradientUnits="userSpaceOnUse"><stop offset=".64" stop-color="#8c3aaa" stop-opacity="0"/><stop offset="1" stop-color="#8c3aaa"/></radialGradient></defs><path d="M833.4,1250c0-230.11,186.49-416.7,416.6-416.7s416.7,186.59,416.7,416.7-186.59,416.7-416.7,416.7S833.4,1480.11,833.4,1250m-225.26,0c0,354.5,287.36,641.86,641.86,641.86S1891.86,1604.5,1891.86,1250,1604.5,608.14,1250,608.14,608.14,895.5,608.14,1250M1767.27,582.69a150,150,0,1,0,150.06-149.94h-0.06a150.07,150.07,0,0,0-150,149.94M745,2267.47c-121.87-5.55-188.11-25.85-232.13-43-58.36-22.72-100-49.78-143.78-93.5s-70.88-85.32-93.5-143.68c-17.16-44-37.46-110.26-43-232.13-6.06-131.76-7.27-171.34-7.27-505.15s1.31-373.28,7.27-505.15c5.55-121.87,26-188,43-232.13,22.72-58.36,49.78-100,93.5-143.78s85.32-70.88,143.78-93.5c44-17.16,110.26-37.46,232.13-43,131.76-6.06,171.34-7.27,505-7.27s373.28,1.31,505.15,7.27c121.87,5.55,188,26,232.13,43,58.36,22.62,100,49.78,143.78,93.5s70.78,85.42,93.5,143.78c17.16,44,37.46,110.26,43,232.13,6.06,131.87,7.27,171.34,7.27,505.15s-1.21,373.28-7.27,505.15c-5.55,121.87-25.95,188.11-43,232.13-22.72,58.36-49.78,100-93.5,143.68s-85.42,70.78-143.78,93.5c-44,17.16-110.26,37.46-232.13,43-131.76,6.06-171.34,7.27-505.15,7.27s-373.28-1.21-505-7.27M734.65,7.57c-133.07,6.06-224,27.16-303.41,58.06C349,97.54,279.38,140.35,209.81,209.81S97.54,349,65.63,431.24c-30.9,79.46-52,170.34-58.06,303.41C1.41,867.93,0,910.54,0,1250s1.41,382.07,7.57,515.35c6.06,133.08,27.16,223.95,58.06,303.41,31.91,82.19,74.62,152,144.18,221.43S349,2402.37,431.24,2434.37c79.56,30.9,170.34,52,303.41,58.06C868,2498.49,910.54,2500,1250,2500s382.07-1.41,515.35-7.57c133.08-6.06,223.95-27.16,303.41-58.06,82.19-32,151.86-74.72,221.43-144.18s112.18-139.24,144.18-221.43c30.9-79.46,52.1-170.34,58.06-303.41,6.06-133.38,7.47-175.89,7.47-515.35s-1.41-382.07-7.47-515.35c-6.06-133.08-27.16-224-58.06-303.41-32-82.19-74.72-151.86-144.18-221.43S2150.95,97.54,2068.86,65.63c-79.56-30.9-170.44-52.1-303.41-58.06C1632.17,1.51,1589.56,0,1250.1,0S868,1.41,734.65,7.57" fill="url(#ig-grad-a)"/><path d="M833.4,1250c0-230.11,186.49-416.7,416.6-416.7s416.7,186.59,416.7,416.7-186.59,416.7-416.7,416.7S833.4,1480.11,833.4,1250m-225.26,0c0,354.5,287.36,641.86,641.86,641.86S1891.86,1604.5,1891.86,1250,1604.5,608.14,1250,608.14,608.14,895.5,608.14,1250M1767.27,582.69a150,150,0,1,0,150.06-149.94h-0.06a150.07,150.07,0,0,0-150,149.94M745,2267.47c-121.87-5.55-188.11-25.85-232.13-43-58.36-22.72-100-49.78-143.78-93.5s-70.88-85.32-93.5-143.68c-17.16-44-37.46-110.26-43-232.13-6.06-131.76-7.27-171.34-7.27-505.15s1.31-373.28,7.27-505.15c5.55-121.87,26-188,43-232.13,22.72-58.36,49.78-100,93.5-143.78s85.32-70.88,143.78-93.5c44-17.16,110.26-37.46,232.13-43,131.76-6.06,171.34-7.27,505-7.27s373.28,1.31,505.15,7.27c121.87,5.55,188,26,232.13,43,58.36,22.62,100,49.78,143.78,93.5s70.78,85.42,93.5,143.78c17.16,44,37.46,110.26,43,232.13,6.06,131.87,7.27,171.34,7.27,505.15s-1.21,373.28-7.27,505.15c-5.55,121.87-25.95,188.11-43,232.13-22.72,58.36-49.78,100-93.5,143.68s-85.42,70.78-143.78,93.5c-44,17.16-110.26,37.46-232.13,43-131.76,6.06-171.34,7.27-505.15,7.27s-373.28-1.21-505-7.27M734.65,7.57c-133.07,6.06-224,27.16-303.41,58.06C349,97.54,279.38,140.35,209.81,209.81S97.54,349,65.63,431.24c-30.9,79.46-52,170.34-58.06,303.41C1.41,867.93,0,910.54,0,1250s1.41,382.07,7.57,515.35c6.06,133.08,27.16,223.95,58.06,303.41,31.91,82.19,74.62,152,144.18,221.43S349,2402.37,431.24,2434.37c79.56,30.9,170.34,52,303.41,58.06C868,2498.49,910.54,2500,1250,2500s382.07-1.41,515.35-7.57c133.08-6.06,223.95-27.16,303.41-58.06,82.19-32,151.86-74.72,221.43-144.18s112.18-139.24,144.18-221.43c30.9-79.46,52.1-170.34,58.06-303.41,6.06-133.38,7.47-175.89,7.47-515.35s-1.41-382.07-7.47-515.35c-6.06-133.08-27.16-224-58.06-303.41-32-82.19-74.72-151.86-144.18-221.43S2150.95,97.54,2068.86,65.63c-79.56-30.9-170.44-52.1-303.41-58.06C1632.17,1.51,1589.56,0,1250.1,0S868,1.41,734.65,7.57" fill="url(#ig-grad-b)"/></symbol>
+<symbol id="i-youtube" viewBox="0 0 256 180"><path fill="red" d="M250.346 28.075A32.18 32.18 0 0 0 227.69 5.418C207.824 0 127.87 0 127.87 0S47.912.164 28.046 5.582A32.18 32.18 0 0 0 5.39 28.24c-6.009 35.298-8.34 89.084.165 122.97a32.18 32.18 0 0 0 22.656 22.657c19.866 5.418 99.822 5.418 99.822 5.418s79.955 0 99.82-5.418a32.18 32.18 0 0 0 22.657-22.657c6.338-35.348 8.291-89.1-.164-123.134"/><path fill="#fff" d="m102.421 128.06l66.328-38.418l-66.328-38.418z"/></symbol>
+<symbol id="i-x" viewBox="0 0 512 512"><path fill="currentColor" d="M389.2 48h70.6L305.6 224.2L487 464H345L233.7 318.6L106.5 464H35.8l164.9-188.5L26.8 48h145.6l100.5 132.9zm-24.8 373.8h39.1L151.1 88h-42z"/></symbol>
+<symbol id="i-reddit" viewBox="0 0 256 256"><circle cx="128" cy="128" r="128" fill="#ff4500"/><path fill="#fff" d="M213.15 129.22c0-10.376-8.391-18.617-18.617-18.617a18.74 18.74 0 0 0-12.97 5.189c-12.818-9.157-30.368-15.107-49.9-15.87l8.544-39.981l27.773 5.95c.307 7.02 6.104 12.667 13.278 12.667c7.324 0 13.275-5.95 13.275-13.278c0-7.324-5.95-13.275-13.275-13.275c-5.188 0-9.768 3.052-11.904 7.478l-30.976-6.562c-.916-.154-1.832 0-2.443.458c-.763.458-1.22 1.22-1.371 2.136l-9.464 44.558c-19.837.612-37.692 6.562-50.662 15.872a18.74 18.74 0 0 0-12.971-5.188c-10.377 0-18.617 8.391-18.617 18.617c0 7.629 4.577 14.037 10.988 16.939a33.6 33.6 0 0 0-.458 5.646c0 28.686 33.42 52.036 74.621 52.036c41.202 0 74.622-23.196 74.622-52.036a35 35 0 0 0-.458-5.646c6.408-2.902 10.985-9.464 10.985-17.093M85.272 142.495c0-7.324 5.95-13.275 13.278-13.275c7.324 0 13.275 5.95 13.275 13.275s-5.95 13.278-13.275 13.278c-7.327.15-13.278-5.953-13.278-13.278m74.317 35.251c-9.156 9.157-26.553 9.768-31.588 9.768c-5.188 0-22.584-.765-31.59-9.768c-1.371-1.373-1.371-3.51 0-4.883c1.374-1.371 3.51-1.371 4.884 0c5.8 5.8 18.008 7.782 26.706 7.782s21.058-1.983 26.704-7.782c1.374-1.371 3.51-1.371 4.884 0c1.22 1.373 1.22 3.51 0 4.883m-2.443-21.822c-7.325 0-13.275-5.95-13.275-13.275s5.95-13.275 13.275-13.275c7.327 0 13.277 5.95 13.277 13.275c0 7.17-5.95 13.275-13.277 13.275"/></symbol>
+<symbol id="i-telegram" viewBox="0 0 256 256"><defs><linearGradient id="tg-grad" x1="50%" x2="50%" y1="0%" y2="100%"><stop offset="0%" stop-color="#2aabee"/><stop offset="100%" stop-color="#229ed9"/></linearGradient></defs><path fill="url(#tg-grad)" d="M128 0C94.06 0 61.48 13.494 37.5 37.49A128.04 128.04 0 0 0 0 128c0 33.934 13.5 66.514 37.5 90.51C61.48 242.506 94.06 256 128 256s66.52-13.494 90.5-37.49c24-23.996 37.5-56.576 37.5-90.51s-13.5-66.514-37.5-90.51C194.52 13.494 161.94 0 128 0"/><path fill="#fff" d="M57.94 126.648q55.98-24.384 74.64-32.152c35.56-14.786 42.94-17.354 47.76-17.441c1.06-.017 3.42.245 4.96 1.49c1.28 1.05 1.64 2.47 1.82 3.467c.16.996.38 3.266.2 5.038c-1.92 20.24-10.26 69.356-14.5 92.026c-1.78 9.592-5.32 12.808-8.74 13.122c-7.44.684-13.08-4.912-20.28-9.63c-11.26-7.386-17.62-11.982-28.56-19.188c-12.64-8.328-4.44-12.906 2.76-20.386c1.88-1.958 34.64-31.748 35.26-34.45c.08-.338.16-1.598-.6-2.262c-.74-.666-1.84-.438-2.64-.258c-1.14.256-19.12 12.152-54 35.686c-5.1 3.508-9.72 5.218-13.88 5.128c-4.56-.098-13.36-2.584-19.9-4.708c-8-2.606-14.38-3.984-13.82-8.41c.28-2.304 3.46-4.662 9.52-7.072"/></symbol>
+</defs>
+</svg>
+
+<div class="wmf-wrap">
+<div class="wmf-grid">
+<div class="wmf-brand-col">
+<a aria-label="WonderMayank home" class="wmf-brand" href="https://wondermayank.in/">
+<span class="wmf-mark"><img alt="WonderMayank logo" decoding="async" height="36" loading="lazy" src="favicon.svg" width="36"></span>
+<span class="wmf-brand-text">
+<span class="wmf-brand-name">Wonder<span class="wmf-accent">Mayank</span></span>
+<span class="wmf-brand-by">Web Developer &amp; Creator</span>
+</span>
+</a>
+<p class="wmf-desc">Free project tools, vibecoding experiments and exam-prep resources for Indian students.</p>
+<a aria-label="Meet Tiny and Byte, the Wondermayank mascots" class="wmf-mascot" href="https://wondermayank.in/mascot/">
+<img alt="Tiny and Byte, the Wondermayank mascots" decoding="async" height="40" loading="lazy" src="https://wondermayank.in/mascot/img/duo-thumb.webp" width="72">
+<span><b>Meet Tiny &amp; Byte</b><small>Our mascots</small></span>
+</a>
+<div class="wmf-social">
+<div>
+<div class="wmf-social-label">Wondermayank</div>
+<div class="wmf-social-row">
+<a aria-label="Wondermayank on Instagram" class="wmf-social-btn" href="https://www.instagram.com/wondermayank" rel="noopener noreferrer" target="_blank" title="Instagram"><svg aria-hidden="true"><use href="#i-instagram"></use></svg></a>
+<a aria-label="Wondermayank on YouTube" class="wmf-social-btn" href="https://www.youtube.com/@wondermayank" rel="noopener noreferrer" target="_blank" title="YouTube"><svg aria-hidden="true"><use href="#i-youtube"></use></svg></a>
+<a aria-label="Wondermayank on X" class="wmf-social-btn" href="https://x.com/wondermayankx" rel="noopener noreferrer" target="_blank" title="X"><svg aria-hidden="true"><use href="#i-x"></use></svg></a>
+<a aria-label="Wondermayank on Reddit" class="wmf-social-btn" href="https://www.reddit.com/user/wondermayankx" rel="noopener noreferrer" target="_blank" title="Reddit"><svg aria-hidden="true"><use href="#i-reddit"></use></svg></a>
+<a aria-label="Wondermayank on Telegram" class="wmf-social-btn" href="https://t.me/wondermayank" rel="noopener noreferrer" target="_blank" title="Telegram"><svg aria-hidden="true"><use href="#i-telegram"></use></svg></a>
+</div>
+</div>
+<div>
+<div class="wmf-social-label">ThunderStudy</div>
+<div class="wmf-social-row">
+<a aria-label="ThunderStudy on Instagram" class="wmf-social-btn" href="https://www.instagram.com/thunderstudyx" rel="noopener noreferrer" target="_blank" title="Instagram"><svg aria-hidden="true"><use href="#i-instagram"></use></svg></a>
+<a aria-label="ThunderStudy on YouTube" class="wmf-social-btn" href="https://www.youtube.com/@thunderstudy_official" rel="noopener noreferrer" target="_blank" title="YouTube"><svg aria-hidden="true"><use href="#i-youtube"></use></svg></a>
+<a aria-label="ThunderStudy on X" class="wmf-social-btn" href="https://x.com/thunderstudyx" rel="noopener noreferrer" target="_blank" title="X"><svg aria-hidden="true"><use href="#i-x"></use></svg></a>
+<a aria-label="ThunderStudy on Reddit" class="wmf-social-btn" href="https://www.reddit.com/user/thunderstudyx" rel="noopener noreferrer" target="_blank" title="Reddit"><svg aria-hidden="true"><use href="#i-reddit"></use></svg></a>
+<a aria-label="ThunderStudy on Telegram" class="wmf-social-btn" href="https://t.me/thunderstudy" rel="noopener noreferrer" target="_blank" title="Telegram"><svg aria-hidden="true"><use href="#i-telegram"></use></svg></a>
+</div>
+</div>
+</div>
+</div>
+<nav aria-label="ThunderStudy">
+<h2 class="wmf-title">ThunderStudy</h2>
+<ul class="wmf-links">
+<li><a href="https://thunderstudy.indevs.in/">ThunderStudy</a></li>
+<li><a href="https://thundertest.indevs.in/">CBT Mock</a></li>
+<li><a aria-label="ThunderStudy blog" href="https://blog.thunderstudy.indevs.in/">Blog</a></li>
+<li><a aria-label="ThunderStudy AI home" href="https://ai.thunderstudy.indevs.in/">AI</a></li>
+</ul>
+</nav>
+<nav aria-label="Support">
+<h2 class="wmf-title">Support</h2>
+<ul class="wmf-links">
+<li><a aria-label="Wondermayank FAQ" href="https://wondermayank.in/faq">FAQ</a></li>
+<li><a aria-label="Email Wondermayank" href="https://wondermayank.in/mail">Mail</a></li>
+<li><a href="https://wondermayank.in/contact">Contact</a></li>
+<li><a href="https://wondermayank.in/copyright">Copyright</a></li>
+<li><a href="https://wondermayank.in/legal">Legal</a></li>
+</ul>
+</nav>
+<nav aria-label="wondermayank">
+<h2 class="wmf-title">wondermayank</h2>
+<ul class="wmf-links">
+<li><a href="https://make.wondermayank.in/">Vibecoding</a></li>
+<li><a href="https://project.wondermayank.in/">Useful Projects</a></li>
+<li><a href="https://wondermayank.in/">Portfolio</a></li>
+<li><a href="https://wondermayank.in/about">About</a></li>
+<li><a href="https://wondermayank.in/new">New</a></li>
+<li><a href="https://wondermayank.in/mascot/">Mascot</a></li>
+<li><a aria-label="Wondermayank blog" href="https://blog.wondermayank.indevs.in/">Blog</a></li>
+</ul>
+</nav>
+</div>
+</div>
+<div class="wmf-bottom">
+<div class="wmf-wrap wmf-bottom-inner">
+<div class="wmf-copy">Made by <a href="https://wondermayank.in" style="color:inherit;text-decoration:underline;text-underline-offset:3px">wondermayank.in</a> &nbsp;·&nbsp; <a href="https://github.com/wondermayank/card" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;text-underline-offset:3px">GitHub (wondermayank/card)</a> &nbsp;·&nbsp; &copy; 2026 WonderMayank. All rights reserved.</div>
+<nav aria-label="Legal" class="wmf-legal">
+<a href="LICENSE-MIT">MIT License</a>
+<a href="LICENSE-APACHE">Apache-2.0</a>
+<a href="https://wondermayank.in/cookies">Cookies</a>
+<a href="https://wondermayank.in/terms">Terms</a>
+<a href="https://wondermayank.in/privacy">Privacy</a>
+<a href="https://wondermayank.in/disclaimer">Disclaimer</a>
+<a href="https://wondermayank.in/sitemap">Sitemap</a>
+</nav>
+</div>
+</div>
 </footer>
 
 <script>
@@ -623,10 +932,25 @@
       const text = c.innerText.toLowerCase();
       const match = text.includes(q);
       c.style.display = match ? '' : 'none';
-      if (match) visible++;
+      if (match && !c.classList.contains('card-soon')) visible++;
     });
     document.getElementById('countPill').textContent = visible;
   }
+</script>
+<script>
+  /* mobile menu */
+  (function(){
+    var ham=document.getElementById('hamBtn'), menu=document.getElementById('mobileMenu');
+    if(!ham||!menu) return;
+    ham.addEventListener('click',function(){ var o=menu.classList.toggle('open'); ham.setAttribute('aria-expanded',o?'true':'false'); });
+    menu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click',function(){ menu.classList.remove('open'); ham.setAttribute('aria-expanded','false'); }); });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&menu.classList.contains('open')){ menu.classList.remove('open'); ham.setAttribute('aria-expanded','false'); ham.focus(); } });
+  })();
+  /* header hides on scroll down, returns on scroll up */
+  (function(){var n=document.querySelector('.nav');if(!n)return;var l=window.scrollY,t=false;
+    function f(){var y=window.scrollY,d=y-l;if(Math.abs(d)>6){n.classList.toggle('up',d>0&&y>120);l=y;if(n.classList.contains('up')){var m=document.getElementById('mobileMenu'),h=document.getElementById('hamBtn');if(m&&m.classList.contains('open')&&h)h.click()}}
+    if(y<40)n.classList.remove('up');t=false}
+    window.addEventListener('scroll',function(){if(!t){t=true;requestAnimationFrame(f)}},{passive:true})})();
 </script>
 </body>
 </html>

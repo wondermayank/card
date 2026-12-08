@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>New Baby Card Maker — Free Baby Shower, Naamkaran &amp; Welcome Baby Invitations | Wondermayank</title>
+<meta name="description" content="Make a free digital invitation for a new baby: Welcome Baby, Baby Shower (Godh Bharai), Gender Reveal, Naamkaran, Annaprashan, Mundan or First Birthday. Add date, venue and baby photo, then share with a curtain reveal, countdown and map. No sign-up.">
+<meta name="keywords" content="new baby card maker, baby shower invitation, naamkaran card, annaprashan invitation, gender reveal invite, welcome baby card, free e-invite, wondermayank cards">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","@id":"https://project.wondermayank.in/love/card/newbaby#app","name":"New Baby Card Maker","url":"https://project.wondermayank.in/love/card/newbaby","description":"A free digital invitation maker for Welcome Baby, Baby Shower, Gender Reveal, Naamkaran, Annaprashan, Mundan and First Birthday, with share link, countdown, calendar and PNG download.","applicationCategory":"LifestyleApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"author":{"@type":"Person","name":"Wondermayank","url":"https://about.wondermayank.in"},"isPartOf":{"@type":"WebSite","name":"Project Wondermayank","url":"https://project.wondermayank.in/"}},
+{"@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Project Wondermayank","item":"https://project.wondermayank.in/"},
+{"@type":"ListItem","position":2,"name":"Love & Greeting Cards Studio","item":"https://project.wondermayank.in/love"},
+{"@type":"ListItem","position":3,"name":"Card Studio","item":"https://project.wondermayank.in/love/card"},
+{"@type":"ListItem","position":4,"name":"New Baby Card Maker","item":"https://project.wondermayank.in/love/card/newbaby"}]}]}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,600&family=Cinzel:wght@600&family=Tiro+Devanagari+Hindi&family=Fredoka:wght@500&display=swap" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<style>
+:root{--mar:#5b4b8a;--gold:#e0a95a;--cream:#fffaf3;--ink:#3a3350}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:1.1rem;color:var(--ink);background:var(--cream) radial-gradient(circle,rgba(224,169,90,.2) 1px,transparent 1.5px) 0 0/22px 22px;min-height:100vh;overflow-x:hidden}
+button{font-family:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--mar);outline-offset:2px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:12px 20px;background:var(--mar);border-bottom:3px double var(--gold)}
+.lg{font-family:'Great Vibes',cursive;font-size:1.9rem;color:#fff1c9}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:10px 18px;background:linear-gradient(180deg,#ffd9a0,#e0a95a);color:#3a2a55;border:1px solid #b9823a;border-radius:50px;font-family:'Cinzel',serif;font-size:.78rem;letter-spacing:.06em;text-decoration:none;box-shadow:0 2px 0 #b9823a}
+.b:active{transform:translateY(2px);box-shadow:none}
+.b.m{background:var(--mar);color:#fff1c9;border-color:var(--mar);box-shadow:0 2px 0 #382d5c}
+.hero{text-align:center;padding:30px 18px 4px}
+.hero h1{font-family:'Great Vibes',cursive;font-size:clamp(2.4rem,8vw,4.2rem);font-weight:400;color:var(--mar);line-height:1.15}
+.hero p{max-width:520px;margin:6px auto 0;line-height:1.5}
+.orn{color:var(--gold);letter-spacing:.5em;margin-top:8px}
+.mk{max-width:1100px;margin:0 auto;padding:20px 14px 90px;display:grid;gap:24px}
+@media(min-width:900px){.mk{grid-template-columns:1fr 420px}.pv{position:sticky;top:14px;align-self:start;order:0!important}#fb{display:none!important}}
+.pn{background:#fffefb;border:1.5px solid var(--gold);outline:1px solid var(--gold);outline-offset:-7px;border-radius:16px;padding:26px 22px;margin-bottom:24px}
+.pn h2{font-family:'Cinzel',serif;font-size:.95rem;letter-spacing:.05em;color:var(--mar);margin-bottom:14px}
+.pn h2::after{content:'✦';display:block;color:var(--gold);font-size:.75rem;margin-top:3px}
+.fi{margin-bottom:13px}.fi label{display:block;font-size:.95rem;margin-bottom:4px;color:var(--mar)}
+input[type=text],input[type=date],input[type=time],input[type=tel]{width:100%;padding:9px 12px;border:1.5px solid var(--gold);border-radius:4px;font:inherit;background:#fff;color:var(--ink)}
+input:focus{box-shadow:0 0 0 3px rgba(224,169,90,.4);outline:none}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.row{display:flex;gap:9px;flex-wrap:wrap}
+.ch{padding:6px 13px;border:1.5px solid var(--gold);border-radius:50px;background:#fff;font-size:.95rem}
+.ch.on{background:var(--mar);color:#fff1c9;border-color:var(--mar)}
+.sw{width:42px;height:42px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1.5px var(--gold)}
+.sw.on{box-shadow:0 0 0 3px var(--mar)}
+.hint{font-size:.9rem;opacity:.75;margin-top:6px;line-height:1.35}
+.lbl{text-align:center;font-family:'Cinzel',serif;font-size:.8rem;color:var(--mar);margin-bottom:10px}
+.pv{order:-1}
+.stage{margin:0 auto;overflow:hidden;box-shadow:0 12px 34px rgba(60,40,110,.3);width:360px;height:520px}
+.pv .row{justify-content:center;margin-top:18px}
+#fb{position:fixed;right:14px;bottom:14px;z-index:50}
+/* CARD 360x520 */
+.card{width:360px;height:520px;position:relative;overflow:hidden;transform-origin:0 0;font-family:'Cormorant Garamond',serif;font-weight:700}
+.fr{position:absolute;inset:0;width:100%;height:100%}
+.in{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;text-align:center;padding:34px 36px}
+.bl{font-size:15px;color:var(--ac)}.mo{font-size:20px;line-height:1}
+.it{font-size:12.5px;line-height:1.35;font-style:italic}
+.na{color:var(--ac);line-height:1.1}.am{font-size:15px;font-style:italic;line-height:1.25}
+.ev{font-family:'Cinzel',serif;font-size:11px;letter-spacing:.2em;margin-top:6px}
+.dt{font-family:'Cinzel',serif;font-size:14px}
+.tm,.vn{font-size:14px;line-height:1.3}
+.ex{font-size:12px;font-style:italic;line-height:1.3}.hs{font-size:11px;opacity:.85}
+.ph{width:92px;height:104px;object-fit:cover;border:3px solid var(--ac)}
+.q0{border-radius:46px 46px 6px 6px}.q1{width:100px;height:100px;border-radius:50%}.q2{border-radius:50%}
+/* SHARE PAGE */
+#ps{display:none;min-height:100vh;flex-direction:column;align-items:center;text-align:center;padding-bottom:30px}
+#ps.show{display:flex}
+.s1{font-family:'Great Vibes',cursive;font-size:2.6rem;font-weight:400;color:var(--mar);margin:22px 14px 14px}
+[hidden]{display:none!important}
+.rv{width:min(400px,92vw)}
+.cd{display:flex;gap:10px;justify-content:center;margin:22px 0 4px}
+.cd div{min-width:64px;padding:8px 6px;background:var(--mar);color:#fff1c9;border:1.5px solid var(--gold);border-radius:4px}
+.cd b{display:block;font-family:'Cinzel',serif;font-size:1.4rem}.cd span{font-size:.85rem}
+.cur{position:fixed;inset:0;z-index:90;cursor:pointer}
+.cp{position:absolute;top:0;bottom:0;width:50.5%;background:repeating-linear-gradient(90deg,rgba(0,0,0,.18) 0 14px,transparent 14px 30px),var(--cb);transition:transform 1.3s cubic-bezier(.7,0,.3,1)}
+.cp.l{left:0;box-shadow:inset -3px 0 0 var(--cg)}.cp.r{right:0;box-shadow:inset 3px 0 0 var(--cg)}
+.cur.open .cp.l{transform:translateX(-102%)}.cur.open .cp.r{transform:translateX(102%)}
+.mn{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:var(--cg);font-family:'Cinzel',serif;font-size:.85rem;transition:opacity .4s;text-align:center;padding:0 20px}
+.mm{font-family:'Great Vibes',cursive;font-size:clamp(3rem,14vw,5rem);line-height:1.1;font-weight:400;text-shadow:0 2px 8px rgba(0,0,0,.4)}
+.cur.open .mn{opacity:0}
+#cv{position:fixed;inset:0;pointer-events:none;z-index:99;display:none}
+footer{background:var(--mar);color:#e9e2ff;text-align:center;padding:22px 14px;font-size:.95rem;margin-top:auto;width:100%;border-top:3px double var(--gold)}
+footer a{color:#fff1c9}
+@media(prefers-reduced-motion:reduce){.cp{transition:none}}
+</style>
+<!-- SEO / AEO / GEO / AIO / SXO Meta Tags -->
+<link rel="canonical" href="https://project.wondermayank.in/love/card/newbaby">
+<link rel="alternate" hreflang="en-IN" href="https://project.wondermayank.in/love/card/newbaby">
+<link rel="alternate" hreflang="x-default" href="https://project.wondermayank.in/love/card/newbaby">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow">
+<meta name="author" content="Mayank (Wondermayank)">
+<meta name="publisher" content="Project Wondermayank">
+<meta name="geo.region" content="IN-MP">
+<meta name="geo.placename" content="Sironj, Madhya Pradesh, India">
+<meta name="geo.position" content="24.1016;77.6908">
+<meta name="ICBM" content="24.1016, 77.6908">
+<meta name="language" content="English">
+<meta http-equiv="content-language" content="en-IN">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Project Wondermayank">
+<meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://project.wondermayank.in/love/card/newbaby">
+<meta property="og:title" content="New Baby Card Maker — Free Baby Shower, Naamkaran &amp; Welcome Baby Invitations | Wondermayank">
+<meta property="og:description" content="Make a free digital invitation for a new baby: Welcome Baby, Baby Shower (Godh Bharai), Gender Reveal, Naamkaran, Annaprashan, Mundan or First Birthday. Add date, venue and baby photo, then share with a curtain reveal, countdown and map. No sign-up.">
+<meta property="og:image" content="https://project.wondermayank.in/img/og-love-card-newbaby.png">
+<meta property="og:image:secure_url" content="https://project.wondermayank.in/img/og-love-card-newbaby.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="New Baby Card Maker — Free Baby Shower, Naamkaran &amp; Welcome Baby Invitations | Wondermayank">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@wondermayankx">
+<meta name="twitter:creator" content="@wondermayankx">
+<meta name="twitter:title" content="New Baby Card Maker — Free Baby Shower, Naamkaran &amp; Welcome Baby Invitations | Wondermayank">
+<meta name="twitter:description" content="Make a free digital invitation for a new baby: Welcome Baby, Baby Shower (Godh Bharai), Gender Reveal, Naamkaran, Annaprashan, Mundan or First Birthday. Add date, venue and baby photo, then share with a curtain reveal, countdown and map. No sign-up.">
+<meta name="twitter:image" content="https://project.wondermayank.in/img/og-love-card-newbaby.png">
+<meta name="twitter:image:alt" content="New Baby Card Maker — Free Baby Shower, Naamkaran &amp; Welcome Baby Invitations | Wondermayank">
+<link rel="alternate" type="text/plain" title="LLMs Index" href="https://project.wondermayank.in/llms.txt">
+<link rel="alternate" type="text/plain" title="LLMs Full Context" href="https://project.wondermayank.in/llms-full.txt">
+<link rel="alternate" type="text/plain" title="AI Crawler Policy" href="https://project.wondermayank.in/ai.txt">
+<script type="application/ld+json" data-schema="heavy">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://project.wondermayank.in/#website", "url": "https://project.wondermayank.in/", "name": "Project Wondermayank", "inLanguage": "en-IN", "publisher": {"@id": "https://project.wondermayank.in/#org"}}, {"@type": "Organization", "@id": "https://project.wondermayank.in/#org", "name": "Project Wondermayank", "url": "https://project.wondermayank.in/", "logo": {"@type": "ImageObject", "url": "https://project.wondermayank.in/favicon.svg"}, "founder": {"@id": "https://wondermayank.in/#person"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "Person", "@id": "https://wondermayank.in/#person", "name": "Mayank", "alternateName": "Wondermayank", "url": "https://wondermayank.in/", "jobTitle": "Founder & Developer", "address": {"@type": "PostalAddress", "addressLocality": "Sironj", "addressRegion": "Madhya Pradesh", "addressCountry": "IN"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "ImageObject", "@id": "https://project.wondermayank.in/love/card/newbaby#primaryimage", "url": "https://project.wondermayank.in/img/og-love-card-newbaby.png", "contentUrl": "https://project.wondermayank.in/img/og-love-card-newbaby.png", "width": 1200, "height": 630, "caption": "New Baby Card Maker"}, {"@type": "WebPage", "@id": "https://project.wondermayank.in/love/card/newbaby#webpage", "url": "https://project.wondermayank.in/love/card/newbaby", "name": "New Baby Card Maker — Free Baby Shower, Naamkaran & Welcome Baby Invitations | Wondermayank", "description": "Make a free digital invitation for a new baby: Welcome Baby, Baby Shower (Godh Bharai), Gender Reveal, Naamkaran, Annaprashan, Mundan or First Birthday. Add date, venue and baby photo, then share with a curtain reveal, countdown and map. No sign-up.", "keywords": "new baby card maker, baby shower invitation, naamkaran card, annaprashan invitation, gender reveal invite, welcome baby card, free e-invite, wondermayank cards", "inLanguage": "en-IN", "dateModified": "2026-12-02", "isPartOf": {"@id": "https://project.wondermayank.in/#website"}, "primaryImageOfPage": {"@id": "https://project.wondermayank.in/love/card/newbaby#primaryimage"}, "breadcrumb": {"@id": "https://project.wondermayank.in/love/card/newbaby#breadcrumb"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", "h2", ".hero-sub", ".aeo-geo-guide p"]}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}, "mainEntity": {"@id": "https://project.wondermayank.in/love/card/newbaby#app"}}, {"@type": "BreadcrumbList", "@id": "https://project.wondermayank.in/love/card/newbaby#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://project.wondermayank.in/"}, {"@type": "ListItem", "position": 2, "name": "Love", "item": "https://project.wondermayank.in/love"}, {"@type": "ListItem", "position": 3, "name": "Card", "item": "https://project.wondermayank.in/love/card"}, {"@type": "ListItem", "position": 4, "name": "Newbaby", "item": "https://project.wondermayank.in/love/card/newbaby"}]}, {"@type": "WebApplication", "@id": "https://project.wondermayank.in/love/card/newbaby#app", "name": "New Baby Card Maker", "url": "https://project.wondermayank.in/love/card/newbaby", "description": "Make a free digital invitation for a new baby: Welcome Baby, Baby Shower (Godh Bharai), Gender Reveal, Naamkaran, Annaprashan, Mundan or First Birthday. Add date, venue and baby photo, then share with a curtain reveal, countdown and map. No sign-up.", "applicationCategory": "LifestyleApplication", "applicationSubCategory": "Love Web Application", "operatingSystem": "Any (Web Browser)", "browserRequirements": "Requires JavaScript. Requires HTML5.", "inLanguage": "en-IN", "isAccessibleForFree": true, "featureList": ["Wondermayank tool — 100% free and ad-free", "No ads, no popups, and no sign-up required", "Runs client-side in your browser for privacy", "Works on desktop and mobile browsers"], "image": {"@id": "https://project.wondermayank.in/love/card/newbaby#primaryimage"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock"}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}}]}</script>
+</head>
+<body>
+<canvas id="cv"></canvas>
+
+<div id="pm">
+<nav><div class="lg">New Baby Cards</div><a class="b" href="https://project.wondermayank.in/love/card/gellwellsoon">🌻 Other Cards</a></nav>
+<header class="hero">
+<h1>Welcome your little one</h1>
+<p>Choose the celebration, add your details, and send a sweet invitation that opens like a curtain.</p>
+<div class="orn">✦ ✦ ✦</div>
+</header>
+<main class="mk">
+<div>
+<div class="pn"><h2>Type of celebration</h2><div class="row" id="mtg"></div><p class="hint">This sets the blessing line, motif, colours and closing note. You can change any of them after.</p></div>
+
+<div class="pn"><h2>Baby &amp; parents</h2>
+<div class="fi"><label for="fb1">Baby’s name <small>(optional for Baby Shower &amp; Gender Reveal)</small></label><input type="text" id="fb1" maxlength="24" placeholder="Aarav" oninput="S.b=this.value;draw()"></div>
+<div class="fi"><label for="fg">Parents</label><input type="text" id="fg" maxlength="28" placeholder="Anaya &amp; Rohan" oninput="S.p=this.value;draw()"></div>
+<div class="fi"><label for="fh">Hosted by</label><input type="text" id="fh" maxlength="50" placeholder="e.g. Sharma &amp; Verma families" oninput="S.hs=this.value;draw()"></div></div>
+
+<div class="pn"><h2>When and where</h2>
+<div class="g2"><div class="fi"><label for="fd">Date</label><input type="date" id="fd" oninput="S.d=this.value;draw()"></div>
+<div class="fi"><label for="ft">Time</label><input type="time" id="ft" oninput="S.t=this.value;draw()"></div></div>
+<div class="fi"><label for="fv">Venue</label><input type="text" id="fv" maxlength="60" placeholder="e.g. The Grand Lawns" oninput="S.v=this.value;draw()"></div>
+<div class="fi"><label for="fc">City</label><input type="text" id="fc" maxlength="40" placeholder="e.g. Jaipur" oninput="S.c=this.value;draw()"></div>
+<div class="fi"><label for="fx">Closing note</label><input type="text" id="fx" maxlength="90" oninput="S.x=this.value;draw()"></div>
+<div class="fi"><label for="fr">RSVP WhatsApp number <small>(optional)</small></label><input type="tel" id="fr" maxlength="15" placeholder="With country code, e.g. 919876543210" oninput="S.rs=this.value"></div>
+<p class="hint">Guests get a countdown, an add-to-calendar button, a map link and a one-tap RSVP.</p></div>
+
+<div class="pn"><h2>Style</h2><div class="row" id="thg"></div>
+<div class="fi" style="margin-top:16px"><label>Border</label><div class="row" id="frg"></div></div>
+<div class="fi"><label>Names font</label><div class="row" id="nfg"></div></div></div>
+
+<div class="pn"><h2>Baby photo</h2>
+<input type="file" id="pi" accept="image/*" hidden onchange="photo(this)">
+<div class="row"><button class="b" onclick="$('pi').click()">Choose photo</button><button class="b m" onclick="S.photo='';draw()">Remove</button></div>
+<div class="row" id="phg" style="margin-top:12px"></div>
+<p class="hint">The photo is on the card and in the PNG (a scan photo works nicely for Baby Shower). Share links carry the card without it, so send the PNG if you want the photo included.</p></div>
+
+<div class="pn"><h2>Share</h2>
+<div class="fi"><input type="text" id="lk" readonly aria-label="Share link" value="Tap “Get link” to create it"></div>
+<div class="row"><button class="b m" onclick="getLink()">Get link</button><button class="b" onclick="copyLink()">Copy</button><a class="b" id="wa" href="#" target="_blank" rel="noopener" onclick="getLink()">WhatsApp</a></div></div>
+</div>
+
+<aside class="pv">
+<div class="lbl">Live preview</div>
+<div class="stage" id="stg"><div class="card" id="card"></div></div>
+<div class="row"><button class="b m" onclick="dl($('card'))">⬇ Download PNG</button></div>
+</aside>
+</main>
+<button class="b m" id="fb" onclick="scrollTo({top:document.querySelector('.pv').offsetTop-10,behavior:'smooth'})">👁 Preview</button>
+<footer>Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a> | <a href="https://project.wondermayank.in/thundertechnology/" target="_blank" rel="noopener">THunderTechnology</a><br>© 2026 THunderTechnology</footer>
+</div>
+
+<div id="ps">
+<div class="cur" id="cur" role="button" tabindex="0" aria-label="Open the invitation" onclick="openCur()" onkeydown="if(event.key==='Enter')openCur()">
+<div class="cp l"></div><div class="cp r"></div>
+<div class="mn"><div class="mm" id="mm">👶</div><div>Tap to open your invitation</div></div></div>
+<div class="s1" id="s1">You are invited</div>
+<div class="rv"><div class="stage" id="stg2"><div class="card" id="card2"></div></div></div>
+<div class="cd" id="cd" hidden><div><b id="c1">0</b><span>days</span></div><div><b id="c2">0</b><span>hours</span></div><div><b id="c3">0</b><span>mins</span></div><div><b id="c4">0</b><span>secs</span></div></div>
+<div class="row" style="justify-content:center;margin:20px 14px 0">
+<button class="b m" onclick="ics()">📅 Add to calendar</button><a class="b" id="mp" target="_blank" rel="noopener" href="#">📍 Map</a><a class="b" id="rv2" target="_blank" rel="noopener" href="#" hidden>💬 RSVP</a><button class="b" onclick="dl($('card2'))">⬇ PNG</button><a class="b m" href="?">Make yours</a></div>
+<footer style="margin-top:30px">Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a></footer>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const CG="'Cormorant Garamond',serif";
+/* pb:1 = headline is the parents (baby not born yet / name optional) */
+const MT=[
+{n:'Welcome Baby',e:'👶',bl:'A little miracle has arrived',bf:CG,in:'With joy and gratitude, we welcome our newborn and invite you to celebrate with us',ev:'WELCOME BABY',pr:'for',sl:'Beloved child of',ex:'Your blessings and love are the best gift.',th:0},
+{n:'Baby Shower (Godh Bharai)',e:'🍼',bl:'Oh baby, a little one is on the way',bf:CG,in:'Please join us for a baby shower in honour of',ev:'BABY SHOWER',pr:'for',pb:1,sf:'are expecting their little bundle of joy',ex:'Games, blessings and sweet treats await.',th:1},
+{n:'Gender Reveal',e:'🎈',bl:'Pink or blue? Come find out!',bf:CG,in:'Be there for the big reveal as',ev:'GENDER REVEAL',pr:'of',pb:1,sf:'reveal what their baby will be',ex:'Wear pink or blue to cast your guess!',th:4},
+{n:'Naamkaran',e:'🪔',bl:'॥ श्री गणेशाय नमः ॥',bf:"'Tiro Devanagari Hindi',serif",in:'With the blessings of the elders, we invite you to the naming ceremony of',ev:'NAAMKARAN SANSKAR',pr:'of',sl:'Beloved child of',ex:'Blessings and lunch with family to follow.',th:3},
+{n:'Annaprashan',e:'🍚',bl:'॥ श्री गणेशाय नमः ॥',bf:"'Tiro Devanagari Hindi',serif",in:'Join us as our little one tastes the first grains at the Annaprashan of',ev:'ANNAPRASHAN',pr:'of',sl:'Little one of',ex:'Your blessings will make the day special.',th:3},
+{n:'Mundan Sanskar',e:'🌿',bl:'॥ श्री गणेशाय नमः ॥',bf:"'Tiro Devanagari Hindi',serif",in:'With the blessings of the elders, we invite you to the Mundan ceremony of',ev:'MUNDAN SANSKAR',pr:'of',sl:'Little one of',ex:'Lunch and blessings to follow the ceremony.',th:2},
+{n:'First Birthday',e:'🎂',bl:'One sweet year!',bf:CG,in:'Come celebrate the first birthday of',ev:'FIRST BIRTHDAY',pr:'of',sl:'Little one of',ex:'Cake, games and lots of giggles.',th:5}];
+const TH=[
+{n:'Baby Blue',bg:'linear-gradient(160deg,#eaf4ff,#cfe5fb)',ink:'#2c4a6b',ac:'#4a86c5'},
+{n:'Baby Pink',bg:'linear-gradient(160deg,#fff0f5,#ffd9e6)',ink:'#6b2c4a',ac:'#d6578a'},
+{n:'Mint',bg:'linear-gradient(160deg,#effaf3,#d3f0de)',ink:'#2f5a45',ac:'#3f9b73'},
+{n:'Sunshine',bg:'linear-gradient(160deg,#fffbe6,#ffeeb0)',ink:'#6b5420',ac:'#d99a00'},
+{n:'Lavender',bg:'linear-gradient(160deg,#f5f0ff,#e0d4fb)',ink:'#4a3a73',ac:'#8660d6'},
+{n:'Night Sky',bg:'linear-gradient(160deg,#141a3a,#2a3470)',ink:'#f1ecff',ac:'#ffd36b'}];
+const NF=["'Great Vibes',cursive","'Cormorant Garamond',serif","'Fredoka',sans-serif"];
+let S={mt:0,b:'',p:'',d:'',t:'',v:'',c:'',x:MT[0].ex,hs:'',rs:'',th:0,fr:0,nf:0,ph:0,photo:''};
+const head=(D,M)=>M.pb?(D.p||'Parents'):(D.b||'Baby Name');
+
+function frame(k,c){
+ let s='';
+ const star=(x,y,r)=>`<path d="M${x} ${y-r}L${x+r*.3} ${y-r*.3}L${x+r} ${y}L${x+r*.3} ${y+r*.3}L${x} ${y+r}L${x-r*.3} ${y+r*.3}L${x-r} ${y}L${x-r*.3} ${y-r*.3}Z" fill="${c}"/>`;
+ if(k===0){
+  for(let x=28;x<=332;x+=20){s+=`<circle cx="${x}" cy="14" r="7" fill="none" stroke="${c}" stroke-width="1.3" opacity=".75"/><circle cx="${x}" cy="506" r="7" fill="none" stroke="${c}" stroke-width="1.3" opacity=".75"/>`}
+  for(let y=40;y<=480;y+=20){s+=`<circle cx="14" cy="${y}" r="7" fill="none" stroke="${c}" stroke-width="1.3" opacity=".75"/><circle cx="346" cy="${y}" r="7" fill="none" stroke="${c}" stroke-width="1.3" opacity=".75"/>`}
+  [[14,14],[346,14],[14,506],[346,506]].forEach(([x,y])=>s+=star(x,y,9));
+ }else if(k===1){
+  const fl=(cx,cy)=>{s+=`<circle cx="${cx}" cy="${cy}" r="3" fill="${c}"/>`;for(let a=0;a<360;a+=72){const r=a*Math.PI/180,px=cx+6*Math.cos(r),py=cy+6*Math.sin(r);s+=`<ellipse cx="${px}" cy="${py}" rx="3.4" ry="2.4" fill="${c}" opacity=".6" transform="rotate(${a} ${px} ${py})"/>`}};
+  for(let x=24;x<=336;x+=26){fl(x,14);fl(x,506)}for(let y=40;y<=480;y+=26){fl(14,y);fl(346,y)}
+ }else{
+  s+=`<rect x="14" y="14" width="332" height="492" rx="18" fill="none" stroke="${c}" stroke-width="1.2" opacity=".8"/><rect x="21" y="21" width="318" height="478" rx="13" fill="none" stroke="${c}" stroke-width=".5" opacity=".6"/>`;
+  [[180,14],[180,506]].forEach(([x,y])=>s+=star(x,y,6));
+ }
+ return s}
+const fmtD=d=>{const x=new Date(d+'T00:00');return isNaN(x)?'':x.toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'})};
+const fmtT=t=>{const[h,m]=t.split(':').map(Number);return isNaN(h)?'':(h%12||12)+':'+String(m).padStart(2,'0')+' '+(h<12?'AM':'PM')};
+
+function drawCard(c,D){
+ const T=TH[D.th],M=MT[D.mt];
+ c.style.background=T.bg;c.style.color=T.ink;c.style.setProperty('--ac',T.ac);
+ const h=head(D,M),L=h.length,fs=(L>14?34:L>10?40:48)*(NF[D.nf].includes('Fredoka')?.85:1),nf=NF[D.nf];
+ const tm=D.t?fmtT(D.t):'';
+ const sub=M.pb?M.sf:(D.p?M.sl+' '+D.p:'');
+ c.innerHTML=`<svg class="fr" viewBox="0 0 360 520" preserveAspectRatio="none">${frame(D.fr,T.ac)}</svg><div class="in">`
+  +`<div class="bl" style="font-family:${M.bf}">${esc(M.bl)}</div><div class="mo">${M.e}</div><div class="it">${esc(M.in)}</div>`
+  +(D.photo?`<img class="ph q${D.ph}" src="${D.photo}" alt="">`:'')
+  +`<div class="na" style="font-family:${nf};font-size:${fs}px">${esc(h)}</div>`+(sub?`<div class="am">${esc(sub)}</div>`:'')
+  +`<div class="ev">${M.ev}</div><div class="dt">${esc(fmtD(D.d)||'Your Event Date')}</div>`+(tm?`<div class="tm">at ${tm}</div>`:'')
+  +`<div class="vn">${esc([D.v,D.c].filter(Boolean).join(', ')||'Venue, City')}</div>`
+  +(D.x?`<div class="ex">${esc(D.x)}</div>`:'')+(D.hs?`<div class="hs">With love: ${esc(D.hs)}</div>`:'')+`</div>`;
+}
+function fit(c,s){s=s||Math.min(1.1,c.parentElement.parentElement.clientWidth/360);c.style.transform=`scale(${s})`;const p=c.parentElement;p.style.width=360*s+'px';p.style.height=520*s+'px'}
+
+/* ── maker ── */
+function draw(){drawCard($('card'),S);mark();fit($('card'))}
+function mark(){[['mtg',S.mt],['thg',S.th],['frg',S.fr],['nfg',S.nf],['phg',S.ph]].forEach(([id,v])=>[...$(id).children].forEach((n,i)=>n.classList.toggle('on',i===v)))}
+function setMT(i){S.mt=i;S.x=MT[i].ex;S.th=MT[i].th;$('fx').value=S.x;draw()}
+function photo(inp){const f=inp.files[0];if(!f)return;const r=new FileReader();r.onload=e=>{const im=new Image();im.onload=()=>{const k=Math.min(1,500/Math.max(im.width,im.height)),cv=document.createElement('canvas');cv.width=im.width*k;cv.height=im.height*k;cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);S.photo=cv.toDataURL('image/jpeg',.88);draw()};im.src=e.target.result};r.readAsDataURL(f)}
+function build(){
+ $('mtg').innerHTML=MT.map((m,i)=>`<button class="ch" onclick="setMT(${i})">${m.e} ${m.n}</button>`).join('');
+ $('thg').innerHTML=TH.map((t,i)=>`<button class="sw" style="background:${t.bg}" title="${t.n}" aria-label="${t.n}" onclick="S.th=${i};draw()"></button>`).join('');
+ $('frg').innerHTML=['Bubbles','Floral','Simple'].map((n,i)=>`<button class="ch" onclick="S.fr=${i};draw()">${n}</button>`).join('');
+ $('nfg').innerHTML=NF.map((f,i)=>`<button class="ch" style="font-family:${f}" onclick="S.nf=${i};draw()">Aarav</button>`).join('');
+ $('phg').innerHTML=['Arch','Round','Oval'].map((n,i)=>`<button class="ch" onclick="S.ph=${i};draw()">${n}</button>`).join('');
+ $('fx').value=S.x;draw()}
+
+/* ── share link ── */
+const enc=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const dec=s=>JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g,'+').replace(/_/g,'/')))));
+function getLink(){
+ const{mt,b,p,d,t,v,c,x,hs,rs,th,fr,nf,ph}=S;
+ const u=location.origin+location.pathname+'?view=1&d='+enc({mt,b,p,d,t,v,c,x,hs,rs,th,fr,nf,ph});
+ $('lk').value=u;$('wa').href='https://wa.me/?text='+encodeURIComponent('👶 You are invited! Tap to open our baby celebration invitation: '+u)}
+function copyLink(){getLink();navigator.clipboard?.writeText($('lk').value).then(()=>alert('Link copied!'),()=>{$('lk').select();document.execCommand('copy')})}
+
+/* ── download ── */
+async function dl(c){
+ await document.fonts.ready;fit(c,1);
+ try{const cv=await html2canvas(c,{scale:3,useCORS:true,backgroundColor:null,logging:false});
+  const a=document.createElement('a');a.download='newbaby-invitation.png';a.href=cv.toDataURL('image/png');a.click()}
+ catch(e){alert('Could not create the PNG. Please try again.')}
+ fit(c)}
+
+/* ── petal shower ── */
+function shower(){
+ const cv=$('cv'),x=cv.getContext('2d'),W=cv.width=innerWidth,H=cv.height=innerHeight,E=['🎈','⭐','🧸','✨'];cv.style.display='block';
+ const P=Array.from({length:40},(_,i)=>({x:Math.random()*W,y:-20-Math.random()*H*.5,s:16+Math.random()*16,v:1.5+Math.random()*2.2,w:Math.random()*6,e:E[i%4]}));
+ let f=0;(function d(){x.clearRect(0,0,W,H);P.forEach(p=>{p.y+=p.v;p.w+=.03;p.x+=Math.sin(p.w)*.9;x.globalAlpha=Math.max(0,1-f/320);x.font=p.s+'px serif';x.fillText(p.e,p.x,p.y)});
+ if(++f<320)requestAnimationFrame(d);else cv.style.display='none'})()}
+
+/* ── share page ── */
+let SD=null,TM=0;
+function openCur(){
+ const c=$('cur');if(c.classList.contains('open'))return;c.classList.add('open');
+ setTimeout(()=>{c.style.display='none'},1400);setTimeout(()=>{shower();fit($('card2'))},500)}
+function tick(){
+ const ms=new Date(SD.d+'T'+(SD.t||'00:00'))-Date.now();
+ if(isNaN(ms)){$('cd').hidden=true;return}
+ $('cd').hidden=false;const m=Math.max(0,ms);
+ $('c1').textContent=Math.floor(m/864e5);$('c2').textContent=Math.floor(m/36e5)%24;$('c3').textContent=Math.floor(m/6e4)%60;$('c4').textContent=Math.floor(m/1e3)%60}
+function ics(){
+ const D=SD,p=n=>String(n).padStart(2,'0'),s=new Date(D.d+'T'+(D.t||'10:00')),e=new Date(+s+3*36e5);
+ if(isNaN(s)){alert('The date was not added to this invitation.');return}
+ const f=x=>x.getFullYear()+p(x.getMonth()+1)+p(x.getDate())+'T'+p(x.getHours())+p(x.getMinutes())+'00',q=t=>t.replace(/([,;\\])/g,'\\$1');
+ const txt=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Wondermayank//NewBaby//EN','BEGIN:VEVENT','UID:'+Date.now()+'@wondermayank.in','DTSTAMP:'+new Date().toISOString().replace(/[-:]|\.\d+/g,''),'DTSTART:'+f(s),'DTEND:'+f(e),'SUMMARY:'+q(MT[D.mt].n+': '+head(D,MT[D.mt])),'LOCATION:'+q([D.v,D.c].filter(Boolean).join(', ')),'END:VEVENT','END:VCALENDAR'].join('\r\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/calendar'}));a.download='newbaby.ics';a.click()}
+function init(){
+ const q=new URLSearchParams(location.search);
+ if(q.get('view')){
+  let d={};try{d=dec(q.get('d')||'')}catch(e){}
+  const s=(v,n)=>String(v||'').slice(0,n);
+  const D=SD={mt:MT[d.mt]?d.mt:0,b:s(d.b,24),p:s(d.p,28),d:/^\d{4}-\d{2}-\d{2}$/.test(d.d)?d.d:'',t:/^\d{2}:\d{2}$/.test(d.t)?d.t:'',v:s(d.v,60),c:s(d.c,40),x:s(d.x,90),hs:s(d.hs,50),rs:String(d.rs||'').replace(/\D/g,'').slice(0,15),th:TH[d.th]?d.th:0,fr:[0,1,2].includes(d.fr)?d.fr:0,nf:NF[d.nf]?d.nf:0,ph:0,photo:''};
+  const M=MT[D.mt],T=TH[D.th],R=document.documentElement.style;R.setProperty('--cb',T.bg);R.setProperty('--cg',T.ac);
+  const h=M.pb?D.p:D.b;
+  $('mm').textContent=h?h.charAt(0).toUpperCase():M.e;
+  $('s1').textContent='You are invited to '+M.n+(h?' '+M.pr+' '+h:'');
+  $('mp').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([D.v,D.c].filter(Boolean).join(' ')||'baby celebration venue');
+  if(D.rs.length>7){const r=$('rv2');r.hidden=false;r.href='https://wa.me/'+D.rs+'?text='+encodeURIComponent('We will be there to bless '+(h||'the little one')+'! 🎉')}
+  $('pm').style.display='none';$('ps').classList.add('show');
+  drawCard($('card2'),D);fit($('card2'));tick();setInterval(tick,1000);document.title='You are invited 👶';
+ }else build()}
+addEventListener('resize',()=>{fit($('card'));fit($('card2'))});
+init();
+</script>
+</body>
+</html>

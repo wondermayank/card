@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Self-Care Reminder Card Maker — Free Gentle Reminders | Wondermayank</title>
+<meta name="description" content="Remind someone to slow down and take care. Make a free digital self-care card with a care checklist, energy battery, daily reminder, breathing exercise and a gentle reveal. 8 moods, 9 themes, no sign-up.">
+<meta name="keywords" content="self care card, take care card, gentle reminder, take a break card, wellness e-card, digital care card, wondermayank cards">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","@id":"https://project.wondermayank.in/love/card/self#app","name":"Self-Care Reminder Card Maker","url":"https://project.wondermayank.in/love/card/self","description":"A free digital self-care card maker with 3 layouts, a care checklist, an energy battery, a repeating calendar reminder, a breathing exercise, share link and PNG download.","applicationCategory":"LifestyleApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"author":{"@type":"Person","name":"Wondermayank","url":"https://about.wondermayank.in"},"isPartOf":{"@type":"WebSite","name":"Project Wondermayank","url":"https://project.wondermayank.in/"}},
+{"@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Project Wondermayank","item":"https://project.wondermayank.in/"},
+{"@type":"ListItem","position":2,"name":"Love & Greeting Cards Studio","item":"https://project.wondermayank.in/love"},
+{"@type":"ListItem","position":3,"name":"Card Studio","item":"https://project.wondermayank.in/love/card"},
+{"@type":"ListItem","position":4,"name":"Self-Care Reminder Card Maker","item":"https://project.wondermayank.in/love/card/self"}]}]}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<style>
+:root{--ink:#2f3b34;--sg:#8fb996;--sd:#3f7a55;--pc:#f2b8a2;--lv:#c9b8e8;--bt:#f6e3a1;--bg:#fbf7ef;--ln:#dfe6da}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Nunito',sans-serif;font-weight:400;font-size:1.05rem;color:var(--ink);background:radial-gradient(620px 420px at 8% 0,rgba(143,185,150,.24),transparent),radial-gradient(520px 420px at 100% 18%,rgba(242,184,162,.22),transparent),radial-gradient(520px 420px at 0 70%,rgba(201,184,232,.2),transparent),var(--bg);min-height:100vh;overflow-x:hidden}
+button{font-family:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--sd);outline-offset:2px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:12px 22px}
+.lg{display:flex;align-items:center;gap:10px;font-family:'Fraunces',serif;font-weight:600;font-size:1.4rem}
+.lg svg{width:32px;height:32px}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:11px 20px;background:var(--sd);color:#fff;border:1.5px solid var(--sd);border-radius:999px;font-size:.95rem;font-weight:600;text-decoration:none;box-shadow:0 6px 14px rgba(63,122,85,.25);transition:transform .15s,box-shadow .15s}
+.b:hover{transform:translateY(-1px)}
+.b:active{transform:translateY(1px);box-shadow:none}
+.b.m{background:#fff;color:var(--ink);border-color:#c9d4c8;box-shadow:0 4px 10px rgba(47,59,52,.07)}
+.b.y{background:var(--bt);color:var(--ink);border-color:#e6cf7c;box-shadow:0 4px 10px rgba(200,170,60,.2)}
+.hero{text-align:center;padding:14px 18px 4px}
+.hero svg.hv{width:min(230px,60vw);display:block;margin:0 auto}
+.ring{transform-origin:115px 115px;animation:br 8s ease-in-out infinite}
+.ring:nth-child(2){animation-delay:-.9s}.ring:nth-child(3){animation-delay:-1.8s}
+@keyframes br{0%,100%{transform:scale(.72);opacity:.9}45%{transform:scale(1);opacity:.35}}
+.hero h1{font-family:'Fraunces',serif;font-size:clamp(1.9rem,6.2vw,3rem);font-weight:600;line-height:1.15;margin-top:6px;text-wrap:balance}
+.hero p{max-width:520px;margin:10px auto 0;line-height:1.55;text-wrap:balance;opacity:.85}
+.mk{max-width:1100px;margin:0 auto;padding:24px 14px 90px;display:grid;gap:24px}
+@media(min-width:900px){.mk{grid-template-columns:1fr 420px}.pv{position:sticky;top:14px;align-self:start;order:0!important}#fb{display:none!important}}
+.pn{background:#fff;border:1.5px solid var(--ln);border-radius:26px;padding:28px 22px 24px;margin-bottom:22px;box-shadow:0 12px 32px rgba(47,59,52,.07)}
+.pn h2{display:flex;align-items:center;gap:10px;font-family:'Fraunces',serif;font-size:1.25rem;font-weight:600;margin-bottom:14px}
+.pn h2::before{content:'';width:15px;height:15px;border-radius:0 100% 0 100%;background:var(--sg);flex:none}
+.fi{margin-bottom:13px}.fi label{display:block;font-size:.92rem;font-weight:600;margin-bottom:4px}
+input[type=text],input[type=date],input[type=time],input[type=tel],textarea{width:100%;padding:10px 14px;border:1.5px solid #c9d4c8;border-radius:14px;font:inherit;background:#fdfcf8;color:var(--ink)}
+textarea{resize:vertical;min-height:72px}
+input:focus,textarea:focus{border-color:var(--sd);box-shadow:0 0 0 4px rgba(63,122,85,.18);outline:none}
+input[type=range]{width:100%;accent-color:var(--sd)}
+input[type=color]{width:54px;height:40px;border:1.5px solid #c9d4c8;border-radius:12px;background:#fff;padding:3px;cursor:pointer}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:480px){.g2{grid-template-columns:1fr}}
+.row{display:flex;gap:9px;flex-wrap:wrap}
+.ch{padding:7px 15px;border:1.5px solid #c9d4c8;border-radius:999px;background:#fff;font-size:.92rem;font-weight:600}
+.ch.on{background:#e3f0e5;border-color:var(--sd);color:#25503a}
+.ch.em{padding:4px 10px;font-size:1.3rem;line-height:1.3}
+.sw{width:42px;height:42px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1.5px #c9d4c8}
+.sw.on{box-shadow:0 0 0 3px #fff,0 0 0 5px var(--sd)}
+.ckb{display:flex;align-items:center;gap:8px;font-weight:600;margin-bottom:13px}
+.ckb input{width:20px;height:20px;accent-color:var(--sd)}
+.hint{font-size:.88rem;opacity:.75;margin-top:6px;line-height:1.45}
+.sub{font-weight:700;margin:16px 0 6px;font-size:.92rem}
+.ir{display:grid;grid-template-columns:24px 1fr;gap:10px;align-items:center;margin-bottom:8px}
+.ir input[type=checkbox]{width:22px;height:22px;accent-color:var(--sd)}
+.lbl{text-align:center;font-family:'Fraunces',serif;font-weight:600;font-size:1.05rem;margin-bottom:10px}
+.pv{order:-1}
+.stage{margin:0 auto;overflow:hidden;border-radius:24px;box-shadow:0 22px 50px rgba(47,59,52,.28);width:360px;height:520px}
+.pv .row{justify-content:center;margin-top:20px}
+#fb{position:fixed;right:14px;bottom:14px;z-index:50}
+/* CARD 360x520 */
+.card{width:360px;height:520px;position:relative;overflow:hidden;transform-origin:0 0;font-family:'Nunito',sans-serif;font-weight:400}
+.pt{position:absolute;inset:0;opacity:.08;z-index:0}
+.fr{position:absolute;inset:0;width:100%;height:100%;z-index:1}
+.in{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;text-align:center}
+.in.p0,.in.p1,.in.p2,.in.p3,.in.p4,.in.p5{padding:34px 36px}
+.sk{position:absolute;z-index:3;line-height:1;font-style:normal;pointer-events:none}
+.bl{font-family:'Caveat',cursive;font-size:18px;font-weight:700;line-height:1.1;opacity:.85}
+.hd{font-family:'Fraunces',serif;font-weight:600;font-size:27px;line-height:1.12;color:var(--ac)}
+.bg{display:flex;align-items:center;justify-content:center;background:var(--sf);overflow:hidden;border:3px solid #fff;box-shadow:0 3px 10px rgba(0,0,0,.15);flex:none}
+.bg img{width:100%;height:100%;object-fit:cover;display:block}
+.po{background:#fff;padding:6px 6px 18px;box-shadow:0 3px 10px rgba(0,0,0,.2);transform:rotate(-2deg);flex:none}
+.po .bg{border:0;box-shadow:none;border-radius:0}
+.pl,.rxs2{font-size:10px;font-weight:700;letter-spacing:.14em;opacity:.65;display:block}
+.na{line-height:1.1;font-weight:600}
+.rx{width:100%;background:var(--rb);color:var(--ik);border-radius:16px;padding:10px 14px;text-align:left;box-shadow:0 3px 12px rgba(0,0,0,.1)}
+.rxh{display:flex;align-items:center;gap:10px;border-bottom:2px dashed rgba(47,59,52,.25);padding-bottom:7px;margin-bottom:6px}
+.rxh b{font-family:'Fraunces',serif;font-size:32px;font-weight:600;color:var(--ac);line-height:1}
+.rxh .tn{flex:1;min-width:0}
+.cl{display:grid;gap:5px}
+.ci{display:flex;align-items:center;gap:9px;font-size:13.5px;font-weight:600;line-height:1.2;text-align:left}
+.ck{width:17px;height:17px;border:2px solid var(--ac);border-radius:6px;flex:none;display:flex;align-items:center;justify-content:center;font-size:11px;line-height:1;color:#fff;background:#fff}
+.ck.on{background:var(--ac)}
+.bat{display:flex;align-items:center;gap:8px;width:100%;margin-top:6px;font-size:11.5px;font-weight:700}
+.bat span{white-space:nowrap}.bat b{font-weight:700;min-width:30px;text-align:right}
+.bat em{position:relative;flex:1;height:14px;border:2px solid currentColor;border-radius:7px;padding:1.5px}
+.bat em::after{content:'';position:absolute;right:-6px;top:3px;width:4px;height:6px;border-radius:0 3px 3px 0;background:currentColor}
+.bat u{display:block;height:100%;border-radius:4px;background:var(--ac);text-decoration:none}
+.mem{line-height:1.2;margin-top:2px;font-family:'Caveat',cursive;font-weight:700}
+.ex{font-size:12px;font-style:italic;line-height:1.25;opacity:.9}
+.hs{font-family:'Caveat',cursive;font-weight:700;font-size:18px;color:var(--ac);margin-top:1px}
+.bc{width:150px;height:13px;margin-top:3px;opacity:.5;background:repeating-linear-gradient(90deg,var(--ik) 0 2px,transparent 2px 4px,var(--ik) 4px 5px,transparent 5px 8px,var(--ik) 8px 11px,transparent 11px 13px)}
+.sts{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px;width:100%;margin:6px 0 2px}
+.stn{color:#2f3b34;padding:12px 10px 12px;font-family:'Caveat',cursive;font-weight:700;font-size:18px;line-height:1.05;box-shadow:0 4px 8px rgba(0,0,0,.18);display:flex;align-items:center;gap:7px;text-align:left;min-height:64px}
+.stn .ck{border-color:#2f3b34}.stn .ck.on{background:#2f3b34}
+.stn:nth-child(1){transform:rotate(-2.5deg);background:#fff3a8}.stn:nth-child(2){transform:rotate(2deg);background:#ffd1dc}.stn:nth-child(3){transform:rotate(1.5deg);background:#c8f0d6}.stn:nth-child(4){transform:rotate(-2deg);background:#d9ccf5}
+.pap{width:100%;background:#fffef7 repeating-linear-gradient(180deg,transparent 0 23px,rgba(63,122,85,.2) 23px 24px);color:#2f3b34;padding:12px 16px 8px;border-radius:8px;box-shadow:0 3px 10px rgba(0,0,0,.18);text-align:left;margin:4px 0}
+.pap .dr,.pap .sg{font-family:'Caveat',cursive;font-weight:700;font-size:21px;color:var(--pa);line-height:24px}
+.pap .mem{margin:0;line-height:24px}
+.pap .sg{text-align:right}
+.mini{display:flex;flex-wrap:wrap;gap:4px 12px;justify-content:center;font-size:12px;font-weight:600}
+.mini i{font-style:normal;display:inline-flex;align-items:center;gap:5px}
+/* SHARE PAGE */
+#ps{display:none;min-height:100vh;flex-direction:column;align-items:center;text-align:center;padding-bottom:30px}
+#ps.show{display:flex}
+.s1{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(1.6rem,6vw,2.3rem);margin:22px 14px 14px;line-height:1.2;text-wrap:balance}
+[hidden]{display:none!important}
+.rv{width:min(400px,92vw)}
+.cap{margin-top:22px;font-family:'Fraunces',serif;font-weight:600}
+.cd{display:flex;gap:10px;justify-content:center;margin:8px 8px 4px;flex-wrap:wrap}
+.cd div{min-width:64px;padding:8px 6px;background:#fff;border:1.5px solid var(--ln);border-radius:16px;box-shadow:0 6px 14px rgba(47,59,52,.08)}
+.cd b{display:block;font-family:'Fraunces',serif;font-size:1.5rem;font-weight:600}.cd span{font-size:.8rem}
+.cur{position:fixed;inset:0;z-index:90;cursor:pointer;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;transition:opacity .6s 1.2s}
+.cur.open{opacity:0}
+.fl{position:absolute;font-size:24px;opacity:.45;animation:fl 20s linear infinite}
+@keyframes fl{from{transform:translateY(110vh) rotate(0)}to{transform:translateY(-20vh) rotate(40deg)}}
+.tx{position:relative;z-index:2;font-weight:700;padding:8px 18px;background:rgba(255,255,255,.92);border-radius:999px;box-shadow:0 6px 16px rgba(0,0,0,.12);transition:opacity .3s}
+.cur.open .tx{opacity:0}
+/* tea */
+.tea{position:relative;width:200px;height:190px;z-index:2}
+.cup{position:absolute;left:24px;bottom:18px;width:130px;height:96px;background:#fffef7;border:4px solid var(--ink);border-radius:6px 6px 60px 60px;overflow:hidden;transition:transform 1s .1s}
+.cup::before{content:'';position:absolute;left:0;right:0;top:0;height:18px;background:var(--ac);opacity:.75}
+.hnd{position:absolute;left:142px;bottom:42px;width:40px;height:44px;border:4px solid var(--ink);border-left:0;border-radius:0 30px 30px 0}
+.sauc{position:absolute;left:6px;bottom:8px;width:166px;height:14px;background:#fffef7;border:4px solid var(--ink);border-radius:50%}
+.stm{position:absolute;left:0;right:0;bottom:120px;height:70px}
+.stm i{position:absolute;bottom:0;width:10px;height:44px;border-radius:50%;border:4px solid transparent;border-left-color:rgba(255,255,255,.9);animation:st 2.6s ease-in-out infinite}
+.stm i:nth-child(1){left:58px}.stm i:nth-child(2){left:84px;animation-delay:-.9s}.stm i:nth-child(3){left:110px;animation-delay:-1.7s}
+@keyframes st{0%{transform:translateY(10px) scaleY(.6);opacity:0}40%{opacity:1}100%{transform:translateY(-34px) scaleY(1.2);opacity:0}}
+.cur.open .stm{transform:scale(1.7) translateY(-20px);transition:transform 1.2s}
+.cur.open .cup{transform:translateY(8px) rotate(-4deg)}
+.tg{position:absolute;left:92px;top:34px;font-size:1.4rem;transition:transform .8s}
+.cur.open .tg{transform:translateY(-22px) rotate(14deg)}
+/* plant */
+.plt{position:relative;width:200px;height:230px;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:flex-end}
+.gr{font-size:4rem;line-height:1;transform:scale(.8) translateY(10px);transform-origin:bottom;transition:transform 1.6s cubic-bezier(.2,1.3,.4,1) .1s;margin-bottom:-14px;z-index:1}
+.cur.open .gr{transform:scale(2.3) translateY(-6px)}
+.pot{width:120px;height:84px;background:var(--pc);border:4px solid var(--ink);border-radius:6px 6px 30px 30px;position:relative;z-index:2}
+.pot::before{content:'';position:absolute;left:-10px;right:-10px;top:-4px;height:22px;background:var(--pc);border:4px solid var(--ink);border-radius:8px}
+/* candle */
+.cdl{position:relative;width:120px;height:240px;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:flex-end}
+.gw{position:absolute;left:50%;top:10px;width:260px;height:260px;margin-left:-130px;background:radial-gradient(rgba(255,226,130,.75),transparent 65%);transform:scale(0);transition:transform 1.2s .2s}
+.cur.open .gw{transform:scale(1.4)}
+.fm{position:relative;width:26px;height:46px;background:radial-gradient(#fff6c8,#ffb347 70%);border-radius:50% 50% 50% 50%/62% 62% 38% 38%;transform:scale(0);transform-origin:bottom;transition:transform .7s .35s;margin-bottom:2px}
+.cur.open .fm{transform:scale(1);animation:fk 1.6s ease-in-out 1.1s infinite}
+@keyframes fk{50%{transform:scale(.94,1.06) rotate(2deg)}}
+.wk{width:4px;height:14px;background:#7a5c3a;border-radius:2px}
+.cb2{width:84px;height:130px;background:#fffef7;border:4px solid var(--ink);border-radius:8px 8px 6px 6px}
+#cv{position:fixed;inset:0;pointer-events:none;z-index:99;display:none}
+#br{position:fixed;inset:0;z-index:95;display:none;flex-direction:column;align-items:center;justify-content:center;gap:34px;background:linear-gradient(170deg,#e3f0e5,#d9ccf5)}
+#br.show{display:flex}
+.bcirc{width:min(260px,66vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(#fff,#bfe0c8);box-shadow:0 0 0 18px rgba(255,255,255,.5),0 0 0 40px rgba(255,255,255,.25);animation:bz 10s ease-in-out infinite}
+@keyframes bz{0%,100%{transform:scale(.55)}40%{transform:scale(1)}}
+#brt{font-family:'Fraunces',serif;font-weight:600;font-size:1.8rem}
+footer{background:#2f3b34;color:#f6e3a1;text-align:center;padding:22px 14px;font-size:.92rem;margin-top:auto;width:100%}
+footer a{color:#cfe8d6}
+@media(prefers-reduced-motion:reduce){.ring,.fl,.stm i,.bcirc,.fm{animation:none!important}.cup,.gr,.fm,.gw,.tg,.stm,.cur{transition:none!important}}
+</style>
+<!-- SEO / AEO / GEO / AIO / SXO Meta Tags -->
+<link rel="canonical" href="https://project.wondermayank.in/love/card/self">
+<link rel="alternate" hreflang="en-IN" href="https://project.wondermayank.in/love/card/self">
+<link rel="alternate" hreflang="x-default" href="https://project.wondermayank.in/love/card/self">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow">
+<meta name="author" content="Mayank (Wondermayank)">
+<meta name="publisher" content="Project Wondermayank">
+<meta name="geo.region" content="IN-MP">
+<meta name="geo.placename" content="Sironj, Madhya Pradesh, India">
+<meta name="geo.position" content="24.1016;77.6908">
+<meta name="ICBM" content="24.1016, 77.6908">
+<meta name="language" content="English">
+<meta http-equiv="content-language" content="en-IN">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Project Wondermayank">
+<meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://project.wondermayank.in/love/card/self">
+<meta property="og:title" content="Self-Care Reminder Card Maker — Free Gentle Reminders | Wondermayank">
+<meta property="og:description" content="Remind someone to slow down and take care. Make a free digital self-care card with a care checklist, energy battery, daily reminder, breathing exercise and a gentle reveal. 8 moods, 9 themes, no sign-up.">
+<meta property="og:image" content="https://project.wondermayank.in/img/og-love-card-self.png">
+<meta property="og:image:secure_url" content="https://project.wondermayank.in/img/og-love-card-self.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Self-Care Reminder Card Maker — Free Gentle Reminders | Wondermayank">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@wondermayankx">
+<meta name="twitter:creator" content="@wondermayankx">
+<meta name="twitter:title" content="Self-Care Reminder Card Maker — Free Gentle Reminders | Wondermayank">
+<meta name="twitter:description" content="Remind someone to slow down and take care. Make a free digital self-care card with a care checklist, energy battery, daily reminder, breathing exercise and a gentle reveal. 8 moods, 9 themes, no sign-up.">
+<meta name="twitter:image" content="https://project.wondermayank.in/img/og-love-card-self.png">
+<meta name="twitter:image:alt" content="Self-Care Reminder Card Maker — Free Gentle Reminders | Wondermayank">
+<link rel="alternate" type="text/plain" title="LLMs Index" href="https://project.wondermayank.in/llms.txt">
+<link rel="alternate" type="text/plain" title="LLMs Full Context" href="https://project.wondermayank.in/llms-full.txt">
+<link rel="alternate" type="text/plain" title="AI Crawler Policy" href="https://project.wondermayank.in/ai.txt">
+<script type="application/ld+json" data-schema="heavy">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://project.wondermayank.in/#website", "url": "https://project.wondermayank.in/", "name": "Project Wondermayank", "inLanguage": "en-IN", "publisher": {"@id": "https://project.wondermayank.in/#org"}}, {"@type": "Organization", "@id": "https://project.wondermayank.in/#org", "name": "Project Wondermayank", "url": "https://project.wondermayank.in/", "logo": {"@type": "ImageObject", "url": "https://project.wondermayank.in/favicon.svg"}, "founder": {"@id": "https://wondermayank.in/#person"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "Person", "@id": "https://wondermayank.in/#person", "name": "Mayank", "alternateName": "Wondermayank", "url": "https://wondermayank.in/", "jobTitle": "Founder & Developer", "address": {"@type": "PostalAddress", "addressLocality": "Sironj", "addressRegion": "Madhya Pradesh", "addressCountry": "IN"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "ImageObject", "@id": "https://project.wondermayank.in/love/card/self#primaryimage", "url": "https://project.wondermayank.in/img/og-love-card-self.png", "contentUrl": "https://project.wondermayank.in/img/og-love-card-self.png", "width": 1200, "height": 630, "caption": "Self-Care Reminder Card Maker"}, {"@type": "WebPage", "@id": "https://project.wondermayank.in/love/card/self#webpage", "url": "https://project.wondermayank.in/love/card/self", "name": "Self-Care Reminder Card Maker — Free Gentle Reminders | Wondermayank", "description": "Remind someone to slow down and take care. Make a free digital self-care card with a care checklist, energy battery, daily reminder, breathing exercise and a gentle reveal. 8 moods, 9 themes, no sign-up.", "keywords": "self care card, take care card, gentle reminder, take a break card, wellness e-card, digital care card, wondermayank cards", "inLanguage": "en-IN", "dateModified": "2026-12-02", "isPartOf": {"@id": "https://project.wondermayank.in/#website"}, "primaryImageOfPage": {"@id": "https://project.wondermayank.in/love/card/self#primaryimage"}, "breadcrumb": {"@id": "https://project.wondermayank.in/love/card/self#breadcrumb"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", "h2", ".hero-sub", ".aeo-geo-guide p"]}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}, "mainEntity": {"@id": "https://project.wondermayank.in/love/card/self#app"}}, {"@type": "BreadcrumbList", "@id": "https://project.wondermayank.in/love/card/self#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://project.wondermayank.in/"}, {"@type": "ListItem", "position": 2, "name": "Love", "item": "https://project.wondermayank.in/love"}, {"@type": "ListItem", "position": 3, "name": "Card", "item": "https://project.wondermayank.in/love/card"}, {"@type": "ListItem", "position": 4, "name": "Self", "item": "https://project.wondermayank.in/love/card/self"}]}, {"@type": "WebApplication", "@id": "https://project.wondermayank.in/love/card/self#app", "name": "Self-Care Reminder Card Maker", "url": "https://project.wondermayank.in/love/card/self", "description": "Remind someone to slow down and take care. Make a free digital self-care card with a care checklist, energy battery, daily reminder, breathing exercise and a gentle reveal. 8 moods, 9 themes, no sign-up.", "applicationCategory": "LifestyleApplication", "applicationSubCategory": "Love Web Application", "operatingSystem": "Any (Web Browser)", "browserRequirements": "Requires JavaScript. Requires HTML5.", "inLanguage": "en-IN", "isAccessibleForFree": true, "featureList": ["Wondermayank tool — 100% free and ad-free", "No ads, no popups, and no sign-up required", "Runs client-side in your browser for privacy", "Works on desktop and mobile browsers"], "image": {"@id": "https://project.wondermayank.in/love/card/self#primaryimage"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock"}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}}]}</script>
+</head>
+<body>
+<canvas id="cv"></canvas>
+<div id="br" role="dialog" aria-label="Breathing exercise"><div class="bcirc"></div><div id="brt">Breathe in</div><button class="b m" onclick="stopBreath()">I feel calmer</button></div>
+
+<div id="pm">
+<nav><div class="lg"><span id="lgc"></span>Self-Care</div><a class="b m" href="https://project.wondermayank.in/love/card">💌 Other Cards</a></nav>
+<header class="hero">
+<div id="hv"></div>
+<h1>Remind them to slow down and take care</h1>
+<p>Pick how they have been feeling, add a short care list and a daily reminder, then send a card that opens like a warm cup of tea.</p>
+</header>
+<main class="mk">
+<div>
+<div class="pn"><h2>How have they been?</h2><div class="row" id="mtg"></div><p class="hint">This sets the headline, the care list, the closing note and the theme. You can change every one of them afterwards.</p></div>
+
+<div class="pn"><h2>Who is it for?</h2>
+<div class="g2"><div class="fi"><label for="fn">Their name</label><input type="text" id="fn" maxlength="22" placeholder="e.g. Aarav" oninput="set('n',this.value)"></div>
+<div class="fi"><label for="fo">Your name</label><input type="text" id="fo" maxlength="22" placeholder="e.g. Rohan" oninput="set('o',this.value)"></div></div></div>
+
+<div class="pn"><h2>Your words</h2>
+<div class="fi"><label for="fm">Your message</label><textarea id="fm" maxlength="110" placeholder="e.g. You always look after everyone else. Today, it is your turn." oninput="set('m',this.value)"></textarea></div>
+<div class="fi"><label for="fx">Closing note</label><input type="text" id="fx" maxlength="70" oninput="set('x',this.value)"></div>
+<div class="fi"><label for="fr">Reply on WhatsApp <small>(optional)</small></label><input type="tel" id="fr" maxlength="15" placeholder="With country code, e.g. 919876543210" oninput="S.rs=this.value"></div>
+<p class="hint">A WhatsApp number adds a “Say thank you” button on the card they receive.</p></div>
+
+<div class="pn"><h2>Care list</h2><div id="itl"></div>
+<p class="hint">Write up to four small things. Tick the box beside a line to show it as already done on the card.</p></div>
+
+<div class="pn"><h2>Energy battery</h2>
+<label class="ckb"><input type="checkbox" id="fbm" checked onchange="set('bm',this.checked?1:0)"> Show the battery</label>
+<div class="fi"><label for="fbl">Label</label><input type="text" id="fbl" maxlength="16" oninput="set('bl',this.value)"></div>
+<div class="fi"><label for="fbv">How full is it?</label><input type="range" id="fbv" min="0" max="100" value="40" oninput="set('bv',+this.value)"></div>
+<p class="hint">A gentle way to say “I can tell you are running low”.</p></div>
+
+<div class="pn"><h2>Reminder</h2>
+<div class="g2"><div class="fi"><label for="ft">Time <small>(optional)</small></label><input type="time" id="ft" oninput="set('t',this.value)"></div>
+<div class="fi"><label for="fd">Date <small>(for “once” or “weekly”)</small></label><input type="date" id="fd" oninput="set('d',this.value)"></div></div>
+<div class="sub" style="margin-top:0">How often</div><div class="row" id="fqg"></div>
+<div class="fi" style="margin-top:12px"><label for="fdl">Reminder name</label><input type="text" id="fdl" maxlength="28" oninput="set('dl',this.value)"></div>
+<label class="ckb"><input type="checkbox" id="fbz" checked onchange="set('bz',this.checked?1:0)"> Add a “Breathe with me” button on their card</label>
+<p class="hint">With a time, they get a countdown and a repeating calendar reminder.</p></div>
+
+<div class="pn"><h2>Look and layout</h2>
+<div class="sub" style="margin-top:0">Layout</div><div class="row" id="lyg"></div>
+<div class="sub">Theme</div><div class="row" id="thg"></div>
+<div class="row" id="cuw" style="margin-top:12px" hidden><div><label for="cb" class="hint">Background</label><br><input type="color" id="cb" value="#fbe9df" oninput="set('cb',this.value)"></div><div><label for="ca" class="hint">Accent</label><br><input type="color" id="ca" value="#4f8a62" oninput="set('ca',this.value)"></div></div>
+<div class="sub">Border</div><div class="row" id="frg"></div>
+<div class="sub">Background pattern</div><div class="row" id="ptg"></div>
+<div class="sub">Name font</div><div class="row" id="nfg"></div>
+<div class="sub">Message size</div><input type="range" id="fms" min="11" max="19" value="14" aria-label="Message size" oninput="set('ms',+this.value)"></div>
+
+<div class="pn"><h2>Stickers</h2><div class="row" id="stg"></div>
+<div class="sub">How many stickers</div><input type="range" id="fsd" min="0" max="12" value="8" aria-label="Sticker count" oninput="set('sd',+this.value)">
+<p class="hint">Pick as many as you like. They are scattered around the edges of the card.</p></div>
+
+<div class="pn"><h2>Photo</h2>
+<input type="file" id="pi1" accept="image/*" hidden onchange="photo(this)">
+<div class="row"><button class="b" onclick="$('pi1').click()">Choose photo</button><button class="b m" onclick="S.p1='';draw()">Remove</button></div>
+<div class="sub">Photo shape</div><div class="row" id="psg"></div>
+<p class="hint">Without a photo, the card shows a soft badge. The photo is on the card and in the PNG. Share links carry the card without it, so send the PNG if you want the photo included.</p></div>
+
+<div class="pn"><h2>How it opens</h2><div class="row" id="rvg"></div>
+<p class="hint">This is the first thing they see on the share link. Tap it to open.</p></div>
+
+<div class="pn"><h2>Share</h2>
+<div class="fi"><input type="text" id="lk" readonly aria-label="Share link" value="Tap “Get link” to create it"></div>
+<div class="row"><button class="b m" onclick="getLink()">Get link</button><button class="b" onclick="copyLink()">Copy</button><a class="b y" id="wa" href="#" target="_blank" rel="noopener" onclick="getLink()">WhatsApp</a></div></div>
+</div>
+
+<aside class="pv">
+<div class="lbl">Live preview</div>
+<div class="stage" id="stg1"><div class="card" id="card"></div></div>
+<div class="row"><button class="b" onclick="dl($('card'))">⬇ Download PNG</button><button class="b m" onclick="shower()">🌿 Try it</button></div>
+</aside>
+</main>
+<button class="b" id="fb" onclick="scrollTo({top:document.querySelector('.pv').offsetTop-10,behavior:'smooth'})">👁 Preview</button>
+<footer>Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a> | <a href="https://project.wondermayank.in/thundertechnology/" target="_blank" rel="noopener">THunderTechnology</a><br>© 2026 THunderTechnology</footer>
+</div>
+
+<div id="ps">
+<div class="cur" id="cur" role="button" tabindex="0" aria-label="Open your card" onclick="openCur()" onkeydown="if(event.key==='Enter'||event.key===' ')openCur()"></div>
+<div class="s1" id="s1">Take care</div>
+<div class="rv"><div class="stage" id="stg2"><div class="card" id="card2"></div></div></div>
+<div id="cdw" hidden><div class="cap" id="cc"></div><div class="cd" id="cd"></div></div>
+<div class="row" style="justify-content:center;margin:20px 14px 0">
+<button class="b" id="bzb" onclick="startBreath()">🌬 Breathe with me</button><button class="b m" id="icb" onclick="ics()">📅 Add reminder</button><button class="b y" onclick="shower()">🌿 I took a moment</button><a class="b m" id="rv2" target="_blank" rel="noopener" href="#" hidden>💬 Say thank you</a><button class="b m" onclick="dl($('card2'))">⬇ PNG</button><a class="b y" href="?">Make yours</a></div>
+<footer style="margin-top:30px">Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a></footer>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const mix=(a,b,t)=>{const p=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),x=p(a),y=p(b);return '#'+x.map((v,i)=>Math.round(v*t+y[i]*(1-t)).toString(16).padStart(2,'0')).join('')};
+const lum=h=>{const n=parseInt(h.slice(1),16),f=v=>{v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)};return .2126*f(n>>16)+.7152*f(n>>8&255)+.0722*f(n&255)};
+const logo=()=>`<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#e3f0e5"/><path d="M20 33C20 22 24 14 33 10 33 21 29 29 20 33Z" fill="#3f7a55"/><path d="M20 33C20 25 16 20 9 18 9 26 13 31 20 33Z" fill="#8fb996"/><path d="M20 34V20" stroke="#2f3b34" stroke-width="2" stroke-linecap="round"/></svg>`;
+const heroSvg=()=>`<svg class="hv" viewBox="0 0 230 230" aria-hidden="true"><circle class="ring" cx="115" cy="115" r="108" fill="#e3f0e5"/><circle class="ring" cx="115" cy="115" r="86" fill="#d9ccf5" opacity=".7"/><circle class="ring" cx="115" cy="115" r="64" fill="#fbe0d3"/><path d="M115 160C115 130 125 108 150 96 150 128 140 150 115 160Z" fill="#3f7a55"/><path d="M115 160C115 138 104 124 82 118 82 140 94 154 115 160Z" fill="#8fb996"/><path d="M115 164V124" stroke="#2f3b34" stroke-width="3.5" stroke-linecap="round"/></svg>`;
+
+const STK=['🌿','🍵','💧','🌙','🧘','🕯️','🌸','🍃','☁️','🛁','🧸','🍓','📖','🎧','☀️','🫖'];
+const MT=[
+{n:'Take a break',e:'🌿',bl:'Pause. You are allowed to.',hd:'Take a Break',h:'A little pause for you, {n} 🌿',ex:'The to-do list will wait. You should not have to.',it:['Step away from the screen','Stretch your shoulders','Drink some water','Breathe slowly'],bl2:'Energy',dl:'Break time',th:0,st:[0,7,1,8,2]},
+{n:'Drink water',e:'💧',bl:'Tiny habit, big difference',hd:'Water Check!',h:'Hey {n}, have you had water? 💧',ex:'Your body keeps working for you. Return the favour.',it:['Fill your bottle','Take a few sips now','Refill before you forget','Repeat in an hour'],bl2:'Hydration',dl:'Water time',th:6,st:[2,8,14,0,7]},
+{n:'Sleep well',e:'🌙',bl:'The day is done',hd:'Time to Rest',h:'Sleep well, {n} 🌙',ex:'Tomorrow can handle itself for a few hours.',it:['Put the phone down','Dim the lights','Warm drink, warm blanket','Sleep before midnight'],bl2:'Sleep',dl:'Bedtime',th:3,st:[3,10,8,15,5]},
+{n:'Exam stress',e:'📖',bl:'Hard work needs rest too',hd:'Breathe, You Got This',h:'Be kind to yourself, {n} 📖',ex:'One exam does not decide who you are.',it:['Eat a proper meal','Walk for ten minutes','Sleep at least seven hours','Be kind to yourself'],bl2:'Focus',dl:'Study break',th:1,st:[12,0,14,1,13]},
+{n:'Rough day',e:'🫖',bl:'You do not have to carry it all',hd:'Be Gentle Today',h:'Thinking of you, {n} 🫖',ex:'Whatever today was, you got through it.',it:['Cry if you need to','Eat something warm','Talk to someone you trust','Rest without guilt'],bl2:'Heart',dl:'Check-in',th:4,st:[15,6,10,3,0]},
+{n:'Overworking',e:'🕯️',bl:'Work can wait. You cannot be replaced.',hd:'Slow Down',h:'Log off for a bit, {n} 🕯️',ex:'Rest is part of the work, not a reward for it.',it:['Log off on time','Eat away from the desk','Take a real lunch break','Go outside for fresh air'],bl2:'Battery',dl:'Log-off time',th:7,st:[5,0,13,14,1]},
+{n:'Eat properly',e:'🍓',bl:'Fuel is not optional',hd:'Eat Something!',h:'Have you eaten, {n}? 🍓',ex:'I will keep asking until the answer is yes.',it:['Sit down to eat','Add something green','Skip the guilt','Eat slowly'],bl2:'Fuel',dl:'Meal time',th:2,st:[11,0,1,15,7]},
+{n:'Just breathe',e:'🧘',bl:'In for four, out for six',hd:'Just Breathe',h:'Breathe with me, {n} 🧘',ex:'Nothing needs solving in the next ten seconds.',it:['Inhale for four','Hold for four','Exhale for six','Repeat three times'],bl2:'Calm',dl:'Breathing break',th:5,st:[4,8,0,3,13]}];
+const TH=[
+{n:'Sage',bg:'linear-gradient(160deg,#eef6ec,#cfe5d2)',ink:'#25402f',ac:'#3f7a55'},
+{n:'Butter',bg:'linear-gradient(160deg,#fff8dc,#f6e3a1)',ink:'#4a3a10',ac:'#b07d12'},
+{n:'Mint',bg:'linear-gradient(160deg,#e6fbf5,#b4e8d9)',ink:'#0f3d36',ac:'#0e8a78'},
+{n:'Lavender',bg:'linear-gradient(160deg,#f3ecff,#d9ccf5)',ink:'#33245c',ac:'#7457c9'},
+{n:'Blush',bg:'linear-gradient(160deg,#fff0ea,#f7cbbb)',ink:'#5a2a1c',ac:'#c75a3a'},
+{n:'Night tea',bg:'linear-gradient(160deg,#1b2540,#2f3e66)',ink:'#f3f1ff',ac:'#ffd68a'},
+{n:'Mist',bg:'linear-gradient(160deg,#eaf3fa,#c4dcee)',ink:'#1f3a52',ac:'#3a7ab0'},
+{n:'Oat',bg:'linear-gradient(160deg,#f7f0e3,#e6d6b8)',ink:'#41301a',ac:'#a1623a'}];
+const NF=["'Fraunces',serif","'Caveat',cursive","'Nunito',sans-serif","'Fraunces',serif"],NFS=[.95,1.3,.95,.95],NFW=[600,700,700,400],NFI=['','','','italic'];
+const FRN=['Leaves','Clouds','Flowers','Soft frame','Dotted','Simple'],PTN=['None','Dots','Grid','Stripes'],LYN=['Care slip','Sticky notes','Soft letter'],PSN=['Round','Arch','Square','Leaf','Polaroid'],RVN=['🍵 Cup of tea','🌱 Growing plant','🕯️ Candle'],FQN=['Daily','Weekdays','Weekly','Once'];
+function base(i){const m=MT[i];return{mt:i,x:m.ex,it:m.it.slice(),bl:m.bl2,dl:m.dl,th:m.th,st:m.st.slice()}}
+const DF=Object.assign({n:'',o:'',m:'',ic:[1,1,0,0],bm:1,bv:40,t:'',d:'',fq:0,bz:1,ms:14,rs:'',cb:'#fbe9df',ca:'#4f8a62',ly:0,fr:0,pt:1,nf:0,ps:0,sd:8,rv:0,p1:''},base(0));
+let S=JSON.parse(JSON.stringify(DF));
+function TT(D){if(D.th<8)return TH[D.th];const dark=lum(D.cb)<.25;return{n:'Custom',bg:D.cb,ink:dark?'#f6f4ff':'#2f3b34',ac:D.ca}}
+
+/* frames */
+const lf=(x,y,r,s,c)=>`<path transform="translate(${x},${y}) rotate(${r}) scale(${s})" d="M0 0C10-12 24-12 32 0 24 12 10 12 0 0Z" fill="${c}"/>`;
+const sprig=(x,y,r,s,c)=>`<g transform="translate(${x},${y}) rotate(${r}) scale(${s})" opacity=".85"><path d="M0 0C20-4 44-4 70 6" fill="none" stroke="${c}" stroke-width="2.4" stroke-linecap="round"/>`+lf(14,-1,-45,.75,c)+lf(14,-1,45,.75,c)+lf(34,1,-45,.85,c)+lf(34,3,45,.85,c)+lf(56,5,-30,.75,c)+`</g>`;
+const cloud=(x,y,s)=>`<g transform="translate(${x},${y}) scale(${s})" fill="#fff" opacity=".85"><ellipse cx="0" cy="0" rx="34" ry="12"/><circle cx="-12" cy="-10" r="14"/><circle cx="8" cy="-14" r="17"/><circle cx="24" cy="-6" r="11"/></g>`;
+const flw=(x,y,s,c)=>`<g transform="translate(${x},${y}) scale(${s})">${[0,72,144,216,288].map(a=>`<circle cx="0" cy="-6" r="5" fill="${c}" opacity=".8" transform="rotate(${a})"/>`).join('')}<circle r="3" fill="#f6c94a"/></g>`;
+function frame(k,c){let s='';
+ if(k===0){s+=`<rect x="14" y="14" width="332" height="492" rx="22" fill="none" stroke="${c}" stroke-width="1.3" opacity=".4"/>`+sprig(18,26,22,1,c)+sprig(342,26,158,1,c)+sprig(18,494,-22,1,c)+sprig(342,494,202,1,c)}
+ else if(k===1){s+=cloud(58,34,1)+cloud(206,22,.8)+cloud(308,46,1)+cloud(50,498,1.1)+cloud(190,508,.85)+cloud(318,492,1)}
+ else if(k===2){for(let i=0;i<7;i++){const x=34+i*49;s+=flw(x,i%2?18:26,i%2?.9:1.2,c)+flw(x,i%2?502:494,i%2?1.2:.9,c)}s+=flw(16,150,.9,c)+flw(344,170,1,c)+flw(16,370,1,c)+flw(344,350,.9,c)}
+ else if(k===3){s+=`<rect x="12" y="12" width="336" height="496" rx="28" fill="rgba(255,255,255,.35)" stroke="${c}" stroke-width="2"/><rect x="21" y="21" width="318" height="478" rx="21" fill="none" stroke="${c}" stroke-width="1.4" stroke-dasharray="1 7" stroke-linecap="round"/>`}
+ else if(k===4){for(let x=22;x<=338;x+=16)s+=`<circle cx="${x}" cy="16" r="3" fill="${c}" opacity=".55"/><circle cx="${x}" cy="504" r="3" fill="${c}" opacity=".55"/>`;for(let y=38;y<=482;y+=16)s+=`<circle cx="16" cy="${y}" r="3" fill="${c}" opacity=".55"/><circle cx="344" cy="${y}" r="3" fill="${c}" opacity=".55"/>`}
+ else{s+=`<rect x="14" y="14" width="332" height="492" rx="14" fill="none" stroke="${c}" stroke-width="1.4" opacity=".8"/><rect x="21" y="21" width="318" height="478" rx="9" fill="none" stroke="${c}" stroke-width=".7" opacity=".6"/>`}
+ return s}
+const PTS=['','radial-gradient(currentColor 1.3px,transparent 1.7px) 0 0/16px 16px','linear-gradient(currentColor 1px,transparent 1px) 0 0/22px 22px,linear-gradient(90deg,currentColor 1px,transparent 1px) 0 0/22px 22px','repeating-linear-gradient(45deg,currentColor 0 2px,transparent 2px 12px)'];
+const SL=[[10,10,-14,26],[320,12,12,26],[322,482,10,26],[10,486,-10,26],[168,6,6,20],[168,494,-6,20],[6,252,-8,22],[330,252,8,22],[8,128,-12,22],[328,136,10,22],[10,372,12,22],[326,380,-12,22]];
+
+function badge(D,sz){
+ const M=MT[D.mt],inner=D.p1?`<img src="${D.p1}" alt="">`:`<span style="font-size:${sz*.5}px;line-height:1">${M.e}</span>`;
+ if(D.ps===4)return `<div class="po"><div class="bg" style="width:${sz}px;height:${sz}px">${inner}</div></div>`;
+ const r=['50%',`${sz/2}px ${sz/2}px 12px 12px`,'14px',`0 ${sz/2}px 0 ${sz/2}px`][D.ps];
+ return `<div class="bg" style="width:${sz}px;height:${sz}px;border-radius:${r}">${inner}</div>`}
+const items=(D,cls)=>D.it.map((t,i)=>t?`<div class="${cls||'ci'}"><span class="ck${D.ic[i]?' on':''}">${D.ic[i]?'✓':''}</span><span>${esc(t)}</span></div>`:'').join('');
+
+function drawCard(c,D,pv){
+ const T=TT(D),M=MT[D.mt];
+ c.style.background=T.bg;c.style.color=T.ink;c.style.setProperty('--ac',T.ac);c.style.setProperty('--ik',T.ink);c.style.setProperty('--sf',mix(T.ac,'#ffffff',.22));const dk=lum(T.ink)>.5;c.style.setProperty('--rb',dk?'rgba(255,255,255,.12)':'rgba(255,255,255,.86)');c.style.setProperty('--pa',dk?'#8a5a00':T.ac);
+ const bn=D.n||(pv?'Their Name':''),L=bn.length,fs=(L>16?22:L>11?27:32)*NFS[D.nf];
+ const nfs=`font-family:${NF[D.nf]};font-weight:${NFW[D.nf]};font-style:${NFI[D.nf]||'normal'};font-size:${fs}px;color:${T.ink}`;
+ const bat=D.bm?`<div class="bat"><span>${esc(D.bl||'Energy')}</span><em><u style="width:${D.bv}%"></u></em><b>${D.bv}%</b></div>`:'';
+ const msg=D.m||(pv?'Write the kind of message you would want to receive.':'');
+ const mem=sz=>msg?`<div class="mem" style="font-size:${sz}px">${esc(msg)}</div>`:'';
+ const ex=D.x?`<div class="ex">${esc(D.x)}</div>`:'',hs=D.o?`<div class="hs">With care, ${esc(D.o)}</div>`:'';
+ const head=`<div class="bl">${esc(M.bl)}</div><div class="hd">${esc(M.hd)}</div>`;
+ let body='';
+ if(D.ly===0){
+  body=head+`<div class="rx"><div class="rxh"><b>℞</b><div class="tn"><span class="rxs2">TAKE GENTLY, FOR</span><div class="na" style="${nfs}">${esc(bn||'—')}</div></div>${badge(D,52)}</div><div class="cl">${items(D)}</div>${bat}</div>`+mem(D.ms*1.1)+ex+hs+`<div class="bc"></div>`;
+ }else if(D.ly===1){
+  body=head+(bn?`<div class="pl">FOR</div><div class="na" style="${nfs}">${esc(bn)}</div>`:'')+`<div class="sts">${items(D,'stn')}</div>`+bat+mem(D.ms*1.15)+ex+hs;
+ }else{
+  const mini=D.it.map((t,i)=>t?`<i><span class="ck${D.ic[i]?' on':''}">${D.ic[i]?'✓':''}</span>${esc(t)}</i>`:'').join('');
+  body=head+badge(D,64)+`<div class="pap"><div class="dr">Dear ${esc(bn||'friend')},</div>${mem(D.ms*1.15)}<div class="sg">${D.o?'Take care, '+esc(D.o):''}</div></div><div class="mini">${mini}</div>`+bat+ex;
+ }
+ const st=D.st.length?SL.slice(0,Math.min(D.sd,12)).map(([x,y,r,z],i)=>`<i class="sk" style="left:${x}px;top:${y}px;font-size:${z}px;transform:rotate(${r}deg)">${STK[D.st[i%D.st.length]]}</i>`).join(''):'';
+ c.innerHTML=`<div class="pt" style="color:${T.ink};background:${PTS[D.pt]}"></div><svg class="fr" viewBox="0 0 360 520" preserveAspectRatio="none">${frame(D.fr,T.ac)}</svg><div class="in p${D.fr}">${body}</div>${st}`;
+}
+function fit(c,s){s=s||Math.min(1.1,c.parentElement.parentElement.clientWidth/360);c.style.transform=`scale(${s})`;const p=c.parentElement;p.style.width=360*s+'px';p.style.height=520*s+'px'}
+
+/* ── maker ── */
+function draw(){drawCard($('card'),S,true);mark();fit($('card'))}
+function set(k,v){S[k]=v;draw()}
+function setIt(i,v){S.it[i]=v;draw()}
+function setIc(i,v){S.ic[i]=v?1:0;draw()}
+function togSt(i){const a=S.st,j=a.indexOf(i);j>-1?a.splice(j,1):a.push(i);draw()}
+function mark(){
+ [['mtg',S.mt],['lyg',S.ly],['thg',S.th],['frg',S.fr],['ptg',S.pt],['nfg',S.nf],['psg',S.ps],['rvg',S.rv],['fqg',S.fq]].forEach(([id,v])=>[...$(id).children].forEach((n,i)=>n.classList.toggle('on',i===v)));
+ [...$('stg').children].forEach((n,i)=>n.classList.toggle('on',S.st.includes(i)));
+ $('cuw').hidden=S.th!==8}
+function sync(){$('fx').value=S.x;$('fdl').value=S.dl;$('fbl').value=S.bl;S.it.forEach((t,i)=>$('it'+i).value=t)}
+function setMT(i){Object.assign(S,base(i));sync();draw()}
+function photo(inp){const f=inp.files[0];if(!f)return;const r=new FileReader();r.onload=e=>{const im=new Image();im.onload=()=>{const z=Math.min(1,500/Math.max(im.width,im.height)),cv=document.createElement('canvas');cv.width=im.width*z;cv.height=im.height*z;cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);S.p1=cv.toDataURL('image/jpeg',.88);draw()};im.src=e.target.result};r.readAsDataURL(f)}
+const setL=v=>set('ly',v),setF=v=>set('fr',v),setP=v=>set('pt',v),setS=v=>set('ps',v),setR=v=>set('rv',v),setQ=v=>set('fq',v);
+function build(){
+ $('lgc').innerHTML=logo();$('hv').innerHTML=heroSvg();
+ const chips=(id,arr,fn)=>$(id).innerHTML=arr.map((n,i)=>`<button class="ch" onclick="${fn}(${i})">${n}</button>`).join('');
+ $('mtg').innerHTML=MT.map((m,i)=>`<button class="ch" onclick="setMT(${i})">${m.e} ${m.n}</button>`).join('');
+ chips('lyg',LYN,'setL');chips('frg',FRN,'setF');chips('ptg',PTN,'setP');chips('psg',PSN,'setS');chips('rvg',RVN,'setR');chips('fqg',FQN,'setQ');
+ $('thg').innerHTML=TH.map((t,i)=>`<button class="sw" style="background:${t.bg}" title="${t.n}" aria-label="${t.n}" onclick="set('th',${i})"></button>`).join('')+`<button class="sw" style="background:conic-gradient(#8fb996,#f6e3a1,#f2b8a2,#c9b8e8,#8fb996)" title="Custom colours" aria-label="Custom colours" onclick="set('th',8)"></button>`;
+ $('nfg').innerHTML=NF.map((f,i)=>`<button class="ch" style="font-family:${f};font-weight:${NFW[i]};font-style:${NFI[i]||'normal'}" onclick="set('nf',${i})">Aarav</button>`).join('');
+ $('stg').innerHTML=STK.map((e,i)=>`<button class="ch em" aria-label="Sticker ${e}" onclick="togSt(${i})">${e}</button>`).join('');
+ $('itl').innerHTML=[0,1,2,3].map(i=>`<div class="ir"><input type="checkbox" ${S.ic[i]?'checked':''} aria-label="Show item ${i+1} as done" onchange="setIc(${i},this.checked)"><input type="text" id="it${i}" maxlength="36" aria-label="Care item ${i+1}" oninput="setIt(${i},this.value)"></div>`).join('');
+ $('fbv').value=S.bv;sync();draw()}
+
+/* ── share link ── */
+const KEYS=['mt','n','o','m','x','it','ic','bm','bl','bv','t','d','fq','dl','bz','ms','rs','th','cb','ca','ly','fr','pt','nf','ps','st','sd','rv'];
+const enc=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const dec=s=>JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g,'+').replace(/_/g,'/')))));
+function getLink(){
+ const o={};KEYS.forEach(k=>o[k]=S[k]);
+ const u=location.origin+location.pathname+'?view=1&d='+enc(o);
+ $('lk').value=u;$('wa').href='https://wa.me/?text='+encodeURIComponent('🌿 A little reminder to take care. Tap to open it: '+u)}
+function copyLink(){getLink();navigator.clipboard?.writeText($('lk').value).then(()=>alert('Link copied!'),()=>{$('lk').select();document.execCommand('copy')})}
+
+/* ── download ── */
+async function dl(c){
+ await document.fonts.ready;fit(c,1);
+ try{const cv=await html2canvas(c,{scale:3,useCORS:true,backgroundColor:null,logging:false});
+  const a=document.createElement('a');a.download='self-care-card.png';a.href=cv.toDataURL('image/png');a.click()}
+ catch(e){alert('Could not create the PNG. Please try again.')}
+ fit(c)}
+
+/* ── leaf shower ── */
+function shower(){
+ const cv=$('cv'),x=cv.getContext('2d'),W=cv.width=innerWidth,H=cv.height=innerHeight,st=(SD||S).st,E=(st.length?st.map(i=>STK[i]):['🌿','🍃','🌸']).concat(['🌿']);cv.style.display='block';
+ const P=Array.from({length:40},(_,i)=>({x:Math.random()*W,y:-20-Math.random()*H*.5,s:16+Math.random()*16,v:1.2+Math.random()*1.8,w:Math.random()*6,e:E[i%E.length]}));
+ let f=0;(function d(){x.clearRect(0,0,W,H);P.forEach(p=>{p.y+=p.v;p.w+=.03;p.x+=Math.sin(p.w)*.9;x.globalAlpha=Math.max(0,1-f/340);x.font=p.s+'px serif';x.fillText(p.e,p.x,p.y)});
+ if(++f<340)requestAnimationFrame(d);else cv.style.display='none'})()}
+
+/* ── breathing ── */
+let BT=0;
+function startBreath(){const t=++BT;$('br').classList.add('show');
+ (function loop(){if(t!==BT)return;$('brt').textContent='Breathe in';setTimeout(()=>{if(t!==BT)return;$('brt').textContent='Breathe out';setTimeout(loop,6000)},4000)})()}
+function stopBreath(){BT++;$('br').classList.remove('show')}
+addEventListener('keydown',e=>{if(e.key==='Escape')stopBreath()});
+
+/* ── share page ── */
+let SD=null;
+function buildCur(){
+ const T=TT(SD),c=$('cur'),ac=T.ac,dark=SD.th===5||(SD.th===8&&lum(SD.cb)<.25);
+ c.style.background=dark?`linear-gradient(170deg,#1b2540,#3a4a7a)`:`linear-gradient(170deg,${mix(ac,'#ffffff',.38)},${mix(ac,'#ffffff',.1)} 90%)`;c.style.setProperty('--ac',dark?'#8a9bd6':mix(ac,'#ffffff',.85));
+ const fl=Array.from({length:8},(_,i)=>`<i class="fl" style="left:${6+i*12}%;animation-delay:-${i*2.5}s;font-size:${20+i%3*8}px">${STK[SD.st[i%(SD.st.length||1)]]||'🌿'}</i>`).join('');
+ const R=[
+  `<div class="tea"><div class="stm"><i></i><i></i><i></i></div><div class="cup"></div><div class="hnd"></div><div class="sauc"></div><div class="tg">🏷️</div></div>`,
+  `<div class="plt"><div class="gr">🌱</div><div class="pot"></div></div>`,
+  `<div class="cdl"><div class="gw"></div><div class="fm"></div><div class="wk"></div><div class="cb2"></div></div>`];
+ c.innerHTML=fl+R[SD.rv]+`<div class="tx">${['Tap to pour yourself a moment','Tap to help it grow','Tap to light the candle'][SD.rv]}</div>`}
+function openCur(){
+ const c=$('cur');if(c.classList.contains('open'))return;c.classList.add('open');
+ setTimeout(()=>{c.style.display='none'},2300);setTimeout(()=>{shower();fit($('card2'))},1000)}
+const ymd=d=>d.getFullYear()+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0');
+function nextRem(){
+ if(!SD.t)return null;const[h,m]=SD.t.split(':').map(Number),now=new Date();
+ if(SD.fq===3){if(!SD.d)return null;const x=new Date(SD.d+'T'+SD.t);return x>now?x:null}
+ const wd=SD.d?new Date(SD.d+'T00:00').getDay():now.getDay(),ok=d=>SD.fq===1?(d.getDay()>0&&d.getDay()<6):SD.fq===2?d.getDay()===wd:true;
+ for(let i=0;i<9;i++){const c=new Date(now.getFullYear(),now.getMonth(),now.getDate()+i,h,m);if(c>now&&ok(c))return c}
+ return null}
+function tick(){
+ const st=nextRem();if(!st){$('cdw').hidden=true;return}
+ const ms=st-new Date();$('cdw').hidden=false;$('cc').textContent='Next reminder: '+(SD.dl||'Take a moment');
+ $('cd').innerHTML=[[Math.floor(ms/864e5),'days'],[Math.floor(ms/36e5)%24,'hours'],[Math.floor(ms/6e4)%60,'mins'],[Math.floor(ms/1e3)%60,'secs']].map(([v,k])=>`<div><b>${v}</b><span>${k}</span></div>`).join('')}
+function ics(){
+ const D=SD,s=nextRem();if(!s){alert('No upcoming reminder time was added to this card.');return}
+ const p=n=>String(n).padStart(2,'0'),f=x=>ymd(x)+'T'+p(x.getHours())+p(x.getMinutes())+'00',e=new Date(+s+15*6e4),q=t=>t.replace(/([,;\\])/g,'\\$1');
+ const rr=['RRULE:FREQ=DAILY','RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR','RRULE:FREQ=WEEKLY',''][D.fq];
+ const txt=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Wondermayank//SelfCare//EN','BEGIN:VEVENT','UID:'+Date.now()+'@wondermayank.in','DTSTAMP:'+new Date().toISOString().replace(/[-:]|\.\d+/g,''),'DTSTART:'+f(s),'DTEND:'+f(e),rr,'SUMMARY:'+q(D.dl||'Take a moment for yourself'),'DESCRIPTION:'+q(D.m||'A gentle reminder to take care.'),'BEGIN:VALARM','TRIGGER:PT0M','ACTION:DISPLAY','DESCRIPTION:Take care of yourself','END:VALARM','END:VEVENT','END:VCALENDAR'].filter(Boolean).join('\r\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/calendar'}));a.download='self-care-reminder.ics';a.click()}
+function clean(d){
+ const s=(v,n)=>String(v==null?'':v).slice(0,n),i=(v,lo,hi,df)=>Number.isInteger(v)&&v>=lo&&v<=hi?v:df,hx=(v,df)=>/^#[0-9a-f]{6}$/i.test(v)?v:df;
+ const D=JSON.parse(JSON.stringify(DF));
+ D.mt=i(d.mt,0,MT.length-1,0);D.n=s(d.n,22);D.o=s(d.o,22);D.m=s(d.m,110);D.x=s(d.x,70);
+ D.it=[0,1,2,3].map(k=>s((d.it||[])[k],36));D.ic=[0,1,2,3].map(k=>(d.ic||[])[k]?1:0);D.bm=d.bm===0?0:1;D.bl=s(d.bl,16);D.bv=i(Math.round(+d.bv),0,100,40);
+ D.t=/^\d{2}:\d{2}$/.test(d.t)?d.t:'';D.d=/^\d{4}-\d{2}-\d{2}$/.test(d.d)?d.d:'';D.fq=i(d.fq,0,3,0);D.dl=s(d.dl,28);D.bz=d.bz===0?0:1;
+ D.ms=i(d.ms,11,19,14);D.rs=String(d.rs||'').replace(/\D/g,'').slice(0,15);D.th=i(d.th,0,8,0);D.cb=hx(d.cb,DF.cb);D.ca=hx(d.ca,DF.ca);
+ D.ly=i(d.ly,0,2,0);D.fr=i(d.fr,0,5,0);D.pt=i(d.pt,0,3,1);D.nf=i(d.nf,0,3,0);D.ps=i(d.ps,0,4,0);D.sd=i(d.sd,0,12,8);D.rv=i(d.rv,0,2,0);
+ D.st=Array.isArray(d.st)?d.st.filter(v=>Number.isInteger(v)&&v>=0&&v<STK.length).slice(0,16):MT[D.mt].st.slice();
+ return D}
+function init(){
+ const q=new URLSearchParams(location.search);
+ if(q.get('view')){
+  let d={};try{d=dec(q.get('d')||'')}catch(e){}
+  const D=SD=clean(d);
+  $('s1').textContent=MT[D.mt].h.replace('{n}',D.n||'friend');
+  if(D.rs.length>7){const r=$('rv2');r.hidden=false;r.href='https://wa.me/'+D.rs+'?text='+encodeURIComponent('Thank you for thinking of me 🌿 I needed this.')}
+  if(!D.bz)$('bzb').hidden=true;
+  if(!nextRem())$('icb').hidden=true;
+  buildCur();$('pm').style.display='none';$('ps').classList.add('show');
+  drawCard($('card2'),D,false);fit($('card2'));tick();setInterval(tick,1000);document.title='A little care for you 🌿';
+ }else build()}
+addEventListener('resize',()=>{fit($('card'));fit($('card2'))});
+init();
+</script>
+</body>
+</html>

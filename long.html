@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Long Distance Card Maker — Stay Connected Across the Miles | Wondermayank</title>
+<meta name="description" content="Make a free long distance card: add your two cities, a countdown to when you meet, the little rituals you keep and what you miss, then share it as a link that connects across the miles. No sign-up.">
+<meta name="keywords" content="long distance card, long distance relationship message, miss you card, stay connected card, countdown to meet, airmail card, boarding pass card, free e-card, wondermayank cards">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","@id":"https://project.wondermayank.in/love/card/long#app","name":"Long Distance Card Maker","url":"https://project.wondermayank.in/love/card/long","description":"A free long distance card maker with airmail letter, two-cities and boarding-pass styles, city names, distance, a countdown to your next meeting, little rituals, things you miss, a share link that connects across the miles, three warm reply options and PNG download.","applicationCategory":"LifestyleApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"author":{"@type":"Person","name":"Wondermayank","url":"https://about.wondermayank.in"},"isPartOf":{"@type":"WebSite","name":"Project Wondermayank","url":"https://project.wondermayank.in/"}},
+{"@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Project Wondermayank","item":"https://project.wondermayank.in/"},
+{"@type":"ListItem","position":2,"name":"Love & Greeting Cards Studio","item":"https://project.wondermayank.in/love"},
+{"@type":"ListItem","position":3,"name":"Card Studio","item":"https://project.wondermayank.in/love/card"},
+{"@type":"ListItem","position":4,"name":"Long Distance Card Maker","item":"https://project.wondermayank.in/love/card/long"}]}]}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;1,500&family=Nunito:wght@600;700;800&family=Caveat:wght@500;700&family=Kalam:wght@400&display=swap" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<style>
+:root{--ink:#2a2f57;--co:#e8714a;--bl:#4b5fc2;--ln:#e0d6ee}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:hidden}
+body{font-family:'Nunito',system-ui,sans-serif;font-weight:600;font-size:15px;color:var(--ink);background:radial-gradient(circle,rgba(75,95,194,.13) 1.5px,transparent 1.7px) 0 0/28px 28px,linear-gradient(180deg,#fff3e2 0%,#ffdccf 45%,#d6d8f7 100%);background-attachment:scroll,fixed;min-height:100vh;overflow-x:hidden}
+button{font-family:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--bl);outline-offset:2px}
+[hidden]{display:none!important}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 22px}
+.brand{font-family:'Fraunces',serif;font-style:italic;font-weight:500;font-size:1.4rem}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:11px 22px;border:2px solid transparent;border-radius:50px;background:linear-gradient(135deg,#f58f63,var(--co));color:#fff;font-weight:800;font-size:.92rem;text-decoration:none;box-shadow:0 8px 20px rgba(232,113,74,.35)}
+.bt:active{transform:scale(.96)}
+.bt.o{background:#fff;color:var(--ink);border-color:var(--ln);box-shadow:none}
+.hero{text-align:center;padding:30px 18px 8px}
+.hero h1{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(2.1rem,7vw,3.6rem);line-height:1.12}
+.hero p{max-width:540px;margin:14px auto 0;line-height:1.6}
+.wrap{max-width:1100px;margin:0 auto;padding:26px 14px 90px;display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+.wrap>*{min-width:0}
+@media(min-width:900px){.wrap{grid-template-columns:440px minmax(0,1fr)}.pv{position:sticky;top:14px;align-self:start}#fb{display:none!important}}
+.fm{display:flex;flex-direction:column;gap:20px}
+.pn{position:relative;background:#fff;border:2px solid var(--ln);border-radius:20px;padding:28px 20px 8px;box-shadow:0 10px 26px rgba(75,95,194,.14);overflow:hidden}
+.pn::before{content:'';position:absolute;top:0;left:0;right:0;height:8px;background:repeating-linear-gradient(-45deg,var(--co) 0 12px,#fff 12px 20px,var(--bl) 20px 32px,#fff 32px 40px)}
+.pn h2{font-family:'Fraunces',serif;font-weight:600;font-size:1.2rem;margin-bottom:12px}
+.fi{margin-bottom:14px}.fi>label{display:block;font-size:.82rem;margin-bottom:5px;opacity:.8}
+input[type=text],input[type=tel],input[type=date],textarea{width:100%;padding:10px 14px;border:2px solid var(--ln);border-radius:14px;font:inherit;background:#fff;color:var(--ink)}
+textarea{resize:vertical;min-height:90px;line-height:1.45}
+input:focus,textarea:focus{outline:none;border-color:var(--bl);box-shadow:0 0 0 4px rgba(75,95,194,.18)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.cp{padding:8px 15px;border:2px solid var(--ln);border-radius:50px;background:#fff;font-weight:700;font-size:.86rem}
+.cp.on{background:linear-gradient(135deg,#6b7be0,var(--bl));color:#fff;border-color:transparent}
+.sw{width:44px;height:44px;border-radius:50%;border:3px solid #fff;box-shadow:0 2px 8px rgba(42,47,87,.3)}
+.sw.on{box-shadow:0 0 0 3px var(--bl)}
+.hint{font-size:.82rem;opacity:.75;margin:-4px 0 14px;line-height:1.45}
+.pr{margin-bottom:10px}
+.lbl{text-align:center;font-family:'Fraunces',serif;font-style:italic;font-size:1.2rem;margin-bottom:12px}
+.stage{margin:0 auto;overflow:hidden;border-radius:10px;box-shadow:0 16px 40px rgba(42,47,87,.3)}
+.pv .row{justify-content:center;margin-top:20px}
+#fb{position:fixed;right:14px;bottom:14px;z-index:50}
+/* card */
+.card{position:relative;overflow:hidden;transform-origin:0 0}
+.in{position:absolute;inset:0;padding:28px 26px 22px;display:flex;flex-direction:column;gap:6px;text-align:left}
+.in.c{align-items:center;text-align:center}
+.air{position:absolute;left:0;right:0;height:9px;background:repeating-linear-gradient(-45deg,var(--ac) 0 12px,transparent 12px 18px,var(--sk) 18px 30px,transparent 30px 36px);opacity:.85}
+.rm{font-family:'Nunito',sans-serif;font-weight:700;font-size:12.5px;opacity:.85;line-height:1.3}
+.hd{line-height:1.15}.msg{line-height:1.2}.sig{line-height:1.1}
+.sg{display:flex;justify-content:space-between;align-items:flex-end;margin-top:auto}
+.stp{flex:0 0 auto;width:38px;height:44px;display:grid;place-items:center;border:2px dashed var(--ac);background:rgba(255,255,255,.35);font-size:20px;transform:rotate(4deg)}
+.cty{display:flex;align-items:center;font-family:'Nunito',sans-serif;font-weight:800;font-size:13px;line-height:1.2;margin:2px 0}
+.cty b{font-weight:800;max-width:38%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cty .ln{flex:1;position:relative;height:0;border-top:2px dashed var(--sk);margin:0 10px}
+.cty .ln em{position:absolute;left:50%;top:-16px;transform:translateX(-50%);font-style:normal;font-size:15px}
+.tps{display:flex;flex-wrap:wrap;gap:6px}.c .tps{justify-content:center}
+.pl{display:inline-block;background:var(--ac);color:var(--pt);border-radius:50px;padding:3px 12px;font-family:'Nunito',sans-serif;font-weight:800;font-size:12px}
+.pp{font-family:'Nunito',sans-serif;font-weight:800;font-size:11.5px;padding:3px 11px;border:1.5px solid var(--ac);border-radius:50px;background:var(--bb)}
+.mi{display:flex;gap:8px;align-items:center;line-height:1.2}.c .mi{justify-content:center}
+.dm{flex:0 0 7px;width:7px;height:7px;background:var(--ac);transform:rotate(45deg)}
+.rt{position:relative;width:356px;height:146px;flex:none}
+.rt .cl{position:absolute;top:118px;font-family:'Nunito',sans-serif;font-weight:800;font-size:13px;max-width:140px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tk{position:absolute;inset:18px;display:flex;background:var(--bb);border-radius:16px;overflow:hidden}
+.tb{flex:1;padding:14px 18px 12px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.rt2{display:flex;align-items:flex-end;justify-content:space-between;gap:8px;border-bottom:2px dashed var(--sk);padding-bottom:6px}
+.rt2>div{min-width:0;max-width:42%}
+.rt2 small{display:block;font-family:'Nunito',sans-serif;font-weight:700;font-size:11px;opacity:.7}
+.rt2 b{display:block;font-weight:inherit;line-height:1.05;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rt2>span{font-size:24px;line-height:1;padding-bottom:4px}
+.sm{font-family:'Nunito',sans-serif;font-weight:600;font-size:12.5px;line-height:1.35}.sm b{color:var(--ac);font-weight:800}
+.stub{flex:0 0 106px;background:var(--ac);color:var(--pt);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;text-align:center;border-left:3px dashed rgba(255,255,255,.75);padding:0 6px}
+.adm{font-family:'Nunito',sans-serif;font-weight:800;font-size:13px;margin-top:6px}
+.bar{width:74px;height:32px;margin-top:10px;background:repeating-linear-gradient(90deg,var(--pt) 0 2px,transparent 2px 4px,var(--pt) 4px 5px,transparent 5px 8px,var(--pt) 8px 11px,transparent 11px 13px);opacity:.9}
+/* share */
+#ps{display:none;min-height:100vh;flex-direction:column;align-items:center;text-align:center;padding-bottom:30px}
+#ps.show{display:flex}
+.s1{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(1.6rem,5.5vw,2.4rem);line-height:1.2;max-width:620px;margin:28px 16px 16px}
+.rv{width:min(560px,94vw)}
+.rp{max-width:560px;margin:24px 14px 0}
+.rp p{margin-bottom:12px;line-height:1.5}
+.ov{position:fixed;inset:0;z-index:90;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:20px;text-align:center;color:#f4efff;background:radial-gradient(1.5px 1.5px at 12% 18%,#fff,transparent),radial-gradient(1px 1px at 28% 72%,#fff,transparent),radial-gradient(1.5px 1.5px at 44% 10%,#fff,transparent),radial-gradient(1px 1px at 63% 82%,#fff,transparent),radial-gradient(1.5px 1.5px at 78% 24%,#fff,transparent),radial-gradient(1px 1px at 90% 60%,#fff,transparent),radial-gradient(1px 1px at 8% 56%,#fff,transparent),linear-gradient(180deg,#151a3a,#2d2f6b 70%,#5a3a73)}
+.ov h2{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(1.6rem,6vw,2.4rem);line-height:1.25}
+.ov p{font-size:.95rem;opacity:.85}
+.ov.go{opacity:0;pointer-events:none;transition:opacity .9s}
+.cb{background:none;border:0;padding:16px}
+.cb svg{display:block;overflow:visible;width:min(300px,78vw);height:auto;transition:filter 1s 1.4s}
+.on .cb svg{filter:drop-shadow(0 0 12px rgba(255,184,112,.85))}
+.ghost{fill:none;stroke:rgba(255,255,255,.3);stroke-width:2.5;stroke-dasharray:2 8;stroke-linecap:round}
+.arc{fill:none;stroke:#ffb870;stroke-width:3.5;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;transition:stroke-dashoffset 1.4s ease .2s}
+.on .arc{stroke-dashoffset:0}
+.pin{fill:#8ea2ff;animation:pu 2s ease-in-out infinite;transition:fill .6s .3s}
+.on .pin{fill:#ffb870;animation:none}
+@keyframes pu{50%{opacity:.5}}
+.hrt{fill:#ff8fa3;transform-box:fill-box;transform-origin:center;transform:scale(0);transition:transform .6s cubic-bezier(.3,1.6,.5,1) 1.5s}
+.on .hrt{transform:scale(1)}
+footer{text-align:center;padding:22px 14px;font-size:.9rem;margin-top:auto;width:100%;background:rgba(255,255,255,.6);border-top:2px solid var(--ln)}
+footer a{color:#c2552d}
+@media(prefers-reduced-motion:reduce){.arc,.hrt,.cb svg,.pin{transition:none;animation:none}.ov.go{transition:none}}
+</style>
+<!-- SEO / AEO / GEO / AIO / SXO Meta Tags -->
+<link rel="canonical" href="https://project.wondermayank.in/love/card/long">
+<link rel="alternate" hreflang="en-IN" href="https://project.wondermayank.in/love/card/long">
+<link rel="alternate" hreflang="x-default" href="https://project.wondermayank.in/love/card/long">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow">
+<meta name="author" content="Mayank (Wondermayank)">
+<meta name="publisher" content="Project Wondermayank">
+<meta name="geo.region" content="IN-MP">
+<meta name="geo.placename" content="Sironj, Madhya Pradesh, India">
+<meta name="geo.position" content="24.1016;77.6908">
+<meta name="ICBM" content="24.1016, 77.6908">
+<meta name="language" content="English">
+<meta http-equiv="content-language" content="en-IN">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Project Wondermayank">
+<meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://project.wondermayank.in/love/card/long">
+<meta property="og:title" content="Long Distance Card Maker — Stay Connected Across the Miles | Wondermayank">
+<meta property="og:description" content="Make a free long distance card: add your two cities, a countdown to when you meet, the little rituals you keep and what you miss, then share it as a link that connects across the miles. No sign-up.">
+<meta property="og:image" content="https://project.wondermayank.in/img/og-love-card-long.png">
+<meta property="og:image:secure_url" content="https://project.wondermayank.in/img/og-love-card-long.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Long Distance Card Maker — Stay Connected Across the Miles | Wondermayank">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@wondermayankx">
+<meta name="twitter:creator" content="@wondermayankx">
+<meta name="twitter:title" content="Long Distance Card Maker — Stay Connected Across the Miles | Wondermayank">
+<meta name="twitter:description" content="Make a free long distance card: add your two cities, a countdown to when you meet, the little rituals you keep and what you miss, then share it as a link that connects across the miles. No sign-up.">
+<meta name="twitter:image" content="https://project.wondermayank.in/img/og-love-card-long.png">
+<meta name="twitter:image:alt" content="Long Distance Card Maker — Stay Connected Across the Miles | Wondermayank">
+<link rel="alternate" type="text/plain" title="LLMs Index" href="https://project.wondermayank.in/llms.txt">
+<link rel="alternate" type="text/plain" title="LLMs Full Context" href="https://project.wondermayank.in/llms-full.txt">
+<link rel="alternate" type="text/plain" title="AI Crawler Policy" href="https://project.wondermayank.in/ai.txt">
+<script type="application/ld+json" data-schema="heavy">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://project.wondermayank.in/#website", "url": "https://project.wondermayank.in/", "name": "Project Wondermayank", "inLanguage": "en-IN", "publisher": {"@id": "https://project.wondermayank.in/#org"}}, {"@type": "Organization", "@id": "https://project.wondermayank.in/#org", "name": "Project Wondermayank", "url": "https://project.wondermayank.in/", "logo": {"@type": "ImageObject", "url": "https://project.wondermayank.in/favicon.svg"}, "founder": {"@id": "https://wondermayank.in/#person"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "Person", "@id": "https://wondermayank.in/#person", "name": "Mayank", "alternateName": "Wondermayank", "url": "https://wondermayank.in/", "jobTitle": "Founder & Developer", "address": {"@type": "PostalAddress", "addressLocality": "Sironj", "addressRegion": "Madhya Pradesh", "addressCountry": "IN"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "ImageObject", "@id": "https://project.wondermayank.in/love/card/long#primaryimage", "url": "https://project.wondermayank.in/img/og-love-card-long.png", "contentUrl": "https://project.wondermayank.in/img/og-love-card-long.png", "width": 1200, "height": 630, "caption": "Long Distance Card Maker"}, {"@type": "WebPage", "@id": "https://project.wondermayank.in/love/card/long#webpage", "url": "https://project.wondermayank.in/love/card/long", "name": "Long Distance Card Maker — Stay Connected Across the Miles | Wondermayank", "description": "Make a free long distance card: add your two cities, a countdown to when you meet, the little rituals you keep and what you miss, then share it as a link that connects across the miles. No sign-up.", "keywords": "long distance card, long distance relationship message, miss you card, stay connected card, countdown to meet, airmail card, boarding pass card, free e-card, wondermayank cards", "inLanguage": "en-IN", "dateModified": "2026-12-02", "isPartOf": {"@id": "https://project.wondermayank.in/#website"}, "primaryImageOfPage": {"@id": "https://project.wondermayank.in/love/card/long#primaryimage"}, "breadcrumb": {"@id": "https://project.wondermayank.in/love/card/long#breadcrumb"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", "h2", ".hero-sub", ".aeo-geo-guide p"]}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}, "mainEntity": {"@id": "https://project.wondermayank.in/love/card/long#app"}}, {"@type": "BreadcrumbList", "@id": "https://project.wondermayank.in/love/card/long#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://project.wondermayank.in/"}, {"@type": "ListItem", "position": 2, "name": "Love", "item": "https://project.wondermayank.in/love"}, {"@type": "ListItem", "position": 3, "name": "Card", "item": "https://project.wondermayank.in/love/card"}, {"@type": "ListItem", "position": 4, "name": "Long", "item": "https://project.wondermayank.in/love/card/long"}]}, {"@type": "WebApplication", "@id": "https://project.wondermayank.in/love/card/long#app", "name": "Long Distance Card Maker", "url": "https://project.wondermayank.in/love/card/long", "description": "Make a free long distance card: add your two cities, a countdown to when you meet, the little rituals you keep and what you miss, then share it as a link that connects across the miles. No sign-up.", "applicationCategory": "LifestyleApplication", "applicationSubCategory": "Love Web Application", "operatingSystem": "Any (Web Browser)", "browserRequirements": "Requires JavaScript. Requires HTML5.", "inLanguage": "en-IN", "isAccessibleForFree": true, "featureList": ["Wondermayank tool — 100% free and ad-free", "No ads, no popups, and no sign-up required", "Runs client-side in your browser for privacy", "Works on desktop and mobile browsers"], "image": {"@id": "https://project.wondermayank.in/love/card/long#primaryimage"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock"}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}}]}</script>
+</head>
+<body>
+
+<div id="pm">
+<nav class="top"><div class="brand">✈️ Long Distance</div><a class="bt o" href="https://project.wondermayank.in/love/card">Other Cards</a></nav>
+<header class="hero">
+<h1>Close in heart, however far</h1>
+<p>Add your two cities, the days until you meet and the little things you do to stay close. Send it as a link that connects across the miles, and they can answer with love, a call or a hug.</p>
+</header>
+<main class="wrap">
+<aside class="pv">
+<div class="lbl">Your card</div>
+<div class="stage" id="stg"><div class="card" id="card"></div></div>
+<div class="row"><button class="bt" onclick="dl($('card'))">⬇ Download PNG</button></div>
+</aside>
+
+<div class="fm">
+<section class="pn"><h2>The distance between you</h2>
+<div class="fi"><div class="row" id="whg"></div></div>
+<div class="g2"><div class="fi"><label for="fto">Their name</label><input type="text" id="fto" maxlength="24" placeholder="Riya" oninput="S.to=this.value;draw()"></div>
+<div class="fi"><label for="ffr">Your name</label><input type="text" id="ffr" maxlength="24" placeholder="Mayank" oninput="S.fr=this.value;draw()"></div></div>
+<div class="g2"><div class="fi"><label for="fcf">Your city</label><input type="text" id="fcf" maxlength="18" placeholder="Indore" oninput="S.cf=this.value;draw()"></div>
+<div class="fi"><label for="fct">Their city</label><input type="text" id="fct" maxlength="18" placeholder="Pune" oninput="S.ct=this.value;draw()"></div></div>
+<div class="g2"><div class="fi"><label for="fds">Distance (optional)</label><input type="text" id="fds" maxlength="14" placeholder="1,240 km" oninput="S.ds=this.value;draw()"></div>
+<div class="fi"><label for="fmt">Next time you meet (optional)</label><input type="date" id="fmt" oninput="S.mt=this.value;draw()" onchange="S.mt=this.value;draw()"></div></div>
+<p class="hint">A countdown makes the waiting feel shorter. It updates every day on the card they open.</p></section>
+
+<section class="pn"><h2>Your words</h2>
+<div class="fi"><label>Tone</label><div class="row" id="tng"></div></div>
+<div class="fi"><label for="fx">Your message</label><textarea id="fx" maxlength="150" oninput="S.x=this.value;draw()"></textarea></div>
+<p class="hint">Choosing who and a tone fills this in. Make it yours with something only the two of you would know.</p>
+<div class="fi"><label>Handwriting</label><div class="row" id="nfg"></div></div></section>
+
+<section class="pn"><h2>Our little rituals</h2>
+<div class="fi"><label>Tap an idea to add it</label><div class="row" id="mpg"></div></div>
+<div id="rts"></div>
+<p class="hint">Up to three small habits you can really keep. Steady and small beats big and rare.</p></section>
+
+<section class="pn"><h2>What I miss</h2>
+<div class="fi"><label>Pick up to 3</label><div class="row" id="mig"></div></div></section>
+
+<section class="pn"><h2>Card style</h2>
+<div class="fi"><label>Format</label><div class="row" id="fmg"></div></div>
+<div class="fi"><label>Colours</label><div class="row" id="thg"></div></div></section>
+
+<section class="pn"><h2>Send it</h2>
+<div class="fi"><label for="frs">Your WhatsApp (so they can answer you)</label><input type="tel" id="frs" maxlength="15" placeholder="With country code, e.g. 919876543210" oninput="S.rs=this.value"></div>
+<p class="hint">They can send love back, ask for a call tonight, or send you a hug. All three keep you close.</p>
+<div class="fi"><input type="text" id="lk" readonly aria-label="Share link" value="Tap “Get link” to create it"></div>
+<div class="row" style="margin-bottom:14px"><button class="bt" onclick="getLink()">Get link</button><button class="bt o" onclick="copyLink()">Copy</button><a class="bt o" id="wa" href="#" target="_blank" rel="noopener" onclick="getLink()">WhatsApp</a></div></section>
+</div>
+</main>
+<button class="bt" id="fb" onclick="scrollTo({top:0,behavior:'smooth'})">✈️ Preview</button>
+<footer>Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a> | <a href="https://project.wondermayank.in/thundertechnology/" target="_blank" rel="noopener">THunderTechnology</a><br>© 2026 THunderTechnology</footer>
+</div>
+
+<div id="ps">
+<div class="ov" id="ov"><h2 id="oh">Someone is thinking of you</h2>
+<button class="cb" id="cbb" aria-label="Tap to connect across the miles" onclick="conn()"><svg viewBox="0 0 300 120" aria-hidden="true"><path class="ghost" d="M30 92Q150 -24 270 92"/><path class="arc" pathLength="100" d="M30 92Q150 -24 270 92"/><circle class="pin" cx="30" cy="92" r="10"/><circle cx="30" cy="92" r="4" fill="#fff"/><circle class="pin" cx="270" cy="92" r="10"/><circle cx="270" cy="92" r="4" fill="#fff"/><path class="hrt" d="M150 46C132 32 138 18 150 27C162 18 168 32 150 46Z"/></svg></button>
+<p>Tap to connect across the miles</p></div>
+<div class="s1" id="s1">Someone is thinking of you</div>
+<div class="rv"><div class="stage" id="stg2"><div class="card" id="card2"></div></div></div>
+<div class="rp" id="rp" hidden><p>A small reply from far away can make a whole day better.</p>
+<div class="row" style="justify-content:center"><a class="bt" id="r1" target="_blank" rel="noopener" href="#">💗 I miss you too</a><a class="bt" id="r2" target="_blank" rel="noopener" href="#">📞 Call me tonight</a><a class="bt" id="r3" target="_blank" rel="noopener" href="#">🤗 Sending a hug</a></div></div>
+<div class="row" style="justify-content:center;margin:20px 14px 0"><button class="bt o" onclick="dl($('card2'))">⬇ PNG</button><a class="bt o" href="?">Make one too</a></div>
+<footer style="margin-top:30px">Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a></footer>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const WH=['Partner','Best friend','Family','Old friend'];
+const TN=['💗 Sweet','😄 Funny','🌙 Calm','🗣️ Hinglish'];
+const MS=[
+['Distance is just a number. You are still the first person I think of every morning and the last every night.','Long distance is hard, but so is finding someone who laughs at my jokes. So you are stuck with me, miles or not.','Wherever we are on the map, I am with you. We are going to be okay, and I am counting down to the day we meet.','Door zaroor hain, par dil se bilkul paas. Tumhari bahut yaad aati hai, aur har din milne ka intezaar rehta hai.'],
+['Miles apart, but you are still my person. I miss our silly talks and I am so glad we never stopped making time.','Plot twist: you moved away and my life got boring. Come back soon, or I will keep sending you memes until you do.','Friendship like ours does not fade with distance. Whenever you need me, I am one call away. Always.','Yaar, tere bina sab suna suna lagta hai. Door hain toh kya hua, dosti toh wahi hai. Jaldi milte hain!'],
+['Home feels a little quieter without you. I think of you every day and I am proud of you. Take care of yourself.','I miss you, and I miss annoying you in person even more. Eat properly, sleep on time, and call me back.','No matter how far you are, you are always in my heart and in my prayers. Call me whenever you can.','Tum door ho par hamesha dil ke paas. Time pe khana khana, apna dhyaan rakhna, aur phone zaroor karna.'],
+['We may not talk every day, but I think of you often. I hope you are well, and I would love to catch up soon.','Hello from far away! I still remember your embarrassing stories, so you had better call me back soon.','Time and distance change a lot, but good friends stay good friends. I am here whenever you want to talk.','Kaafi time ho gaya baat kiye hue. Tumhari yaad aayi toh socha ek message kar doon. Kaise ho?']];
+const PRM=['A good morning text','A goodnight call','A weekly video date','Watch the same movie','Share a daily photo','Send a voice note','Write a real letter'];
+const OFF=[{e:'🎧',n:'Your voice'},{e:'😄',n:'Your laugh'},{e:'🤗',n:'Your hugs'},{e:'🍜',n:'Eating together'},{e:'🌙',n:'Late-night talks'},{e:'🚶',n:'Walking with you'}];
+const FM=['✉️ Airmail letter','🗺️ Two cities','🛫 Boarding pass'];
+const DIM=[[400,520],[400,520],[540,380]];
+const L1='rgba(255,255,255,.7)',D1='rgba(255,255,255,.1)';
+const TH=[
+{n:'Dusk',a:'#fff0e0',b:'#ffd5c8',ink:'#2a2f57',ac:'#e8714a',sk:'#4b5fc2',pt:'#fff',bb:L1},
+{n:'Night',a:'#151a3a',b:'#2d2f6b',ink:'#f4efff',ac:'#ffb870',sk:'#8ea2ff',pt:'#151a3a',bb:D1},
+{n:'Rose',a:'#ffe6ee',b:'#ffc2d6',ink:'#5a2540',ac:'#d63a6e',sk:'#7a5bd6',pt:'#fff',bb:L1},
+{n:'Sea',a:'#e3f6f4',b:'#b6e3df',ink:'#12414a',ac:'#d85a30',sk:'#1c8a93',pt:'#fff',bb:L1},
+{n:'Lavender',a:'#efe8ff',b:'#d3c6fb',ink:'#35296b',ac:'#7a4be0',sk:'#e8714a',pt:'#fff',bb:L1},
+{n:'Sage',a:'#eef4e6',b:'#cfe0bf',ink:'#2d4a30',ac:'#c0602a',sk:'#4b7a58',pt:'#fff',bb:L1}];
+const NF=[["'Caveat',cursive",1.15,500,'normal'],["'Kalam',cursive",.8,400,'normal'],["'Fraunces',serif",.78,500,'italic']];
+let S={who:0,tn:0,fm:0,th:0,nf:0,to:'',fr:'',x:MS[0][0],cf:'',ct:'',ds:'',mt:'',rt:['','',''],ms:[],rs:''};
+
+function cdn(v){
+ if(!/^\d{4}-\d{2}-\d{2}$/.test(v||''))return'';
+ const t=new Date(v+'T00:00:00'),n=new Date();n.setHours(0,0,0,0);
+ const d=Math.round((t-n)/864e5);
+ if(isNaN(d)||d<0)return'';
+ return d===0?'We meet today! 🎉':d===1?'1 day till we meet':d+' days till we meet'}
+
+function route(T,cf,ct,ds){
+ const star=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${T.ink}" opacity=".3"/>`;
+ return `<div class="rt"><svg width="356" height="130" viewBox="0 0 356 130" style="position:absolute;left:0;top:0">`
+  +star(60,18,1.6)+star(110,8,1.2)+star(250,14,1.6)+star(300,34,1.2)+star(40,52,1.2)+star(318,64,1.6)
+  +`<path d="M22 106Q178 -26 334 106" fill="none" stroke="${T.sk}" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>`
+  +`<circle cx="22" cy="106" r="9" fill="${T.ac}"/><circle cx="22" cy="106" r="3.5" fill="${T.pt}"/>`
+  +`<circle cx="334" cy="106" r="9" fill="${T.ac}"/><circle cx="334" cy="106" r="3.5" fill="${T.pt}"/></svg>`
+  +`<span style="position:absolute;left:178px;top:40px;transform:translate(-50%,-50%);font-size:28px;line-height:1">💗</span>`
+  +(ds?`<span class="pl" style="position:absolute;left:178px;top:72px;transform:translateX(-50%);white-space:nowrap">${esc(ds)}</span>`:'')
+  +`<span class="cl" style="left:4px">${esc(cf||'Here')}</span><span class="cl" style="right:4px;text-align:right">${esc(ct||'There')}</span></div>`}
+
+function drawCard(c,D){
+ const T=TH[D.th],[W,H]=DIM[D.fm],[hf,k,fw,fst]=NF[D.nf],L=D.x.length;
+ c.dataset.fm=D.fm;c.style.width=W+'px';c.style.height=H+'px';
+ ['ink','ac','sk','a','b','bb','pt'].forEach(n=>c.style.setProperty('--'+n,T[n]));
+ c.style.background=`linear-gradient(165deg,${T.a},${T.b})`;c.style.color=T.ink;c.style.fontFamily=hf;c.style.fontWeight=fw;c.style.fontStyle=fst;
+ const to=D.to||'',fr=D.fr||'',cf=D.cf||'',ct=D.ct||'',cd=cdn(D.mt);
+ const rt=D.rt.filter(Boolean).slice(0,3),mi=D.ms.map(i=>OFF[i]);
+ const list=z=>rt.map(p=>`<div class="mi" style="font-size:${Math.round(z*k)}px"><i class="dm"></i><span>${esc(p)}</span></div>`).join('');
+ const pills=mi.length?`<div class="tps">`+mi.map(o=>`<span class="pp">${o.e} ${esc(o.n)}</span>`).join('')+`</div>`:'';
+ const info=[D.ds?`<span class="pl">📏 ${esc(D.ds)} apart</span>`:'',cd?`<span class="pl">⏳ ${esc(cd)}</span>`:''].filter(Boolean).join('');
+ const sig=fr?'— '+esc(fr):'';
+ let h='';
+ if(D.fm===0){
+  const fs=Math.round((L>110?19:L>80?21:23)*k);
+  h=`<div class="air" style="top:0"></div><div class="air" style="bottom:0"></div>`
+   +`<div class="in" style="padding:30px 26px 22px"><div class="rm">Dear ${esc(to||'you')},</div>`
+   +`<div class="hd" style="font-size:${Math.round(30*k)}px">Miles apart, still close</div>`
+   +`<div class="msg" style="font-size:${fs}px">${esc(D.x)}</div>`
+   +((cf||ct)?`<div class="cty"><b>📍 ${esc(cf||'Here')}</b><span class="ln"><em>✈️</em></span><b>${esc(ct||'There')} 📍</b></div>`:'')
+   +(info?`<div class="tps">${info}</div>`:'')
+   +(rt.length?`<div class="rm">Our little rituals</div>${list(17)}`:'')
+   +(mi.length?`<div class="rm">I miss…</div>${pills}`:'')
+   +`<div class="sg"><span class="sig" style="font-size:${Math.round(30*k)}px">${sig}</span><div class="stp">✈️</div></div></div>`;
+ }else if(D.fm===1){
+  const fs=Math.round((L>110?19:L>80?21:23)*k);
+  const who=[to?'For '+esc(to):'',fr?'From '+esc(fr):''].filter(Boolean).join(' · ');
+  h=`<div class="in c" style="padding:20px 22px 18px">${route(T,cf,ct,D.ds)}`
+   +`<div class="msg" style="font-size:${fs}px">${esc(D.x)}</div>`
+   +(cd?`<div class="tps"><span class="pl">⏳ ${esc(cd)}</span></div>`:'')
+   +(rt.length?`<div class="rm">Our little rituals</div>${list(17)}`:'')
+   +(mi.length?`<div class="rm">I miss…</div>${pills}`:'')
+   +`<div class="sig" style="font-size:${Math.round(28*k)}px;margin-top:auto">${who}</div></div>`;
+ }else{
+  const fs=Math.round((L>110?18:L>80?19:21)*k),sz=Math.round(((cf.length>10||ct.length>10)?20:26)*k);
+  const det=[to?`<b>Passenger</b> ${esc(to)}`:'',D.ds?`<b>Distance</b> ${esc(D.ds)}`:'',cd?`<b>Next</b> ${esc(cd)}`:''].filter(Boolean).join(' &nbsp;·&nbsp; ');
+  h=`<div class="tk"><div class="tb"><div class="rm">Boarding pass · Long Distance Express</div>`
+   +`<div class="rt2"><div><small>from</small><b style="font-size:${sz}px">${esc(cf||'Here')}</b></div><span>✈️</span><div style="text-align:right"><small>to</small><b style="font-size:${sz}px">${esc(ct||'There')}</b></div></div>`
+   +`<div class="msg" style="font-size:${fs}px">${esc(D.x)}</div>`
+   +(det?`<div class="sm">${det}</div>`:'')
+   +(rt.length?`<div class="sm"><b>Rituals</b> ${rt.map(esc).join(' · ')}</div>`:'')
+   +pills
+   +`<div class="sig" style="font-size:${Math.round(26*k)}px;margin-top:auto">${sig}</div></div>`
+   +`<div class="stub"><div style="font-size:40px;line-height:1">🛫</div><div class="adm">Gate</div><div class="rm">Your heart</div><div class="adm">Seat</div><div class="rm">Next to you</div><div class="bar"></div></div></div>`;
+ }
+ c.innerHTML=h;
+}
+function fit(c,s){const[w,h]=DIM[+c.dataset.fm||0];
+ s=s||Math.min(1.1,c.parentElement.parentElement.clientWidth/w,(c.id==='card'&&innerWidth>=900)?(innerHeight-130)/h:9);
+ c.style.transform=`scale(${s})`;const p=c.parentElement;p.style.width=w*s+'px';p.style.height=h*s+'px'}
+
+/* maker */
+function draw(){drawCard($('card'),S);mark();fit($('card'))}
+function mark(){
+ [['whg',S.who],['tng',S.tn],['nfg',S.nf],['fmg',S.fm],['thg',S.th]].forEach(([id,v])=>[...$(id).children].forEach((n,i)=>n.classList.toggle('on',i===v)));
+ [...$('mig').children].forEach((n,i)=>n.classList.toggle('on',S.ms.includes(i)))}
+function setMsg(){S.x=MS[S.who][S.tn];$('fx').value=S.x}
+function setWho(i){S.who=i;setMsg();draw()}
+function setTn(i){S.tn=i;setMsg();draw()}
+function addRt(i){let k=S.rt.findIndex(p=>!p);if(k<0)k=2;S.rt[k]=PRM[i];$('rt'+k).value=PRM[i];draw()}
+function togMi(i){const j=S.ms.indexOf(i);if(j>=0)S.ms.splice(j,1);else{if(S.ms.length>=3){alert('Pick up to 3.');return}S.ms.push(i)}draw()}
+function build(){
+ $('whg').innerHTML=WH.map((n,i)=>`<button class="cp" onclick="setWho(${i})">${n}</button>`).join('');
+ $('tng').innerHTML=TN.map((n,i)=>`<button class="cp" onclick="setTn(${i})">${n}</button>`).join('');
+ $('nfg').innerHTML=NF.map(([f,,w,st],i)=>`<button class="cp" style="font-family:${f};font-weight:${w};font-style:${st};font-size:1.15rem" onclick="S.nf=${i};draw()">Miss you</button>`).join('');
+ $('mpg').innerHTML=PRM.map((n,i)=>`<button class="cp" onclick="addRt(${i})">${n}</button>`).join('');
+ $('rts').innerHTML=S.rt.map((p,i)=>`<div class="pr"><input type="text" id="rt${i}" maxlength="30" placeholder="Ritual ${i+1}, e.g. A goodnight call" aria-label="Ritual ${i+1}" value="${esc(p)}" oninput="S.rt[${i}]=this.value;draw()"></div>`).join('');
+ $('mig').innerHTML=OFF.map((o,i)=>`<button class="cp" onclick="togMi(${i})">${o.e} ${o.n}</button>`).join('');
+ $('fmg').innerHTML=FM.map((n,i)=>`<button class="cp" onclick="S.fm=${i};draw()">${n}</button>`).join('');
+ $('thg').innerHTML=TH.map((t,i)=>`<button class="sw" style="background:linear-gradient(135deg,${t.a},${t.b})" title="${t.n}" aria-label="${t.n}" onclick="S.th=${i};draw()"></button>`).join('');
+ $('fx').value=S.x;draw()}
+
+/* share link */
+const enc=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const dec=s=>JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g,'+').replace(/_/g,'/')))));
+function getLink(){
+ const{who,fm,th,nf,to,fr,x,cf,ct,ds,mt,rt,ms,rs}=S;
+ const u=location.origin+location.pathname+'?view=1&d='+enc({who,fm,th,nf,to,fr,x,cf,ct,ds,mt,rt,ms,rs});
+ $('lk').value=u;$('wa').href='https://wa.me/?text='+encodeURIComponent('✈️ A little note across the miles. Tap to connect: '+u)}
+function copyLink(){getLink();navigator.clipboard?.writeText($('lk').value).then(()=>alert('Link copied!'),()=>{$('lk').select();document.execCommand('copy')})}
+
+/* download */
+async function dl(c){
+ await document.fonts.ready;fit(c,1);
+ try{const cv=await html2canvas(c,{scale:3,useCORS:true,backgroundColor:null,logging:false});
+  const a=document.createElement('a');a.download='long-distance-card.png';a.href=cv.toDataURL('image/png');a.click()}
+ catch(e){alert('Could not create the PNG. Please try again.')}
+ fit(c)}
+
+/* share page */
+function conn(){
+ const o=$('ov');if(o.classList.contains('on'))return;o.classList.add('on');
+ setTimeout(()=>o.classList.add('go'),2700);setTimeout(()=>{o.style.display='none';fit($('card2'))},3700)}
+function init(){
+ const q=new URLSearchParams(location.search);
+ if(q.get('view')){
+  let d={};try{d=dec(q.get('d')||'')}catch(e){}
+  const s=(v,n)=>String(v||'').slice(0,n),ix=(v,a)=>Number.isInteger(v)&&v>=0&&v<a.length?v:0;
+  const D={who:ix(d.who,WH),fm:ix(d.fm,DIM),th:ix(d.th,TH),nf:ix(d.nf,NF),to:s(d.to,24),fr:s(d.fr,24),x:s(d.x,150),cf:s(d.cf,18),ct:s(d.ct,18),ds:s(d.ds,14),mt:s(d.mt,10),
+   rt:(Array.isArray(d.rt)?d.rt.slice(0,3):[]).map(p=>s(p,30)),
+   ms:[...new Set((Array.isArray(d.ms)?d.ms:[]).filter(i=>Number.isInteger(i)&&i>=0&&i<OFF.length))].slice(0,3),
+   rs:String(d.rs||'').replace(/\D/g,'').slice(0,15)};
+  $('oh').textContent=D.fr?D.fr+' is thinking of you':'Someone is thinking of you';
+  $('s1').textContent=D.fr?D.fr+' misses you':'Someone misses you';
+  if(D.rs.length>7){
+   const hi='Hi'+(D.fr?' '+D.fr:'')+'! I got your card',u=t=>'https://wa.me/'+D.rs+'?text='+encodeURIComponent(t);
+   $('r1').href=u(hi+'. I miss you too, so much. 💗');
+   $('r2').href=u(hi+'. It made my day. Can we call tonight? 📞');
+   $('r3').href=u(hi+', and it was so sweet. Sending you the biggest hug. 🤗');
+   $('rp').hidden=false}
+  $('pm').style.display='none';$('ps').classList.add('show');
+  drawCard($('card2'),D);fit($('card2'));document.title='A note across the miles ✈️';
+  document.fonts.ready.then(()=>fit($('card2')));
+ }else build()}
+addEventListener('resize',()=>{fit($('card'));fit($('card2'))});
+init();
+</script>
+</body>
+</html>

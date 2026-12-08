@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Wish Jar Card Maker — Share Wishes and Dreams in Creative Ways | Wondermayank</title>
+<meta name="description" content="Make a free wish card: send your wishes and dreams in a glowing wish jar, a sky lantern or a shooting star, and share a link that opens when the jar is tapped. No sign-up.">
+<meta name="keywords" content="wish jar card, make a wish, birthday wish card, new year wishes, wishes and dreams, shooting star card, sky lantern wish, free e-card, wondermayank cards">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","@id":"https://project.wondermayank.in/love/card/ways#app","name":"Wish Jar Card Maker","url":"https://project.wondermayank.in/love/card/ways","description":"A free wish card maker with wish jar, sky lantern and shooting star styles, birthday, new year, good luck and dream wishes, little wishes written on paper slips, a share link that opens when the jar is tapped, three replies and PNG download.","applicationCategory":"LifestyleApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"author":{"@type":"Person","name":"Wondermayank","url":"https://about.wondermayank.in"},"isPartOf":{"@type":"WebSite","name":"Project Wondermayank","url":"https://project.wondermayank.in/"}},
+{"@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Project Wondermayank","item":"https://project.wondermayank.in/"},
+{"@type":"ListItem","position":2,"name":"Love & Greeting Cards Studio","item":"https://project.wondermayank.in/love"},
+{"@type":"ListItem","position":3,"name":"Card Studio","item":"https://project.wondermayank.in/love/card"},
+{"@type":"ListItem","position":4,"name":"Wish Jar Card Maker","item":"https://project.wondermayank.in/love/card/ways"}]}]}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@1,500&family=Caveat:wght@500;600&family=Patrick+Hand&family=Nanum+Pen+Script&family=Hanken+Grotesk:wght@500;700&display=swap" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<style>
+:root{--ink:#fdf1dc;--go:#ffd36e;--pk:#ff9ec7;--pp:#231b4d;--bd:#3f3578;--fd:#150f33}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:hidden}
+body{font-family:'Hanken Grotesk',system-ui,sans-serif;font-weight:500;font-size:15px;color:var(--ink);background:radial-gradient(ellipse at 50% -10%,#3a2a73,#150f33 60%) fixed;min-height:100vh;overflow-x:hidden}
+button{font-family:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--go);outline-offset:2px}
+[hidden]{display:none!important}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 22px}
+.brand{font-family:'Fraunces',serif;font-style:italic;font-weight:500;font-size:1.4rem;color:var(--go)}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:11px 22px;border:1px solid var(--go);border-radius:999px;background:var(--go);color:#1d1642;font-weight:700;font-size:.92rem;text-decoration:none}
+.bt:active{transform:translateY(1px)}
+.bt.o{background:transparent;color:var(--go)}
+.hero{text-align:center;padding:34px 18px 8px}
+.hero h1{font-family:'Fraunces',serif;font-style:italic;font-weight:500;font-size:clamp(2.2rem,7.5vw,3.8rem);line-height:1.12;color:var(--go);text-shadow:0 0 30px rgba(255,211,110,.35)}
+.hero p{max-width:540px;margin:14px auto 0;line-height:1.6;opacity:.9}
+.wrap{max-width:1100px;margin:0 auto;padding:22px 14px 90px;display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+.wrap>*{min-width:0}
+@media(min-width:900px){.wrap{grid-template-columns:440px minmax(0,1fr)}.pv{position:sticky;top:14px;align-self:start}#fb{display:none!important}}
+.fm{display:flex;flex-direction:column;gap:16px}
+.pn{background:var(--pp);border:1px solid var(--bd);border-radius:16px;padding:20px 20px 8px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.pn h2{font-family:'Fraunces',serif;font-style:italic;font-weight:500;font-size:1.35rem;color:var(--go)}
+.pn h2::after{content:'';display:block;height:3px;width:46px;margin:6px 0 14px;border-radius:3px;background:linear-gradient(90deg,var(--go),var(--pk))}
+.fi{margin-bottom:14px}.fi>label{display:block;font-size:.82rem;margin-bottom:5px;opacity:.8}
+input[type=text],input[type=tel],textarea{width:100%;padding:10px 14px;border:1px solid #54489a;border-radius:10px;font:inherit;background:var(--fd);color:var(--ink)}
+textarea{resize:vertical;min-height:90px;line-height:1.5}
+input:focus,textarea:focus{outline:none;border-color:var(--go);box-shadow:0 0 0 3px rgba(255,211,110,.3)}
+::placeholder{color:#9185c8}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.cp{padding:8px 14px;border:1px solid #54489a;border-radius:999px;background:var(--fd);font-weight:700;font-size:.86rem}
+.cp.on{background:var(--go);color:#1d1642;border-color:var(--go)}
+.sw{width:42px;height:42px;border-radius:50%;border:3px solid #fff;box-shadow:0 1px 6px rgba(0,0,0,.5)}
+.sw.on{box-shadow:0 0 0 3px var(--go)}
+.hint{font-size:.82rem;opacity:.75;margin:-4px 0 14px;line-height:1.45}
+.pr{margin-bottom:10px}
+.lbl{text-align:center;font-family:'Fraunces',serif;font-style:italic;font-size:1.25rem;color:var(--go);margin-bottom:12px}
+.stage{margin:0 auto;overflow:hidden;border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.55),0 0 40px rgba(255,211,110,.15)}
+.pv .row{justify-content:center;margin-top:20px}
+#fb{position:fixed;right:14px;bottom:14px;z-index:50}
+/* card */
+.card{position:relative;overflow:hidden;transform-origin:0 0}
+.sky{position:absolute;inset:0}
+.in{position:absolute;inset:0;padding:24px;display:flex;flex-direction:column;gap:7px;text-align:left}
+.in.c{align-items:center;text-align:center;padding:24px 32px 20px}
+.rm{font-family:'Fraunces',serif;font-style:italic;font-size:14px;line-height:1.3;opacity:.9}
+.hd{font-family:'Fraunces',serif;font-weight:500;font-style:italic;line-height:1.1;color:var(--ac)}
+.msg{line-height:1.2}.sig{line-height:1.1;margin-top:auto}
+.sps{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.slp{font-family:'Patrick Hand',cursive;font-style:normal;font-weight:400;font-size:14px;color:#2b2140;padding:3px 11px;border-radius:2px;box-shadow:0 2px 4px rgba(0,0,0,.25)}
+/* share */
+#ps{display:none;min-height:100vh;flex-direction:column;align-items:center;text-align:center;padding-bottom:30px}
+#ps.show{display:flex}
+.s1{font-family:'Fraunces',serif;font-style:italic;font-weight:500;color:var(--go);font-size:clamp(1.8rem,6vw,2.8rem);line-height:1.15;max-width:620px;margin:28px 16px 16px}
+.rv{width:min(560px,94vw)}
+.rp{max-width:560px;margin:24px 14px 0}
+.rp p{margin-bottom:12px;line-height:1.5}
+.ov{position:fixed;inset:0;z-index:90;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;background:radial-gradient(circle at 50% 50%,#3a2a73,#0d0922 72%);color:#fdf1dc;text-align:center;padding:20px;overflow:hidden}
+.ov h2{font-family:'Fraunces',serif;font-style:italic;font-weight:500;font-size:clamp(1.8rem,6vw,2.6rem);color:var(--go)}
+.ov p{font-size:.95rem;opacity:.88}
+.ov.go{opacity:0;pointer-events:none;transition:opacity .9s}
+.hb{background:none;border:0;padding:16px}
+.hb svg{display:block;overflow:visible;max-width:56vw;height:auto;transition:filter 1s}
+.on .hb svg{filter:drop-shadow(0 0 28px rgba(255,211,110,.85))}
+.lid,.sp{transform-box:fill-box;transform-origin:center}
+.lid{transition:transform .8s}.on .lid{transform:translate(22px,-50px) rotate(26deg)}
+.on .sp{animation:rise 2.2s ease-out .5s forwards}
+@keyframes rise{to{transform:translate(var(--dx),var(--dy)) rotate(50deg);opacity:0}}
+.ov .tw{animation:tw 2.4s ease-in-out infinite alternate}
+@keyframes tw{from{opacity:.3}to{opacity:1}}
+footer{text-align:center;padding:22px 14px;font-size:.9rem;margin-top:auto;width:100%;background:rgba(0,0,0,.25);border-top:1px solid var(--bd)}
+footer a{color:var(--go)}
+@media(prefers-reduced-motion:reduce){.lid,.hb svg,.ov.go{transition:none}.on .sp{animation:none;opacity:0}.ov .tw{animation:none}}
+</style>
+<!-- SEO / AEO / GEO / AIO / SXO Meta Tags -->
+<link rel="canonical" href="https://project.wondermayank.in/love/card/ways">
+<link rel="alternate" hreflang="en-IN" href="https://project.wondermayank.in/love/card/ways">
+<link rel="alternate" hreflang="x-default" href="https://project.wondermayank.in/love/card/ways">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow">
+<meta name="author" content="Mayank (Wondermayank)">
+<meta name="publisher" content="Project Wondermayank">
+<meta name="geo.region" content="IN-MP">
+<meta name="geo.placename" content="Sironj, Madhya Pradesh, India">
+<meta name="geo.position" content="24.1016;77.6908">
+<meta name="ICBM" content="24.1016, 77.6908">
+<meta name="language" content="English">
+<meta http-equiv="content-language" content="en-IN">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Project Wondermayank">
+<meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://project.wondermayank.in/love/card/ways">
+<meta property="og:title" content="Wish Jar Card Maker — Share Wishes and Dreams in Creative Ways | Wondermayank">
+<meta property="og:description" content="Make a free wish card: send your wishes and dreams in a glowing wish jar, a sky lantern or a shooting star, and share a link that opens when the jar is tapped. No sign-up.">
+<meta property="og:image" content="https://project.wondermayank.in/img/og-love-card-ways.png">
+<meta property="og:image:secure_url" content="https://project.wondermayank.in/img/og-love-card-ways.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Wish Jar Card Maker — Share Wishes and Dreams in Creative Ways | Wondermayank">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@wondermayankx">
+<meta name="twitter:creator" content="@wondermayankx">
+<meta name="twitter:title" content="Wish Jar Card Maker — Share Wishes and Dreams in Creative Ways | Wondermayank">
+<meta name="twitter:description" content="Make a free wish card: send your wishes and dreams in a glowing wish jar, a sky lantern or a shooting star, and share a link that opens when the jar is tapped. No sign-up.">
+<meta name="twitter:image" content="https://project.wondermayank.in/img/og-love-card-ways.png">
+<meta name="twitter:image:alt" content="Wish Jar Card Maker — Share Wishes and Dreams in Creative Ways | Wondermayank">
+<link rel="alternate" type="text/plain" title="LLMs Index" href="https://project.wondermayank.in/llms.txt">
+<link rel="alternate" type="text/plain" title="LLMs Full Context" href="https://project.wondermayank.in/llms-full.txt">
+<link rel="alternate" type="text/plain" title="AI Crawler Policy" href="https://project.wondermayank.in/ai.txt">
+<script type="application/ld+json" data-schema="heavy">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://project.wondermayank.in/#website", "url": "https://project.wondermayank.in/", "name": "Project Wondermayank", "inLanguage": "en-IN", "publisher": {"@id": "https://project.wondermayank.in/#org"}}, {"@type": "Organization", "@id": "https://project.wondermayank.in/#org", "name": "Project Wondermayank", "url": "https://project.wondermayank.in/", "logo": {"@type": "ImageObject", "url": "https://project.wondermayank.in/favicon.svg"}, "founder": {"@id": "https://wondermayank.in/#person"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "Person", "@id": "https://wondermayank.in/#person", "name": "Mayank", "alternateName": "Wondermayank", "url": "https://wondermayank.in/", "jobTitle": "Founder & Developer", "address": {"@type": "PostalAddress", "addressLocality": "Sironj", "addressRegion": "Madhya Pradesh", "addressCountry": "IN"}, "sameAs": ["https://github.com/wondermayank", "https://www.youtube.com/@wondermayank", "https://www.instagram.com/wondermayank", "https://x.com/wondermayankx", "https://t.me/wondermayank"]}, {"@type": "ImageObject", "@id": "https://project.wondermayank.in/love/card/ways#primaryimage", "url": "https://project.wondermayank.in/img/og-love-card-ways.png", "contentUrl": "https://project.wondermayank.in/img/og-love-card-ways.png", "width": 1200, "height": 630, "caption": "Wish Jar Card Maker"}, {"@type": "WebPage", "@id": "https://project.wondermayank.in/love/card/ways#webpage", "url": "https://project.wondermayank.in/love/card/ways", "name": "Wish Jar Card Maker — Share Wishes and Dreams in Creative Ways | Wondermayank", "description": "Make a free wish card: send your wishes and dreams in a glowing wish jar, a sky lantern or a shooting star, and share a link that opens when the jar is tapped. No sign-up.", "keywords": "wish jar card, make a wish, birthday wish card, new year wishes, wishes and dreams, shooting star card, sky lantern wish, free e-card, wondermayank cards", "inLanguage": "en-IN", "dateModified": "2026-12-02", "isPartOf": {"@id": "https://project.wondermayank.in/#website"}, "primaryImageOfPage": {"@id": "https://project.wondermayank.in/love/card/ways#primaryimage"}, "breadcrumb": {"@id": "https://project.wondermayank.in/love/card/ways#breadcrumb"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", "h2", ".hero-sub", ".aeo-geo-guide p"]}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}, "mainEntity": {"@id": "https://project.wondermayank.in/love/card/ways#app"}}, {"@type": "BreadcrumbList", "@id": "https://project.wondermayank.in/love/card/ways#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://project.wondermayank.in/"}, {"@type": "ListItem", "position": 2, "name": "Love", "item": "https://project.wondermayank.in/love"}, {"@type": "ListItem", "position": 3, "name": "Card", "item": "https://project.wondermayank.in/love/card"}, {"@type": "ListItem", "position": 4, "name": "Ways", "item": "https://project.wondermayank.in/love/card/ways"}]}, {"@type": "WebApplication", "@id": "https://project.wondermayank.in/love/card/ways#app", "name": "Wish Jar Card Maker", "url": "https://project.wondermayank.in/love/card/ways", "description": "Make a free wish card: send your wishes and dreams in a glowing wish jar, a sky lantern or a shooting star, and share a link that opens when the jar is tapped. No sign-up.", "applicationCategory": "LifestyleApplication", "applicationSubCategory": "Love Web Application", "operatingSystem": "Any (Web Browser)", "browserRequirements": "Requires JavaScript. Requires HTML5.", "inLanguage": "en-IN", "isAccessibleForFree": true, "featureList": ["Wondermayank tool — 100% free and ad-free", "No ads, no popups, and no sign-up required", "Runs client-side in your browser for privacy", "Works on desktop and mobile browsers"], "image": {"@id": "https://project.wondermayank.in/love/card/ways#primaryimage"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock"}, "author": {"@id": "https://wondermayank.in/#person"}, "publisher": {"@id": "https://project.wondermayank.in/#org"}}]}</script>
+</head>
+<body>
+
+<div id="pm">
+<nav class="top"><div class="brand">🫙 Wish Jar</div><a class="bt o" href="https://project.wondermayank.in/love/card">Other Cards</a></nav>
+<header class="hero">
+<h1>Make a wish, then let it fly</h1>
+<p>Pack your wishes into a glowing jar, send them up as a lantern, or let them streak across the sky. The link opens when the jar is tapped.</p>
+</header>
+<main class="wrap">
+<aside class="pv">
+<div class="lbl">Your wish</div>
+<div class="stage" id="stg"><div class="card" id="card"></div></div>
+<div class="row"><button class="bt" onclick="dl($('card'))">⬇ Download PNG</button></div>
+</aside>
+
+<div class="fm">
+<section class="pn"><h2>Who is it for?</h2>
+<div class="fi"><div class="row" id="whg"></div></div>
+<div class="g2"><div class="fi"><label for="fto">Their name</label><input type="text" id="fto" maxlength="24" placeholder="Riya" oninput="S.to=this.value;draw()"></div>
+<div class="fi"><label for="ffr">Your name</label><input type="text" id="ffr" maxlength="24" placeholder="Mayank" oninput="S.fr=this.value;draw()"></div></div></section>
+
+<section class="pn"><h2>What kind of wish?</h2>
+<div class="fi"><div class="row" id="wtg"></div></div>
+<div class="fi"><label for="fti">Card headline</label><input type="text" id="fti" maxlength="28" oninput="S.ti=this.value;draw()"></div></section>
+
+<section class="pn"><h2>Your wish</h2>
+<div class="fi"><label>Tone</label><div class="row" id="tng"></div></div>
+<div class="fi"><label for="fx">Your message</label><textarea id="fx" maxlength="150" oninput="S.x=this.value;draw()"></textarea></div>
+<p class="hint">Choosing who and a tone fills this in. Make it yours.</p>
+<div class="fi"><label>Handwriting</label><div class="row" id="nfg"></div></div></section>
+
+<section class="pn"><h2>Little wishes in the jar</h2>
+<div class="fi"><label>Tap an idea to add it</label><div class="row" id="mpg"></div></div>
+<div id="prs"></div>
+<p class="hint">Up to three. Each one becomes a paper slip on the card.</p></section>
+
+<section class="pn"><h2>How should it travel?</h2>
+<div class="fi"><label>Way to share</label><div class="row" id="fmg"></div></div>
+<div class="fi"><label>Colours</label><div class="row" id="thg"></div></div></section>
+
+<section class="pn"><h2>Send it</h2>
+<div class="fi"><label for="frs">Your WhatsApp (so they can reply)</label><input type="tel" id="frs" maxlength="15" placeholder="With country code, e.g. 919876543210" oninput="S.rs=this.value"></div>
+<p class="hint">Optional. They get three quick replies to send back.</p>
+<div class="fi"><input type="text" id="lk" readonly aria-label="Share link" value="Tap “Get link” to create it"></div>
+<div class="row" style="margin-bottom:14px"><button class="bt" onclick="getLink()">Get link</button><button class="bt o" onclick="copyLink()">Copy</button><a class="bt o" id="wa" href="#" target="_blank" rel="noopener" onclick="getLink()">WhatsApp</a></div></section>
+</div>
+</main>
+<button class="bt" id="fb" onclick="scrollTo({top:0,behavior:'smooth'})">🫙 Preview</button>
+<footer>Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a> | <a href="https://project.wondermayank.in/thundertechnology/" target="_blank" rel="noopener">THunderTechnology</a><br>© 2026 THunderTechnology</footer>
+</div>
+
+<div id="ps">
+<div class="ov" id="ov"><h2 id="oh">A jar of wishes for you</h2>
+<button class="hb" id="hbb" aria-label="Tap the jar to open it" onclick="openIt()"></button>
+<p>Tap the jar to open it</p></div>
+<div class="s1" id="s1">A wish for you</div>
+<div class="rv"><div class="stage" id="stg2"><div class="card" id="card2"></div></div></div>
+<div class="rp" id="rp" hidden><p>Send a reply back, if you like.</p>
+<div class="row" style="justify-content:center"><a class="bt" id="r1" target="_blank" rel="noopener" href="#">✨ Thank you</a><a class="bt o" id="r2" target="_blank" rel="noopener" href="#">🥹 It made my day</a><a class="bt o" id="r3" target="_blank" rel="noopener" href="#">🌠 Wishing you too</a></div></div>
+<div class="row" style="justify-content:center;margin:20px 14px 0"><button class="bt o" onclick="dl($('card2'))">⬇ PNG</button><a class="bt o" href="?">Make one too</a></div>
+<footer style="margin-top:30px">Made with ♥ by <a href="https://project.wondermayank.in" target="_blank" rel="noopener">Wondermayank</a></footer>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const WH=['Myself','My partner','A friend','My family','Everyone'];
+const TN=['💛 Heartfelt','🌟 Hopeful','😂 Playful','🗣️ Hinglish'];
+const MS=[
+['I wish for peace in my mind, strength in my days and the courage to keep going after every dream I have not given up on.','May this year bring me closer to my goals, to good people and to the version of me I keep hoping to become.','Dear universe, one small request: more sleep, fewer problems, unlimited chai and at least one dream coming true.','Meri wish hai ki sab sapne poore hon, mann shaant rahe aur har din thodi si khushi zaroor mile.'],
+['I wish you endless happiness, good health and every dream you carry in your heart. I will be right beside you for all of it.','May every day bring you something to smile about. You make my world brighter, and I wish the same for yours.','I wish you unlimited coffee, zero Monday mornings and a partner who always shares the last bite. That last one is me.','Meri jaan, meri wish hai ki tumhari har dua poori ho aur tumhari muskaan kabhi na ruke. Main hamesha saath hoon.'],
+['I wish you joy that lasts, friends who stay and dreams that find their way to you. You deserve all of it.','May good things find you easily this year, and may you always know how much you are loved.','I wish you great luck, great food and absolutely no group-chat drama. Okay, a little drama is fine.','Yaar, meri wish hai ki tere saare sapne poore hon, aur tu hamesha aise hi hansta rahe. Tu best hai!'],
+['I wish our family health, closeness and many more evenings around one table. Thank you for being my home.','May our home stay full of laughter and warmth, and may every one of us see our dreams come true.','I wish our family a lifetime of good food, bad jokes and a TV remote that is never lost.','Mere parivaar ke liye meri wish hai ki ghar mein hamesha khushiyan rahein aur sabke sapne poore hon.'],
+['To everyone reading this: I wish you peace, good health and the quiet belief that your best days are still ahead.','May kindness find you today, and may your dreams grow brave enough to come true.','I wish you good luck, good wifi and a surprise that makes your whole day. You are welcome.','Aap sabke liye meri wish hai ki khushi, sehat aur sukoon hamesha aapke saath rahe.']];
+const WT=[['🎂 Birthday','Make a birthday wish'],['🎆 New Year','Wishes for the new year'],['🍀 Good luck','Wishing you good luck'],['🌠 Dreams','Dream big, wish bigger'],['💫 Just because','A jar full of wishes']];
+const PRM=['Good health','A happy home','Big success','Endless travel','Peace of mind','More laughter'];
+const FM=['🫙 Wish jar','🏮 Sky lantern','🌠 Shooting star'];
+const DIM=[[400,520],[400,520],[540,380]];
+const L1='rgba(255,255,255,.5)';
+const TH=[
+{n:'Twilight',a:'#1d1642',b:'#3b2a6e',ink:'#fdf1dc',ac:'#ffd36e',lt:0},
+{n:'Midnight Blue',a:'#0b1d3a',b:'#17406b',ink:'#eaf4ff',ac:'#ffe08a',lt:0},
+{n:'Aurora',a:'#0d2b2e',b:'#1d5a55',ink:'#e8fff4',ac:'#b6ffd4',lt:0},
+{n:'Rose Dawn',a:'#ffe4e1',b:'#ffc9d6',ink:'#4a2540',ac:'#c93a72',lt:1},
+{n:'Golden Hour',a:'#fff0c9',b:'#ffd08a',ink:'#4a2a0a',ac:'#c2410c',lt:1},
+{n:'Mint Garden',a:'#e3f6ec',b:'#bfe7d3',ink:'#20463a',ac:'#d97706',lt:1}];
+const NF=[["'Caveat',cursive",1.3,500,'normal'],["'Patrick Hand',cursive",1,400,'normal'],["'Nanum Pen Script',cursive",1.2,400,'normal']];
+const SC=['#ffd36e','#ff9ec7','#9fe6ff','#c9b6ff','#b8f0a0'];
+let S={who:0,tn:0,fm:0,th:0,nf:0,to:'',fr:'',ti:WT[4][1],x:MS[0][0],pr:['','',''],rs:''};
+
+const sk=(T,W,H)=>{let s=7,r=()=>(s=(s*9301+49297)%233280)/233280,o='';for(let i=0;i<28;i++)o+=`<circle cx="${(r()*W).toFixed(0)}" cy="${(r()*H).toFixed(0)}" r="${(.7+r()*1.5).toFixed(1)}" fill="${T.ac}" opacity="${T.lt?.3:(.35+r()*.5).toFixed(2)}"/>`;
+ return`<svg class="sky" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${o}</svg>`};
+const SL=[[38,100,-18],[62,108,12],[48,86,24],[74,92,-8],[34,122,8],[58,126,-14],[80,116,20]];
+const jar=(T,s,o)=>{const sl=SL.map(([x,y,r],i)=>`<g transform="translate(${x} ${y}) rotate(${r})"><rect ${o?'class="sp"':''} x="-9" y="-6" width="18" height="12" rx="1.5" fill="${SC[i%5]}" style="--dx:${(i-3)*16}px;--dy:${-130-i*9}px;animation-delay:${(i*.18+.5).toFixed(2)}s"/><path d="M-5 -1H5M-5 2H2" stroke="#2b2140" stroke-width="1" opacity=".5"/></g>`).join('');
+ const ff=[[30,70],[88,80],[60,62],[50,112]].map(([x,y],i)=>`<g ${o?'class="tw" style="animation-delay:'+i*.5+'s"':''}><circle cx="${x}" cy="${y}" r="6" fill="#ffe58a" opacity=".28"/><circle cx="${x}" cy="${y}" r="2.4" fill="#fff3b0"/></g>`).join('');
+ const gs=`fill="rgba(255,255,255,.14)" stroke="${T.ink}" stroke-opacity=".65" stroke-width="2.5" stroke-linejoin="round"`;
+ return`<svg width="${Math.round(s*.8)}" height="${s}" viewBox="0 0 120 150">${sl}${ff}<path d="M26 42Q16 46 16 62V124Q16 142 34 142H86Q104 142 104 124V62Q104 46 94 42Z" ${gs}/><path d="M32 30H88V42H32Z" ${gs}/><g class="${o?'lid':''}"><rect x="26" y="12" width="68" height="18" rx="4" fill="${T.ac}"/><path d="M36 12V30M48 12V30M60 12V30M72 12V30M84 12V30" stroke="#000" stroke-opacity=".18" stroke-width="2"/></g></svg>`};
+const lan=(T,s)=>`<svg width="${Math.round(s*.8)}" height="${s}" viewBox="0 0 120 150"><circle cx="60" cy="76" r="52" fill="${T.ac}" opacity=".18"/><path d="M34 36Q60 8 86 36L96 108Q60 124 24 108Z" fill="${T.ac}"/><ellipse cx="60" cy="76" rx="22" ry="34" fill="#fff6c8" opacity=".6"/><path d="M60 20V118M44 28Q38 76 32 112M76 28Q82 76 88 112" stroke="${T.a}" stroke-opacity=".35" fill="none" stroke-width="1.5"/><rect x="42" y="26" width="36" height="8" rx="3" fill="${T.ink}" opacity=".7"/><rect x="38" y="108" width="44" height="9" rx="3" fill="${T.ink}" opacity=".7"/><path d="M60 122Q53 132 60 142Q67 132 60 122Z" fill="#ffb347"/></svg>`;
+const stp=(cx,cy,R)=>Array.from({length:10},(_,i)=>{const a=-Math.PI/2+i*Math.PI/5,r=i%2?R*.45:R;return(cx+r*Math.cos(a)).toFixed(1)+','+(cy+r*Math.sin(a)).toFixed(1)}).join(' ');
+const star=(T,w)=>`<svg width="${w}" height="${Math.round(w*.78)}" viewBox="0 0 180 140"><defs><linearGradient id="tg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="${T.ac}" stop-opacity="0"/><stop offset="1" stop-color="${T.ac}" stop-opacity=".9"/></linearGradient></defs><path d="M4 132L128 36L136 48Z" fill="url(#tg)"/><polygon points="${stp(142,36,24)}" fill="${T.ac}"/><polygon points="${stp(40,50,7)}" fill="${T.ac}" opacity=".7"/><polygon points="${stp(92,112,5)}" fill="${T.ac}" opacity=".6"/><polygon points="${stp(162,92,6)}" fill="${T.ac}" opacity=".7"/></svg>`;
+
+function drawCard(c,D){
+ const T=TH[D.th],[W,H]=DIM[D.fm],[hf,k,fw,fst]=NF[D.nf],L=D.x.length;
+ c.dataset.fm=D.fm;c.style.width=W+'px';c.style.height=H+'px';
+ ['ink','ac','a','b'].forEach(n=>c.style.setProperty('--'+n,T[n]));
+ c.style.background=`linear-gradient(165deg,${T.a},${T.b})`;c.style.color=T.ink;c.style.fontFamily=hf;c.style.fontWeight=fw;c.style.fontStyle=fst;
+ const to=D.to||'',fr=D.fr||'',ti=esc(D.ti||WT[4][1]),tl=(D.ti||WT[4][1]).length,pr=D.pr.filter(Boolean).slice(0,3);
+ const slips=pr.length?`<div class="sps">`+pr.map((p,i)=>`<span class="slp" style="background:${SC[(i*2)%5]};transform:rotate(${[-3,2,-1][i]}deg)">${esc(p)}</span>`).join('')+`</div>`:'';
+ const sig=fr?'— '+esc(fr):'',fs=Math.round((L>110?18:L>80?20:22)*k),hs=tl>22?28:tl>16?34:40,fl=to?'For '+esc(to):'';
+ let h=sk(T,W,H);
+ if(D.fm===2){
+  h+=`<div class="in" style="flex-direction:row;gap:0;padding:26px 26px 22px"><div style="flex:0 0 190px;display:flex;align-items:center;justify-content:center">${star(T,190)}</div>`
+   +`<div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:7px;justify-content:center">${fl?`<div class="rm">${fl}</div>`:''}<div class="hd" style="font-size:${Math.round(hs*.8)}px">${ti}</div>`
+   +`<div class="msg" style="font-size:${Math.round(fs*.88)}px">${esc(D.x)}</div>${slips.replace('sps"','sps" style="justify-content:flex-start"')}<div class="sig" style="font-size:${Math.round(24*k)}px">${sig}</div></div></div>`;
+ }else{
+  h+=`<div class="in c">${fl?`<div class="rm">${fl}</div>`:''}<div class="hd" style="font-size:${hs}px">${ti}</div>${D.fm===0?jar(T,150):lan(T,150)}`
+   +`<div class="msg" style="font-size:${fs}px">${esc(D.x)}</div>${slips}<div class="sig" style="font-size:${Math.round(26*k)}px">${sig}</div></div>`;
+ }
+ c.innerHTML=h;
+}
+function fit(c,s){const[w,h]=DIM[+c.dataset.fm||0];
+ s=s||Math.min(1.1,c.parentElement.parentElement.clientWidth/w,(c.id==='card'&&innerWidth>=900)?(innerHeight-130)/h:9);
+ c.style.transform=`scale(${s})`;const p=c.parentElement;p.style.width=w*s+'px';p.style.height=h*s+'px'}
+
+/* maker */
+function draw(){drawCard($('card'),S);mark();fit($('card'))}
+function mark(){[['whg',S.who],['tng',S.tn],['nfg',S.nf],['fmg',S.fm],['thg',S.th]].forEach(([id,v])=>[...$(id).children].forEach((n,i)=>n.classList.toggle('on',i===v)))}
+function setMsg(){S.x=MS[S.who][S.tn];$('fx').value=S.x}
+function setWho(i){S.who=i;setMsg();draw()}
+function setTn(i){S.tn=i;setMsg();draw()}
+function setWt(i){S.ti=WT[i][1];$('fti').value=S.ti;draw()}
+function addPr(i){let k=S.pr.findIndex(p=>!p);if(k<0)k=2;S.pr[k]=PRM[i];$('pr'+k).value=PRM[i];draw()}
+function build(){
+ $('whg').innerHTML=WH.map((n,i)=>`<button class="cp" onclick="setWho(${i})">${n}</button>`).join('');
+ $('wtg').innerHTML=WT.map(([n],i)=>`<button class="cp" onclick="setWt(${i})">${n}</button>`).join('');
+ $('tng').innerHTML=TN.map((n,i)=>`<button class="cp" onclick="setTn(${i})">${n}</button>`).join('');
+ $('nfg').innerHTML=NF.map(([f,,w,st],i)=>`<button class="cp" style="font-family:${f};font-weight:${w};font-style:${st};font-size:1.15rem" onclick="S.nf=${i};draw()">Make a wish</button>`).join('');
+ $('mpg').innerHTML=PRM.map((n,i)=>`<button class="cp" onclick="addPr(${i})">${n}</button>`).join('');
+ $('prs').innerHTML=S.pr.map((p,i)=>`<div class="pr"><input type="text" id="pr${i}" maxlength="24" placeholder="Wish ${i+1}, e.g. Good health" aria-label="Wish ${i+1}" value="${esc(p)}" oninput="S.pr[${i}]=this.value;draw()"></div>`).join('');
+ $('fmg').innerHTML=FM.map((n,i)=>`<button class="cp" onclick="S.fm=${i};draw()">${n}</button>`).join('');
+ $('thg').innerHTML=TH.map((t,i)=>`<button class="sw" style="background:linear-gradient(135deg,${t.a},${t.b});border-color:${t.ac}" title="${t.n}" aria-label="${t.n}" onclick="S.th=${i};draw()"></button>`).join('');
+ $('fx').value=S.x;$('fti').value=S.ti;draw()}
+
+/* share link */
+const enc=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const dec=s=>JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g,'+').replace(/_/g,'/')))));
+function getLink(){
+ const{who,fm,th,nf,to,fr,ti,x,pr,rs}=S;
+ const u=location.origin+location.pathname+'?view=1&d='+enc({who,fm,th,nf,to,fr,ti,x,pr,rs});
+ $('lk').value=u;$('wa').href='https://wa.me/?text='+encodeURIComponent('🫙 I packed some wishes for you. Tap the jar to open it: '+u)}
+function copyLink(){getLink();navigator.clipboard?.writeText($('lk').value).then(()=>alert('Link copied!'),()=>{$('lk').select();document.execCommand('copy')})}
+
+/* download */
+async function dl(c){
+ await document.fonts.ready;fit(c,1);
+ try{const cv=await html2canvas(c,{scale:3,useCORS:true,backgroundColor:null,logging:false});
+  const a=document.createElement('a');a.download='wish-card.png';a.href=cv.toDataURL('image/png');a.click()}
+ catch(e){alert('Could not create the PNG. Please try again.')}
+ fit(c)}
+
+/* share page */
+function openIt(){
+ const o=$('ov');if(o.classList.contains('on'))return;o.classList.add('on');
+ setTimeout(()=>o.classList.add('go'),3000);setTimeout(()=>{o.style.display='none';fit($('card2'))},4000)}
+function init(){
+ const q=new URLSearchParams(location.search);
+ if(q.get('view')){
+  let d={};try{d=dec(q.get('d')||'')}catch(e){}
+  const s=(v,n)=>String(v||'').slice(0,n),ix=(v,a)=>Number.isInteger(v)&&v>=0&&v<a.length?v:0;
+  const D={who:ix(d.who,WH),fm:ix(d.fm,DIM),th:ix(d.th,TH),nf:ix(d.nf,NF),to:s(d.to,24),fr:s(d.fr,24),ti:s(d.ti,28),x:s(d.x,150),
+   pr:[0,1,2].map(i=>s((d.pr||[])[i],24)),rs:String(d.rs||'').replace(/\D/g,'').slice(0,15)};
+  $('hbb').innerHTML=jar(TH[0],220,1);
+  $('oh').textContent=D.fr?D.fr+' sent you a jar of wishes':'A jar of wishes for you';
+  $('s1').textContent=D.fr?'Wishes from '+D.fr:'A wish for you';
+  if(D.rs.length>7){
+   const hi='Hi'+(D.fr?' '+D.fr:'')+'! I opened your wish jar',u=t=>'https://wa.me/'+D.rs+'?text='+encodeURIComponent(t);
+   $('r1').href=u(hi+'. Thank you for the lovely wishes. ✨');
+   $('r2').href=u(hi+' and it made my day. 🥹');
+   $('r3').href=u(hi+'. I am sending you wishes too. 🌠');
+   $('rp').hidden=false}
+  $('pm').style.display='none';$('ps').classList.add('show');
+  drawCard($('card2'),D);fit($('card2'));document.title='A wish for you 🫙';
+  document.fonts.ready.then(()=>fit($('card2')));
+ }else build()}
+addEventListener('resize',()=>{fit($('card'));fit($('card2'))});
+init();
+</script>
+</body>
+</html>
